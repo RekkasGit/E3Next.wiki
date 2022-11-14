@@ -25,4 +25,8 @@
     <td>5. Now when you hover over the Profile Set you should see all of your characters. Note: You can add more than 6 to a profile set and then toggle off or on individual characters by checking or unchecking them as seen here. (Right click to select or unselect.)</td>
     <td><img src="https://user-images.githubusercontent.com/79019150/201560615-28203bd7-b25d-4f7b-917c-2dd92b61642c.png"></td>
   </tr>
+  <tr>
+    <td>6. If you're NOT using IsBoxer you can now start MQ2AutoLogin by selecting Load All. If you are using IsBoxer--continue to the IsBoxer setup steps below.)</td>
+    <td><img src="https://user-images.githubusercontent.com/79019150/201561675-66b7f229-2dbf-49b8-8f2c-fd6b3a4aa205.png"></td>
+  </tr>
 </table>
