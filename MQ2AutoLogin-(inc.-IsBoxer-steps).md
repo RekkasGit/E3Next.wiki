@@ -32,7 +32,7 @@
 </table>
 
 # IsBoxer Setup Steps
-** This assumes you already have IsBoxer characters, screen positioning, etc. all defined. If we need additional steps for setting that up I can add them later.**
+**This assumes you already have IsBoxer characters, screen positioning, etc. all defined. If we need additional steps for setting that up I can add them later.**
 <table>
   <tr>
     <th>Step</th>
