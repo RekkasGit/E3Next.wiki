@@ -38,7 +38,7 @@
     <th>Picture</th>
   </tr>
   <tr>
-    <td>1. Right click on the MQ2 system tray icon and make sure AutoLogin is set to enabled. Click to enable if it's not already enabled.</td>
-    <td><img src="https://user-images.githubusercontent.com/79019150/201558782-0e523d1b-6c9a-4f59-8e22-5332324ea711.png"></td>
+    <td>1. Right click on the IsBoxer Toolkit system tray icon and select Configuration</td>
+    <td><img src="https://user-images.githubusercontent.com/79019150/201562130-a91463b3-6790-4a29-b3e0-08947f03167c.png"></td>
   </tr>
 </table>
