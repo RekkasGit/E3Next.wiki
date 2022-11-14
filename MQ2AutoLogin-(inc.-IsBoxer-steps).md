@@ -46,7 +46,7 @@
     <td><img src="https://user-images.githubusercontent.com/79019150/201562680-680c94c2-4649-49cf-a77d-e112d3cd8f96.png"></td>
   </tr>
   <tr>
-    <td>3. You will need to fill out the character name at the top, the main executable filename, the main executable parameters, and the main executable path. The format for this is: `patchme "/login:profile set name_server short name:character name"` I've provided an example picture.</td>
+    <td>3. You will need to fill out the character name at the top, the main executable filename, the main executable parameters, and the main executable path. The format for this is: **patchme "/login:profile set name_server short name:character name"** I've provided an example picture. The profile set name must match the profile set name we made in step 3 of configuring MQ2AutoLogin.</td>
     <td><img src="https://user-images.githubusercontent.com/79019150/201562680-680c94c2-4649-49cf-a77d-e112d3cd8f96.png"></td>
   </tr>
 </table>
