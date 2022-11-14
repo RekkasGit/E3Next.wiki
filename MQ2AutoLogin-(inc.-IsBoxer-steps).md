@@ -46,7 +46,11 @@
     <td><img src="https://user-images.githubusercontent.com/79019150/201562680-680c94c2-4649-49cf-a77d-e112d3cd8f96.png"></td>
   </tr>
   <tr>
-    <td>3. You will need to fill out the character name at the top, the main executable filename, the main executable parameters, and the main executable path. The format for this is: **patchme "/login:profile set name_server short name:character name"** I've provided an example picture. The profile set name must match the profile set name we made in step 3 of configuring MQ2AutoLogin.</td>
+    <td>3. You will need to fill out the character name at the top, the main executable filename, the main executable parameters, and the main executable path. The format for this is: <b>patchme "/login:profile set name_server short name:character name"</b> I've provided an example picture. The profile set name must match the profile set name we made in step 3 of configuring MQ2AutoLogin.</td>
     <td><img src="https://user-images.githubusercontent.com/79019150/201562680-680c94c2-4649-49cf-a77d-e112d3cd8f96.png"></td>
+  </tr>
+  <tr>
+    <td>4. Assuming you've already setup character sets in IsBoxer, you can now launch that character set by right clicking on the IsBoxer Toolkit system tray icon, hovering over IsBoxer character sets, and selecting a set that has characters setup both in IsBoxer and MQ2AutoLogin.</td>
+    <td><img src="https://user-images.githubusercontent.com/79019150/201564367-74b7f7c2-c6dd-4f52-9e81-58634ae801b4.png"></td>
   </tr>
 </table>
