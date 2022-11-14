@@ -41,4 +41,12 @@
     <td>1. Right click on the IsBoxer Toolkit system tray icon and select Configuration</td>
     <td><img src="https://user-images.githubusercontent.com/79019150/201562130-a91463b3-6790-4a29-b3e0-08947f03167c.png"></td>
   </tr>
+  <tr>
+    <td>2. Select the Game Configuration tab and then click on New Profile</td>
+    <td><img src="https://user-images.githubusercontent.com/79019150/201562680-680c94c2-4649-49cf-a77d-e112d3cd8f96.png"></td>
+  </tr>
+  <tr>
+    <td>3. You will need to fill out the character name at the top, the main executable filename, the main executable parameters, and the main executable path. The format for this is: `patchme "/login:profile set name_server short name:character name"` I've provided an example picture.</td>
+    <td><img src="https://user-images.githubusercontent.com/79019150/201562680-680c94c2-4649-49cf-a77d-e112d3cd8f96.png"></td>
+  </tr>
 </table>
