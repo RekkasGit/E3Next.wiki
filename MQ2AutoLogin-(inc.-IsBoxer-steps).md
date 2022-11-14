@@ -1,4 +1,5 @@
 # Steps for setting up MQ2AutoLogin inside the MQ2 UI.
+****Right click on images and open in a new tab to see a larger version.****
 <table>
   <tr>
     <th>Step</th>
