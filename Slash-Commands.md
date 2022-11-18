@@ -10,7 +10,7 @@
 * /backoff - tells all your characters to stop attacking
 
 ## Other ##
-* /e3help - launches this wiki page
+* /wiki - launches this wiki page
 * /dropinvis - drops invisibility spells on all characters in your group
 * /shutdown - stops all E3 processing threads
 * /e3reload - reloads character settings, general settings, and advanced settings files
