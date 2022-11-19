@@ -19,24 +19,25 @@
 * /offassistignore - TODO
 * /cleartargets - tells your characters to kill all targets within 60 units
 * /swarmpets - uses the following swarm pet spells
-  * Swarm of Decay
-  * Rise of Bones
-  * Graverobber's Icon
-  * Soulwhisper 
-  * Deathwhisper
-  * Wake the Dead
-  * Spirit Call
-  * Shattered Gnoll Slayer
-  * Call of Xuzl
-  * Song of Stone
-  * Tarnished Skeleton Key
-  * Celestial Hammer
-  * Graverobber's Icon
-  * Battered Smuggler's Barrel
-  * Phantasmal Opponent
-  * Projection of Piety
-  * Spirits of Nature 
-  * Nature's Guardian
+  * Pets
+    * Swarm of Decay
+    * Rise of Bones
+    * Graverobber's Icon
+    * Soulwhisper 
+    * Deathwhisper
+    * Wake the Dead
+    * Spirit Call
+    * Shattered Gnoll Slayer
+    * Call of Xuzl
+    * Song of Stone
+    * Tarnished Skeleton Key
+    * Celestial Hammer
+    * Graverobber's Icon
+    * Battered Smuggler's Barrel
+    * Phantasmal Opponent
+    * Projection of Piety
+    * Spirits of Nature 
+    * Nature's Guardian
 * /epicburns - uses the following anguish BP clicks and epic weapon clicks
   * Anguish BP's
     * Bladewhisper Chain Vest of Journeys
