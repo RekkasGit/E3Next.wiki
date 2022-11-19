@@ -97,6 +97,7 @@
 * /fic, /finditem ItemName - finds instances of `ItemName` on all your characters
 * /getfrombank ItemName [n] - retrieves `ItemName` from your bank. specify optional param `n` to retreive `n` of the item
 * /upgrade SlotName ItemName - unequips your old item from `SlotName`, removes augs, puts the augs in `ItemName` and equips it
+  * valid slots: charm, leftear, head, face, rightear, neck, shoulder, arms, back, leftwrist, rightwrist, ranged, hands, mainhand, offhand, leftfinger, rightfinger, chest, legs, feet, waist, powersource, ammo
   * NOTE: this is dependant on having enough Perfected Augmentation Distillers in your inventory to de-aug your old item
 * /e3lootadd ItemName [KEEP/SELL] - adds `ItemName` to your loot file. optionally include KEEP/SELL
   * examples
