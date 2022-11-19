@@ -6,6 +6,7 @@
 ## Bard ##
 * /playmelody `MelodyName` - plays the given melody
   * example: /playmelody base - plays the melody named `base`
+  * example: /playmelody stop - stops playing any melody
 
 # Combat Commands #
 * /assistme - tells your characters to assist on your current target - cast spells, use abilities, etc.
