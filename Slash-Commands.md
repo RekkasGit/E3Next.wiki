@@ -15,8 +15,8 @@
 * /dotsoff - tells your characters to stop dotting
 * /debuff, /debuffson - tells your characters to cast their configured debuffs on your target
 * /debuffsoff - tells your characters to stop debuffing
-* /offassiston - tells your characters to cast spells in the `Off Assist Spells` section in their character ini on all current targets
-* /offassistff - tells your characters to stop casting `Off Assist Spells`
+* /offassiston - tells your characters to cast spells in the `Off Assist Spells` section in their character ini on all current targets (default is on)
+* /offassistoff - tells your characters to stop casting `Off Assist Spells`
 * /offassistignore - TODO
 * /cleartargets - tells your characters to kill all aggressive targets within 60 units
 * /swarmpets - uses the following swarm pet spells
