@@ -7,8 +7,7 @@
 * /playmelody `MelodyName` - plays the given melody
   * example: /playmelody base - plays the melody named `base`
 
-# General Commands 
-## Combat ##
+# Combat Commands #
 * /assistme - tells your characters to assist on your current target - cast spells, use abilities, etc.
 * /backoff - tells all your characters to stop assisting
 * /dot, /dotson - tells your characters to cast their configured dots on your target
@@ -59,7 +58,7 @@
 * /longburns - uses all burns defined in the `Long Burns` section in your character ini
 * /fullburns - uses all burns defined in the `Full Burns` section in your character ini
 
-## Other ##
+# Other Commands #
 * /wiki [Laz] - launches this wiki page. launches the lazarus server wiki if the `Laz` parameter is used
 * /dropinvis - drops invisibility spells on all characters in your group
 * /shutdown - stops all E3 processing threads
