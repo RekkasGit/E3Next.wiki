@@ -1,5 +1,8 @@
 ### A list of helpful commands to help you on your e3 journey - optional params are denoted by square brackets thusly [optionalParam]
 
+```diff
+- NOTE:All multi word params must be enclosed by a double quote
+```
 ***
 
 # Class Specific Commands #
