@@ -15,6 +15,13 @@
 * /dotsoff - tells your characters to stop dotting
 * /debuff, /debuffson - tells your characters to cast their configured debuffs on your target
 * /debuffsoff - tells your characters to stop debuffing
+* /nowcast - Tells a toon to cast a spell, possibly at a target, NOW!
+  *examples
+     * /nowcast person "spell name" targetid
+     * /nowcast me "spell name" targetid
+     * /nowcast rockn "spell name" targetid
+     * /nowcast all "spell name"
+
 * /offassiston - tells your characters to cast spells in the `Off Assist Spells` section in their character ini on all current targets (default is on)
 * /offassistoff - tells your characters to stop casting `Off Assist Spells`
 * /offassistignore - Ignore SpawnID's from having off assist debuff/dots from landing on the target. Cleared after combat.
