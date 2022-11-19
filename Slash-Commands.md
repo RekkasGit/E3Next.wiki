@@ -98,11 +98,6 @@
 * /upgrade SlotName ItemName - unequips your old item from `SlotName`, removes augs, puts the augs in `ItemName` and equips it
   * valid slots: charm, leftear, head, face, rightear, neck, shoulder, arms, back, leftwrist, rightwrist, ranged, hands, mainhand, offhand, leftfinger, rightfinger, chest, legs, feet, waist, powersource, ammo
   * NOTE: this is dependant on having enough Perfected Augmentation Distillers in your inventory to de-aug your old item
-* /e3lootadd ItemName [KEEP/SELL] - adds `ItemName` to your loot file. optionally include KEEP/SELL
-  * examples
-    * /e3lootadd "Really Cool Item" KEEP - adds `Really Cool Item` to your loot file with the KEEP setting
-    * /e3lootadd "Really Valuable Item" SELL - adds `Really Valuable Item` to your loot file with the SELL setting
-    * /e3lootadd "Really Shitty Item" - adds `Really Shitty Item` to your loot file with the SKIP setting
 * /looton [toon] - turns autolooting on 
   * examples
     * /looton - turns autolooting on for you
