@@ -16,7 +16,7 @@
 * /debuff, /debuffson - tells your characters to cast their configured debuffs on your target
 * /debuffsoff - tells your characters to stop debuffing
 * /nowcast - Tells a toon to cast a spell, possibly at a target, NOW!
-  *examples
+  * examples
      * /nowcast person "spell name" targetid
      * /nowcast me "spell name" targetid
      * /nowcast rockn "spell name" targetid
