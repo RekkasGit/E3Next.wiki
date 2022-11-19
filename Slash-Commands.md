@@ -1,4 +1,4 @@
-# A list of helpful commands to help you on your e3 journey - optional params are denoted by square brackets thusly [optionalParam]
+### A list of helpful commands to help you on your e3 journey - optional params are denoted by square brackets thusly [optionalParam]
 
 ***
 
