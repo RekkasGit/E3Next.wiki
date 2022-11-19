@@ -5,9 +5,55 @@
 
 # General Commands 
 ## Combat ##
-* /assistme - tells all your characters to attack your current target - cast spells, use abilities, etc.
-* /cleartargets - tells all your characters to kill all targets within 60 units
-* /backoff - tells all your characters to stop attacking
+* /assistme - tells your characters to assist on your current target - cast spells, use abilities, etc.
+* /backoff - tells all your characters to stop assisting
+* /dot, /dotson - tells your characters to cast their configured dots on your target
+* /dotsoff - tells your characters to stop dotting
+* /debuff, /debuffson - tells your characters to cast their configured debuffs on your target
+* /debuffsoff - tells your characters to stop debuffing
+* /offassiston - tells your characters to cast spells in the `Off Assist Spells` section in their character ini on all current targets
+* /offassistff - tells your characters to stop casting `Off Assist Spells`
+* /offassistignore - TODO
+* /cleartargets - tells your characters to kill all targets within 60 units
+* /swarmpets - uses the following swarm pet spells
+  * fill me in
+* /epicburns - uses the following anguish BP clicks and epic weapon clicks
+  * Anguish BP's
+    * Bladewhisper Chain Vest of Journeys
+    * Farseeker's Plate Chestguard of Harmony
+    * Wrathbringer's Chain Chestguard of the Vindicator
+    * Savagesoul Jerkin of the Wilds
+    * Glyphwielder's Tunic of the Summoner
+    * Whispering Tunic of Shadows
+    * Ritualchanter's Tunic of the Ancestors
+  * Epic Clicks
+    * Prismatic Dragon Blade
+    * Blade of Vesagran
+    * Raging Taelosian Alloy Axe
+    * Vengeful Taelosian Blood Axe
+    * Staff of Living Brambles
+    * Staff of Everliving Brambles
+    * Fistwraps of Celestial Discipline
+    * Transcended Fistwraps of Immortality
+    * Redemption
+    * Nightbane, Sword of the Valiant
+    * Heartwood Blade
+    * Heartwood Infused Bow
+    * Aurora, the Heartwood Blade
+    * Aurora, the Heartwood Bow
+    * Fatestealer
+    * Nightshade, Blade of Entropy
+    * Innoruuk's Voice
+    * Innoruuk's Dark Blessing
+    * Crafted Talisman of Fates
+    * Blessed Spiritstaff of the Heyokah
+    * Staff of Prismatic Power
+    * Staff of Phenomenal Power
+    * Soulwhisper
+    * Deathwhisper
+* /quickburns - uses all burns defined in the `Quick Burns` section in your character ini
+* /longburns - uses all burns defined in the `Long Burns` section in your character ini
+* /fullburns - uses all burns defined in the `Full Burns` section in your character ini
 
 ## Other ##
 * /wiki - launches this wiki page
@@ -30,3 +76,36 @@
 * /savegroup - saves your current group configuration to the `Saved Groups` file
   * example: /savegroup Main - saves your current group with the name `Main`
 * /group GroupName - disbands your current group and raid, and recalls the group named `GroupName`
+* /queuecast - queues up a spell to be cast
+  * examples
+    * /queuecast soandso "Spell Name" ${Me.ID} - tells `soandso` to cast `Spell Name` on you
+    * /queuecast me "Spell Name" ${Target.ID} - casts `Spell Name` on your target
+    * /queuecast all "Spell Name" - tells everyone to cast `Spell Name`
+* /dropbuff BuffName - drops `BuffName` on all your characters
+* /blockbuff BuffName - adds `BuffName` to the blocked buff list on all your toons - NOT the same as the everquest client spell block list
+* /giveme - gives a specified quantity of an item to you
+  * examples
+    * /giveme toon1 item n toon2 - tells `toon1` to give `n` `item`s too toon2 
+    * /giveme toon1 item n - tells `toon1` to give `n` `item`s to me
+* /destroynorent - destroys the item on your cursor if it is a NO RENT item
+* /fds SlotName - links all your grouped characters' items in `SlotName` in group chat
+  * valid slots: charm, leftear, head, face, rightear, neck, shoulder, arms, back, leftwrist, rightwrist, ranged, hands, mainhand, offhand, leftfinger, rightfinger, chest, legs, feet, waist, powersource, ammo, fingers, wrists, ears
+* /fic, /finditem ItemName - finds instances of `ItemName` on all your characters
+* /getfrombank ItemName [n] - retrieves `ItemName` from your bank. specify optional param `n` to retreive `n` of the item
+* /upgrade SlotName ItemName - unequips your old item from `SlotName`, removes augs, puts the augs in `ItemName` and equips it
+  * NOTE: this is dependant on having enough Perfected Augmentation Distillers in your inventory to de-aug your old item
+* /e3lootadd ItemName [KEEP/SELL] - adds `ItemName` to your loot file. optionally include KEEP/SELL
+  * examples
+    * /e3lootadd "Really Cool Item" KEEP - adds `Really Cool Item` to your loot file with the KEEP setting
+    * /e3lootadd "Really Valuable Item" SELL - adds `Really Valuable Item` to your loot file with the SELL setting
+    * /e3lootadd "Really Shitty Item" - adds `Really Shitty Item` to your loot file with the SKIP setting
+* /looton [toon] - turns autolooting on 
+  * examples
+    * /looton - turns autolooting on for you
+    * /looton toon - turns autolooting on for `toon`
+* /lootoff [toon] - turns autolooting off
+  * examples
+    * /lootoff - turns autolooting off for you
+    * /lootoff toon - turns autolooting off for `toon`
+    
+
