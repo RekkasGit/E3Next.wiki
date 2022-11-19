@@ -56,7 +56,7 @@
 * /fullburns - uses all burns defined in the `Full Burns` section in your character ini
 
 ## Other ##
-* /wiki - launches this wiki page
+* /wiki [Laz] - launches this wiki page. launches the lazarus server wiki if the `Laz` parameter is used
 * /dropinvis - drops invisibility spells on all characters in your group
 * /shutdown - stops all E3 processing threads
 * /e3reload - reloads character settings, general settings, and advanced settings files
