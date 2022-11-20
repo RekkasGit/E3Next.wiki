@@ -29,6 +29,10 @@
 * /offassistoff - tells your characters to stop casting `Off Assist Spells`
 * /offassistignore - Ignore SpawnID's from having off assist debuff/dots from landing on the target. Cleared after combat.
 * /cleartargets - tells your characters to kill all aggressive targets within 60 units
+*/rezit - uses any available rez abilities/items to  rez your current target or tells
+  * examples
+     * /rezit (will try to rez your current target on the toon the command was issued from)
+     * /rezit toonname (will send a message to have the specified toon try to rez your current target)
 * /swarmpets - uses the following swarm pet spells
   * Pets
     * Swarm of Decay
@@ -135,5 +139,9 @@
   * examples
     * /lootoff - turns autolooting off for you
     * /lootoff toon - turns autolooting off for `toon`
+*/lootkeep - adds current item on cursor to loot settings.ini marked as Keep and auto-inventories the item
+*/lootsell - adds current item on cursor to loot settings.ini marked as Sell and auto-inventories the item
+*/lootskip - adds current item on cursor to loot settings.ini marked as Skip, leaves item on cursor
+
     
 
