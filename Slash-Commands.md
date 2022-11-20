@@ -29,7 +29,7 @@
 * /offassistoff - tells your characters to stop casting `Off Assist Spells`
 * /offassistignore - Ignore SpawnID's from having off assist debuff/dots from landing on the target. Cleared after combat.
 * /cleartargets - tells your characters to kill all aggressive targets within 60 units
-*/rezit - uses any available rez abilities/items to  rez your current target or tells
+* /rezit - uses any available rez abilities/items to  rez your current target or tells
   * examples
      * /rezit (will try to rez your current target on the toon the command was issued from)
      * /rezit toonname (will send a message to have the specified toon try to rez your current target)
