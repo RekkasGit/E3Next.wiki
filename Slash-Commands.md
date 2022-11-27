@@ -18,6 +18,8 @@
 * /dotsoff - tells your characters to stop dotting
 * /debuff, /debuffson - tells your characters to cast their configured debuffs on your target
 * /debuffsoff - tells your characters to stop debuffing
+* /buffme - tells your bot network to buff you.
+* /buffit - tells your bot network to buff target.
 * /nowcast - Tells a toon to cast a spell, possibly at a target, NOW!
   * examples
      * /nowcast person "spell name" targetid
