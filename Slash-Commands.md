@@ -14,12 +14,14 @@
 # Combat Commands #
 * /assistme - tells your characters to assist on your current target - cast spells, use abilities, etc.
 * /backoff - tells all your characters to stop assisting
+* /buffme - tells your bot network to buff you.
+* /buffit - tells your bot network to buff target.
 * /dot, /dotson - tells your characters to cast their configured dots on your target
 * /dotsoff - tells your characters to stop dotting
 * /debuff, /debuffson - tells your characters to cast their configured debuffs on your target
 * /debuffsoff - tells your characters to stop debuffing
-* /buffme - tells your bot network to buff you.
-* /buffit - tells your bot network to buff target.
+* /pbaeon - tells your characters to cast their configured PBAE spells
+* /pbaeoff - tells your characters to stop doing PBAE spells
 * /nowcast - Tells a toon to cast a spell, possibly at a target, NOW!
   * examples
      * /nowcast person "spell name" targetid
