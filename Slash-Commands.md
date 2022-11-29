@@ -143,9 +143,13 @@
   * examples
     * /lootoff - turns autolooting off for you
     * /lootoff toon - turns autolooting off for `toon`
-*/lootkeep - adds current item on cursor to loot settings.ini marked as Keep and auto-inventories the item
-*/lootsell - adds current item on cursor to loot settings.ini marked as Sell and auto-inventories the item
-*/lootskip - adds current item on cursor to loot settings.ini marked as Skip, leaves item on cursor
+* /lootkeep - adds current item on cursor to loot settings.ini marked as Keep and auto-inventories the item
+* /lootsell - adds current item on cursor to loot settings.ini marked as Sell and auto-inventories the item
+* /lootskip - adds current item on cursor to loot settings.ini marked as Skip, leaves item on cursor
+* /wipe - temporarily turns off auto rez - turns back on automatically the next time you zone
+  * only has any affect if you have auto rez turned on
+* /autorezon - turns auto rez back on
+  * only has any affect if you have auto rez turned on
 
     
 
