@@ -30,4 +30,8 @@
     <td>6.If importing config files from E3 Legacy, do this *one* at a time.<br/>The file will be reformatted by E3Next and if you have a bogus ini file, it will cause E3Next load to crash with an error message saying what part is broken.</td>
     <td><img src="https://user-images.githubusercontent.com/4657161/205360207-3c9ba14d-20d0-4581-8ce3-522b0d64e9a9.png"/></td>
   </tr>
+<tr>
+    <td>7.If an error is found, correct said error and issue these statements.<br/>/shutdown <br/>/mono e3.</td>
+    <td><img src="https://user-images.githubusercontent.com/4657161/205361369-b5a69f3a-40ac-4718-b84a-fd7855d551a9.png"/></td>
+  </tr>
 </table>
