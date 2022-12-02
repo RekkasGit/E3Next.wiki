@@ -35,7 +35,7 @@
     <td><img src="https://user-images.githubusercontent.com/4657161/205361369-b5a69f3a-40ac-4718-b84a-fd7855d551a9.png"/></td>
   </tr>
 <tr>
-    <td>8.Its a good idea to to an update on your first startup to make sure you are on the latest.<br/> To do this open up the E3UI via <br/>/ui<br/> and then click CheckUpdates</td>
+    <td>8.Its a good idea to to an update on your first startup to make sure you are on the latest.<br/> To do this open up the E3UI via <br/>/ui<br/> and then click CheckUpdates. <br/> After update issue <br/>/shutdown<br/>/mono e3.</td>
     <td><img src="https://user-images.githubusercontent.com/4657161/205362192-9f92ea3d-b81d-46db-a1bf-77f943c8f7a9.png"/></td>
   </tr>
 </table>
