@@ -150,6 +150,7 @@
   * only has any affect if you have auto rez turned on
 * /autorezon - turns auto rez back on
   * only has any affect if you have auto rez turned on
+* /gathercorpses - summons all corpses within 100 units to you, and sends out a chat event for others to grant you permission to drag their corpse
 
     
 
