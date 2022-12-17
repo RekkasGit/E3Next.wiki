@@ -2,6 +2,7 @@
 
 ```diff
 - NOTE:All multi word params must be enclosed by a double quote
+- Example: /assistme "/only|DRU ENC"
 ```
 ***
 
