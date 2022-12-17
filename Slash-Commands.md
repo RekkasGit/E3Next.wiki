@@ -11,6 +11,14 @@
   * example: /playmelody base - plays the melody named `base`
   * example: /playmelody stop - stops playing any melody
 
+# NOTE #
+/assistme
+/backoff
+/followme
+/followoff
+
+all support the /all parameter, to broadcast to outside your group.
+
 # Combat Commands #
 * /assistme - tells your characters to assist on your current target - cast spells, use abilities, etc.
 * /backoff - tells all your characters to stop assisting
