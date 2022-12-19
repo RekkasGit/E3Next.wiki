@@ -1,4 +1,10 @@
-### A list of helpful commands to help you on your e3 journey - optional params are denoted by square brackets thusly [optionalParam]
+### A list of helpful commands to help you on your e3 journey -
+
+
+
+# NOTE #
+
+Optional params are denoted by square brackets thusly [optionalParam]
 
 ```diff
 - NOTE:All multi word params must be enclosed by a double quote
@@ -6,19 +12,18 @@
 ```
 ***
 
-# Class Specific Commands #
-## Bard ##
-* /playmelody `MelodyName` - plays the given melody
-  * example: /playmelody base - plays the melody named `base`
-  * example: /playmelody stop - stops playing any melody
-
-# NOTE #
 /assistme
 /backoff
 /followme
 /followoff
 
 all support the /all parameter, to broadcast to outside your group.
+
+# Class Specific Commands #
+## Bard ##
+* /playmelody `MelodyName` - plays the given melody
+  * example: /playmelody base - plays the melody named `base`
+  * example: /playmelody stop - stops playing any melody
 
 # Combat Commands #
 * /assistme - tells your characters to assist on your current target - cast spells, use abilities, etc.
