@@ -38,9 +38,9 @@ all support the /all parameter, to broadcast to outside your group.
 * /pbaeoff - tells your characters to stop doing PBAE spells
 * /nowcast - Tells a toon to cast a spell, possibly at a target, NOW!
   * examples
-     * /nowcast person "spell name" targetid=${Target.ID}
-     * /nowcast me "spell name" targetid=${Target.ID}
-     * /nowcast rockn "spell name" targetid=${Target.ID}
+     * /nowcast person "spell name" ${Target.ID}
+     * /nowcast me "spell name" ${Target.ID}
+     * /nowcast rockn "spell name" ${Target.ID}
      * /nowcast all "spell name"
 
 * /offassiston - tells your characters to cast spells in the `Off Assist Spells` section in their character ini on all current targets (default is on)
