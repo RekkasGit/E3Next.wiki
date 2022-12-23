@@ -167,5 +167,17 @@ all support the /all parameter, to broadcast to outside your group.
   * only has any affect if you have auto rez turned on
 * /gathercorpses - summons all corpses within 100 units to you, and sends out a chat event for others to grant you permission to drag their corpse
 
+# Generic Command Parameters #
+* The following commands support the usage of /only and /not
+  * /assistme
+  * /backoff
+  * all burn commands
+  * /chaseme
+  * /followme 
+  * Example usage:
+    * /followme /only|Soandso
+    * /assistme /not|MNK
+    * /quickburns /not|Healers /exclude|Uberhealer1
+
     
 
