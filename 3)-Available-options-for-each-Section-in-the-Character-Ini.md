@@ -24,7 +24,7 @@ In the example below, the toon will NOT cast Zan Fi's Whistle if Infusion of Thu
 
 >`Bot Buff=Group Pact of the Wolf/Botname/AfterSpell|Group Shrink`
 
-### BeforeEvent/AfterEvent - Do the specified event before or after the listed spell/ability
+### BeforeEvent/AfterEvent - Do the specified event before or after the listed spell/ability. WILL NOT WORK with e3 specific events like /dotson, /backoff, etc. 
 
 >`Combat Buff=Divine Intervention/BeforeEvent|WellBye`
 
