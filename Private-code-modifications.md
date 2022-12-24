@@ -33,8 +33,8 @@ FeignDeathClass = Necromancer | Shadowknight | Monk,
 ManaUsers = Caster | Priest | HealHybrid | Shadowknight,
 Ranged = Caster | Ranger
 ```
-You can also specify a specific class like `[ClassInvoke(Data.Class.Bard)] `
-Note you cannot specify order of this attribute. If you wish to specify order, use the AdvSettingsInvoke attribute. 
+You can also specify a specific class like `[ClassInvoke(Data.Class.Bard)] <br/>
+**NOTE** you cannot specify order of this attribute. If you wish to specify order, use the AdvSettingsInvoke attribute. 
 
 If you want a method that must be specified in the advanced settings.ini and is used in the primary loop, the [AdvSettingsInvoke] attribute would be used.
 
