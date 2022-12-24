@@ -25,6 +25,14 @@ all support the /all parameter, to broadcast to outside your group.
   * example: /playmelody base - plays the melody named `base`
   * example: /playmelody stop - stops playing any melody
 
+NOTE this is currently a bard only command, so from your tank/other toons do 
+```csharp
+/bct bard01 //playmelody stop
+
+or
+
+/dex bard01 /playmelody stop
+```
 # Combat Commands #
 * /assistme - tells your characters to assist on your current target - cast spells, use abilities, etc.
 * /backoff - tells all your characters to stop assisting
