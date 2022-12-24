@@ -1,7 +1,7 @@
-There's 3 primary methods to deal with.
+There's 3 primary attributes to deal with.
 
 
-This is called when e3 starts
+When E3 Starts up, to get your method to Initialize you can use the [SubSystemInit] attribute. 
 ```csharp
 [SubSystemInit]
 public static void Init()
@@ -9,7 +9,8 @@ public static void Init()
     code goes here
 }
 ```
-To only call the function for a specific class or group of classes:
+To create a method that is called for a certain class or class grouping you can use the [ClassInvoke] attribute. 
+
 ```csharp
 [ClassInvoke(Data.Class.Tank)] 
 public static void Function_Name()
@@ -34,8 +35,8 @@ Ranged = Caster | Ranger
 ```
 You can also specify a specific class like `[ClassInvoke(Data.Class.Bard)] `
 
+If you want a method that must be specified in the advanced settings.ini and is used in the primary loop, the [AdvSettingsInvoke] attribute would be used.
 
-And if you want to tie to the advanced settings, use this:
 ```csharp
 [AdvSettingInvoke]
 public static void Function_Name()
