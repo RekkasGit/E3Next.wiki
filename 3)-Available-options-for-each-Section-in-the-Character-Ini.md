@@ -1,5 +1,26 @@
 ### A List of valid options for each section in your config. This is not really formatted, but wanted it pasted somewhere.  -
 
+
+Heals
+=====
+Ifs, HealPct, MinMana, CheckFor, BeforeSpell, AfterSpell, BeforeEvent,AfterEvent, Reagent
+
+Nukes
+=====
+Ifs,Delay,GiftOfMana,NoAggro,PctAggro,CastIf, BeforeSpell, AfterSpell, BeforeEvent,AfterEvent, Reagent
+
+Dots/Debuffs
+======
+Ifs, MaxTries, CheckFor,CastIf, BeforeSpell, AfterSpell, BeforeEvent,AfterEvent, Reagent
+
+Abilities
+======
+Ifs, CastIf,CheckFor,PctAggro, BeforeSpell, AfterSpell, BeforeEvent,AfterEvent, Reagent
+
+Buffs
+=====
+Ifs, CheckFor, BeforeSpell, AfterSpell, BeforeEvent,AfterEvent, Reagent
+
 ## Descriptions
 
 ### /Ifs 
@@ -75,23 +96,3 @@ Pet Heal=Healing of Mikkily/HealPct|65
 ```
 
 
-
-Heals
-=====
-Ifs, HealPct, MinMana, CheckFor, BeforeSpell, AfterSpell, BeforeEvent,AfterEvent, Reagent
-
-Nukes
-=====
-Ifs,Delay,GiftOfMana,NoAggro,PctAggro,CastIf, BeforeSpell, AfterSpell, BeforeEvent,AfterEvent, Reagent
-
-Dots/Debuffs
-======
-Ifs, MaxTries, CheckFor,CastIf, BeforeSpell, AfterSpell, BeforeEvent,AfterEvent, Reagent
-
-Abilities
-======
-Ifs, CastIf,CheckFor,PctAggro, BeforeSpell, AfterSpell, BeforeEvent,AfterEvent, Reagent
-
-Buffs
-=====
-Ifs, CheckFor, BeforeSpell, AfterSpell, BeforeEvent,AfterEvent, Reagent
