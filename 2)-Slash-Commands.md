@@ -16,6 +16,7 @@ Optional params are denoted by square brackets thusly [optionalParam]
 /backoff
 /followme
 /followoff
+/chaseme
 
 all support the /all parameter, to broadcast to outside your group.
 
@@ -123,6 +124,8 @@ or
   ```
 
 # Other Commands #
+* /followme - have your toons follow you with afollow
+* /chaseme - have your toons follow you with mq2nav
 * /wiki [Laz] - launches this wiki page. launches the lazarus server wiki if the `Laz` parameter is used
 * /dropinvis - drops invisibility spells on all characters in your group
 * /shutdown - stops all E3 processing threads
