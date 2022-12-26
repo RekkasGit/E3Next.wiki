@@ -1,4 +1,4 @@
-### A List of valid options for each section in your config. This is not really formatted, but wanted it pasted somewhere.  -
+A List of valid options for each section in your config. This is not really formatted, but wanted it pasted somewhere.  -
 
 
 Heals
