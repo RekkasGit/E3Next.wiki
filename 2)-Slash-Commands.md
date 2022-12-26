@@ -34,8 +34,8 @@ or
 /dex bard01 /playmelody stop
 ```
 # Combat Commands #
-* /assistme - tells your characters to assist on your current target - cast spells, use abilities, etc.
-* /backoff - tells all your characters to stop assisting
+* /assistme - tells your characters to assist on your current target - cast spells, use abilities, etc. use /all flag for out of group.
+* /backoff - tells all your characters to stop assisting. use /all flag for out of group.
 * /buffme - tells your bot network to buff you.
 * /buffit - tells your bot network to buff target.
 * /dot, /dotson - tells your characters to cast their configured dots on your target
@@ -50,6 +50,7 @@ or
      * /nowcast me "spell name" ${Target.ID}
      * /nowcast rockn "spell name" ${Target.ID}
      * /nowcast all "spell name"
+     * /nowcast clerah "Turn Undead/Ifs|IsUndead" ${Target.ID}  //works with anything an ini can do!
 
 * /offassiston - tells your characters to cast spells in the `Off Assist Spells` section in their character ini on all current targets (default is on)
 * /offassistoff - tells your characters to stop casting `Off Assist Spells`
@@ -116,6 +117,10 @@ or
 * /quickburns - uses all burns defined in the `Quick Burns` section in your character ini
 * /longburns - uses all burns defined in the `Long Burns` section in your character ini
 * /fullburns - uses all burns defined in the `Full Burns` section in your character ini
+* NOTE for burns only/not also work. also timeout for if you want burns to turn off after a certain time.
+   ```csharp
+    /quickburns timeout=60 /only|yona
+  ```
 
 # Other Commands #
 * /wiki [Laz] - launches this wiki page. launches the lazarus server wiki if the `Laz` parameter is used
