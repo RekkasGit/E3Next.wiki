@@ -3,23 +3,63 @@ A List of valid options for each section in your config. This is not really form
 
 Heals
 =====
-Ifs, HealPct, MinMana, CheckFor, BeforeSpell, AfterSpell, BeforeEvent,AfterEvent, Reagent
+- Ifs
+- HealPct
+- MinMana 
+- CheckFor 
+- BeforeSpell
+- AfterSpell
+- BeforeEvent
+- AfterEvent
+- Reagent
 
 Nukes
 =====
-Ifs,Delay,GiftOfMana,NoAggro,PctAggro,CastIf, BeforeSpell, AfterSpell, BeforeEvent,AfterEvent, Reagent
+- Ifs
+- Delay
+- GiftOfMana
+- NoAggro
+- PctAggro
+- CastIf
+- BeforeSpell
+- AfterSpell
+- BeforeEvent
+- AfterEvent
+- Reagent
 
 Dots/Debuffs
 ======
-Ifs, MaxTries, CheckFor,CastIf, BeforeSpell, AfterSpell, BeforeEvent,AfterEvent, Reagent
+- Ifs
+- MaxTries
+- CheckFor
+- CastIf
+- BeforeSpell
+- AfterSpell
+- BeforeEvent
+- AfterEvent
+- Reagent
 
 Abilities
 ======
-Ifs, CastIf,CheckFor,PctAggro, BeforeSpell, AfterSpell, BeforeEvent,AfterEvent, Reagent
+- Ifs
+- CastIf
+- CheckFor
+- PctAggro
+- BeforeSpell
+- AfterSpell
+- BeforeEvent
+- AfterEvent
+- Reagent
 
 Buffs
 =====
-Ifs, CheckFor, BeforeSpell, AfterSpell, BeforeEvent,AfterEvent, Reagent
+- Ifs
+- CheckFor
+- BeforeSpell
+- AfterSpell
+- BeforeEvent
+- AfterEvent
+- Reagent
 
 ## Descriptions
 
