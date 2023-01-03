@@ -153,10 +153,13 @@ or
     * /queuecast all "Spell Name" - tells everyone to cast `Spell Name`
 * /dropbuff BuffName - drops `BuffName` on all your characters
 * /blockbuff BuffName - adds `BuffName` to the blocked buff list on all your toons - NOT the same as the everquest client spell block list
-* /giveme - gives a specified quantity of an item to you
+* /giveme - gives a specified quantity of an item to you or another toon
   * examples
-    * /giveme toon1 item n toon2 - tells `toon1` to give `n` `item`s too toon2 
-    * /giveme toon1 item n - tells `toon1` to give `n` `item`s to me
+    * /giveme toon1 item n toon2 - tells `toon1` to give `n` `item`s to toon2 
+    * /giveme toon1 item - tells `toon1` to give all (stackable) `item`s to me
+    * /giveme toon1 dc/diamond coin/diamond coins - tells `toon1` to give all dc to me
+    * /giveme toon1 pp/plat/platinum n - tells `toon1` to give `n` plat to me
+    * /giveme toon1 pp/plat/platinum - tells `toon1` to give all plat to me
 * /destroynorent - destroys the item on your cursor if it is a NO RENT item
 * /fds SlotName - links all your grouped characters' items in `SlotName` in group chat
   * valid slots: charm, leftear, head, face, rightear, neck, shoulder, arms, back, leftwrist, rightwrist, ranged, hands, mainhand, offhand, leftfinger, rightfinger, chest, legs, feet, waist, powersource, ammo, fingers, wrists, ears
