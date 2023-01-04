@@ -126,7 +126,9 @@ or
 
 # Other Commands #
 * /followme - have your toons follow you with afollow
-* /chaseme - have your toons follow you with mq2nav
+* /chaseme - have your toons follow you with mq2nav, min/max distance and nav stop distance set in general settings, /chaseme off to stop chasing
+* /anchoron - tell your group to anchor to your current target
+* /anchoroff - tell your group to stop anchoring to their anchor target
 * /wiki [Laz] - launches this wiki page. launches the lazarus server wiki if the `Laz` parameter is used
 * /dropinvis - drops invisibility spells on all characters in your group
 * /shutdown - stops all E3 processing threads
