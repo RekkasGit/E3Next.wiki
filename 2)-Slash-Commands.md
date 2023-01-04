@@ -31,8 +31,12 @@ NOTE this is currently a bard only command, so from your tank/other toons do
 /bct bard01 //playmelody stop
 
 or
-
 /dex bard01 /playmelody stop
+
+Note you can use a "force" parameter to bypass melody ifs. 
+
+/playmelody travel force
+
 ```
 # Combat Commands #
 * /assistme - tells your characters to assist on your current target - cast spells, use abilities, etc. use /all flag for out of group.
