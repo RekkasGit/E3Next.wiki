@@ -5,6 +5,13 @@
     <th>Step</th>
     <th>Picture</th>
   </tr>
+<tr>
+    <td>0. Edit your eqhosts.txt in your EQ directory to .
+<br/>[LoginServer]
+Host=login.projecteq.net:5999
+</td>
+    <td><img src="https://user-images.githubusercontent.com/4657161/210896644-58ddd352-e2a7-42d6-b622-d0dd7353d720.png"></td>
+  </tr>
   <tr>
     <td>1. Right click on the MQ2 system tray icon and make sure AutoLogin is set to enabled. Click to enable if it's not already enabled.</td>
     <td><img src="https://user-images.githubusercontent.com/79019150/201558782-0e523d1b-6c9a-4f59-8e22-5332324ea711.png"></td>
