@@ -135,4 +135,56 @@ Use the heal if the target is below the specified HealPct.
 Pet Heal=Healing of Mikkily/HealPct|65
 ```
 
+Cures
+=====
+```csharp
+[Cures]
+AutoRadiant (On/Off)=On
+Cure=Remove Greater Curse/Hordester/CheckFor|Fabled Destruction/Gem|12
+Cure=Remove Greater Curse/Rekken/CheckFor|Fabled Destruction/Gem|12
+Cure=Remove Greater Curse/Clerah/CheckFor|Fabled Destruction/Gem|12
+Cure=Remove Greater Curse/Shadowvine/CheckFor|Fabled Destruction/Gem|12
+Cure=Remove Greater Curse/Yona/CheckFor|Fabled Destruction/Gem|12
+Cure=Remove Greater Curse/Dori/CheckFor|Fabled Destruction/Gem|12
+CureAll=Remove Greater Curse/CheckFor|Relinquish Spirit/Gem|12
+CureAll=Remove Greater Curse/CheckFor|Torment of Body/Gem|12
+CureAll=Remove Greater Curse/CheckFor|Fabled Destruction/Gem|12
+CureAll=Remove Greater Curse/CheckFor|Wanton Destruction/Gem|12
+RadiantCure=Fulmination/MinSick|1/Zone|txevu
+RadiantCure=Fabled Destruction/MinSick|1/Zone|Unrest
+RadiantCure=Packmaster's Curse/MinSick|1/Zone|anguish
+RadiantCure=Wanton Destruction/MinSick|1/Zone|anguish
+RadiantCure=Mark of Death/MinSick|1/Zone|anguish
+CurseCounters=Remove Greater Curse/Gem|12
+CurseCountersIgnore=
+PoisonCounters=Word of Restoration/Gem|4
+DiseaseCounters=Word of Restoration/Gem|4
+PoisonCountersIgnore=
+DiseaseCountersIgnore=
+```
+Current priority order
+```csharp
+public static void Check_Cures()
+{
+
+	if (!e3util.ShouldCheck(ref _nextRCureCheck, _nexRCureCheckInterval)) return;
+	if (!E3.ActionTaken) CheckRadiant();
+	if (!E3.ActionTaken) CheckNormalCures();
+	if (!E3.ActionTaken) CheckCounterCures();
+	if (!E3.ActionTaken) CheckNormalCureAll();
+
+}
+```
+
+1) "Cure=" Specify a cure to a particular debuff to a particular person(this has higher prio)
+1) "CureAll=" Specify a cure to a particular debuff to anyone in group(this has higher prio)
+3) "RadiantCure=" Specify a type of debuff to use radiant cure if at least this many people have it. 
+4) "CurseCounters=" And the other types. Use spell(s) to try and cure if you see this type of debuff counter on a toon in group.
+5) "CurseCountersIgnore=" If you see this debuff type with counter don't try and cure. 
+
+The Ignore is in case you don't want to cure this type of counter if this debuff is on.
+Maybe removing the debuff will be bad. 
+maybe it has 999 counters like in GoD and is reapplied every few seconds.
+
+* Note you can have multiple Counter type spells.
 
