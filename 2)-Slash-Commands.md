@@ -66,6 +66,9 @@ Note you can use a "force" parameter to bypass melody ifs.
   * examples
      * /rezit (will try to rez your current target on the toon the command was issued from)
      * /rezit toonname (will send a message to have the specified toon try to rez your current target)
+* /aerez - Will try and rez everyone around you.
+* /grez - Will try and rez all group members around you.
+* /rrez - Will try and rez all raid members around you.
 * /swarmpets - uses the following swarm pet spells
   * Pets
     * Swarm of Decay
