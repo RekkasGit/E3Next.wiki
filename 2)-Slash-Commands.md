@@ -40,6 +40,11 @@ Note you can use a "force" parameter to bypass melody ifs.
 ```
 # Combat Commands #
 * /assistme - tells your characters to assist on your current target - cast spells, use abilities, etc. use /all flag for out of group.
+* /assisttype - change assisttype to whatever is specified, until e3 is reloaded or restarted
+  * examples - melee, autofire and ranged are the only valid options currently
+    * /assisttype Shenbzr melee - changes Shenbzr to melee assist
+    * /assisttype Shenrng autofire - changes Shenrng to autofire assist
+    * /assisttype ranged - changes assisttype to ranged for the character run from 
 * /backoff - tells all your characters to stop assisting. use /all flag for out of group.
 * /buffme - tells your bot network to buff you.
 * /buffit - tells your bot network to buff target.
