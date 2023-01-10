@@ -138,7 +138,9 @@ Note you can use a "force" parameter to bypass melody ifs.
 
 # Other Commands #
 * /followme - have your toons follow you with afollow
-* /chaseme - have your toons follow you with mq2nav, min/max distance and nav stop distance set in general settings, /chaseme off to stop chasing
+  *  /followoff to stop afollow
+* /chaseme - have your toons follow you with mq2nav, min/max distance and nav stop distance set in general settings
+  * /chaseme off to stop chasing
 * /anchoron - tell your group to anchor to your current target
 * /anchoroff - tell your group to stop anchoring to their anchor target
 * /wiki [Laz] - launches this wiki page. launches the lazarus server wiki if the `Laz` parameter is used
