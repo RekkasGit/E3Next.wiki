@@ -110,7 +110,7 @@ Main=Heartslit/Reagent|CLASS 3 Wood Silver Tip Arrow
 ### /MaxTries 
 Specify the maximum number of tries before moving on to the next spell/ability
 ```
-Debuff on Command=Glacier BreathMaxTries|3
+Debuff on Command=Glacier Breath/MaxTries|3
 ```
 ### /NoAggro 
 Don't use the ability/spell if you are the mob's target
