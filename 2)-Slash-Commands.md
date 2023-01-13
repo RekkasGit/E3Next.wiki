@@ -197,6 +197,8 @@ Note you can use a "force" parameter to bypass melody ifs.
 * /lootkeep - adds current item on cursor to loot settings.ini marked as Keep and auto-inventories the item
 * /lootsell - adds current item on cursor to loot settings.ini marked as Sell and auto-inventories the item
 * /lootskip - adds current item on cursor to loot settings.ini marked as Skip, leaves item on cursor
+* /autosell - Sell items to the currently targeted vendor that are marked as sell in your loot settings. 
+
 * /wipe - temporarily turns off auto rez - turns back on automatically the next time you zone
   * only has any affect if you have auto rez turned on
 * /autorezon - turns auto rez back on
