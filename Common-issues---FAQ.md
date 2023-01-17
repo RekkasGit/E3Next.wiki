@@ -24,6 +24,6 @@ This page is meant to be a quick reference for some common issues.
 
 
 * Try turning on Direct Play as a legacy Windows feature https://recordit.co/rWl4oWpiXS
-* Try minimizing the global load for mod - this is about as bare bones as you can get.  Make a backup of the existing GlobalLoad.txt in your EQ\Resources directory and replace with this one
+* Try minimizing the global load for models - this is about as bare bones as you can get.  Make a backup of the existing GlobalLoad.txt in your EQ\Resources directory and replace with this one
 [GlobalLoad.txt](https://github.com/RekkasGit/E3Next/files/10429636/GlobalLoad.txt)
 (this will disable a lot of models, get used to seeing human male warriors running around, if that's important to you, do this last)
