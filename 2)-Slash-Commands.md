@@ -141,8 +141,10 @@ Note you can use a "force" parameter to bypass melody ifs.
   *  /followoff to stop afollow
 * /chaseme - have your toons follow you with mq2nav, min/max distance and nav stop distance set in general settings
   * /chaseme off to stop chasing
-* /anchoron - tell your group to anchor to your current target
-* /anchoroff - tell your group to stop anchoring to their anchor target
+* /anchoron 
+  * With yourself targeted or NO target - will anchor to your current XYZ location
+  * With another spawn targeted, will set anchor to that spawn ID
+  * /anchoroff - tell your group to stop anchoring 
 * /wiki [Laz] - launches this wiki page. launches the lazarus server wiki if the `Laz` parameter is used
 * /dropinvis - drops invisibility spells on all characters in your group
 * /shutdown - stops all E3 processing threads
@@ -204,6 +206,9 @@ Note you can use a "force" parameter to bypass melody ifs.
 * /autorezon - turns auto rez back on
   * only has any affect if you have auto rez turned on
 * /gathercorpses - summons all corpses within 100 units to you, and sends out a chat event for others to grant you permission to drag their corpse
+* /coth
+  * /coth <charactername> - will summon that character to you if they're in your group and you have a LDON aug or the COTH spell/AA
+  * /coth group - will cycle through all members of your group and summon them if they're more than 50 units away or not in LOS.  Does not currently implement the mage group coth ability in any capacity.
 
 # Generic Command Parameters #
 * The following commands support the usage of /only and /not
