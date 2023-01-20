@@ -157,6 +157,10 @@ Note you can use a "force" parameter to bypass melody ifs.
              General Settings_AOE.ini
              Advanced Settings_AOE.ini
 ```
+* /e3settings createdefault <br/>
+    This will create a new file called "General Settings_default.ini" 
+    This will have all new options for you to copy over to your current General settings.ini
+
 * /debug - turns on logging messages to the macroquest window
 * /pizza - ??
 * /yes - tells all your characters to click yes on any open dialog window
@@ -196,10 +200,11 @@ Note you can use a "force" parameter to bypass melody ifs.
 * /upgrade SlotName ItemName - unequips your old item from `SlotName`, removes augs, puts the augs in `ItemName` and equips it
   * valid slots: charm, leftear, head, face, rightear, neck, shoulder, arms, back, leftwrist, rightwrist, ranged, hands, mainhand, offhand, leftfinger, rightfinger, chest, legs, feet, waist, powersource, ammo
   * NOTE: this is dependant on having enough Perfected Augmentation Distillers in your inventory to de-aug your old item
-* /looton [toon] - turns autolooting on 
+* /looton [toon] (force)- turns autolooting on 
   * examples
     * /looton - turns autolooting on for you
     * /looton toon - turns autolooting on for `toon`
+    * /looton toon force - turns on autlooting for `toon` and forces a full reset
 * /lootoff [toon] - turns autolooting off
   * examples
     * /lootoff - turns autolooting off for you
@@ -225,6 +230,9 @@ Note you can use a "force" parameter to bypass melody ifs.
   * all burn commands
   * /chaseme
   * /followme 
+  * /cleartargets
+  * /anchoron
+  * /anchoroff
   * Example usage:
     * /followme /only|Soandso
     * /assistme /not|MNK
