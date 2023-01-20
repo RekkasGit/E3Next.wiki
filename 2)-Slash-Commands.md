@@ -149,6 +149,14 @@ Note you can use a "force" parameter to bypass melody ifs.
 * /dropinvis - drops invisibility spells on all characters in your group
 * /shutdown - stops all E3 processing threads
 * /e3reload - reloads character settings, general settings, and advanced settings files
+* /e3reload (template)
+    You can now create templates/setups for different type of events. 
+    example: /e3reload aoe. This will create (if they don't exist) and swap to
+```
+             <character>_Lazaraus_AOE.ini
+             General Settings_AOE.ini
+             Advanced Settings_AOE.ini
+```
 * /debug - turns on logging messages to the macroquest window
 * /pizza - ??
 * /yes - tells all your characters to click yes on any open dialog window
