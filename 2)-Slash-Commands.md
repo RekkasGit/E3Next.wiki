@@ -145,7 +145,8 @@ Note you can use a "force" parameter to bypass melody ifs.
   * With yourself targeted or NO target - will anchor to your current XYZ location
   * With another spawn targeted, will set anchor to that spawn ID
   * /anchoroff - tell your group to stop anchoring 
-* /wiki [Laz] - launches this wiki page. launches the lazarus server wiki if the `Laz` parameter is used
+* /wiki [Laz] - launches this wiki page. launches the Lazarus server wiki if the `Laz` parameter is used
+* /baz - launches the Lazarus server's bazaar page. 
 * /dropinvis - drops invisibility spells on all characters in your group
 * /shutdown - stops all E3 processing threads
 * /e3reload - reloads character settings, general settings, and advanced settings files
