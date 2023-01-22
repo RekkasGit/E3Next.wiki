@@ -1,7 +1,7 @@
 This page is meant to be a quick reference for some common issues.
 
 # MQ2Mono isn't loading in plugins. 
-Install the VC redist  and restart. <br/>
+Install the VC redist  and restart. You will probably just need the x86 version. <br/>
 https://aka.ms/vs/17/release/vc_redist.x86.exe <br/>
 https://aka.ms/vs/17/release/vc_redist.x64.exe <br/>
 
