@@ -2,8 +2,8 @@ This page is meant to be a quick reference for some common issues.
 
 # MQ2Mono isn't loading in plugins. 
 Install the VC redist  and restart. <br/>
-https://aka.ms/vs/17/release/vc_redist.x86.exe
-https://aka.ms/vs/17/release/vc_redist.x64.exe
+https://aka.ms/vs/17/release/vc_redist.x86.exe <br/>
+https://aka.ms/vs/17/release/vc_redist.x64.exe <br/>
 
 #  Map isn't showing any spawns
 * Make sure you have MQ2Maps loaded by issuing a /maps command.  If you see a Usage: /mapshow [spawnfilter|reset|repeat] then the plugin is loaded.
