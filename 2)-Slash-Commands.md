@@ -215,6 +215,8 @@ Note you can use a "force" parameter to bypass melody ifs.
 * /lootskip - adds current item on cursor to loot settings.ini marked as Skip, leaves item on cursor
 * /autosell - Sell items to the currently targeted vendor that are marked as sell in your loot settings. 
 
+* /autostack - stacks stackable items in your bank
+
 * /wipe - temporarily turns off auto rez - turns back on automatically the next time you zone
   * only has any affect if you have auto rez turned on
 * /autorezon - turns auto rez back on
