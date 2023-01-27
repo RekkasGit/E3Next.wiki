@@ -2,8 +2,8 @@
 ## Pet Weapons
 ### On Demand
 ### Note: Pets are also equipped with armor and focus items
-* /t mage armpet will give default (fire/water) weapons
-* /t mage armpet primary|secondary will give the specified weapons - valid values are 
+* `/t mage armpet` will give default (fire/water) weapons
+* `/t mage armpet primary|secondary` will give the specified weapons - valid values are 
   * Fire = Summoned: Fist of Flame
   * Water = Summoned: Orb of Chilling Water
   * Shield = Summoned: Buckler of Draining Defense
@@ -13,11 +13,11 @@
   * Dispel = Summoned: Wand of Dismissal
   * Snare = Summoned: Tendon Carver
 
-* /g armpet with the same parameters
+* `/g armpet` with the same parameters
 ### Configured
 * The following commands will give configured weapons, as well as armor and focus items
-  * /g armpets
-  * /t mage armpets
+  * `/g armpets`
+  * `/t mage armpets`
 
   * Sample ini configuration
    ```[Magician]
