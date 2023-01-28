@@ -67,6 +67,7 @@ Note you can use a "force" parameter to bypass melody ifs.
 * /offassistignore - Ignore SpawnID's from having off assist debuff/dots from landing on the target. Cleared after combat.
 * /cleartargets - tells your characters to kill all aggressive targets within 60 units
   * `/cleartargets noface` will stop the /face fast command issued every time an assist call is made
+  * `/cleartargets stick` will issue a stick command based on your Character MeleeStickPoint and MeleeDistance ini settings
 * /rezit - uses any available rez abilities/items to  rez your current target or tells
   * examples
      * /rezit (will try to rez your current target on the toon the command was issued from)
