@@ -3,7 +3,7 @@
 ### On Demand
 ### Note: Pets are also equipped with armor and focus items
 * `/t mage armpet` will give default (fire/water) weapons
-* `/t mage armpet primary|secondary` will give the specified weapons - valid values are 
+* `/t mage armpet primary|secondary` will give the specified weapons, armor, and focus items - valid values are 
   * Fire = Summoned: Fist of Flame
   * Water = Summoned: Orb of Chilling Water
   * Shield = Summoned: Buckler of Draining Defense
