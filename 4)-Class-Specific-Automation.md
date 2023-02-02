@@ -19,7 +19,7 @@
   * `/g armpets`
   * `/t mage armpets`
 
-  * Sample ini configuration
+  * Sample ini configuration - **note: The pet owner name is what goes in the ini**
    ```[Magician]
      Auto-Pet Weapons (On/Off)=On
      Pet Weapons=Rocky/Fire|Fire
