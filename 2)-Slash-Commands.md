@@ -149,6 +149,7 @@ Note you can use a "force" parameter to bypass melody ifs.
 * /wiki [Laz] - launches this wiki page. launches the Lazarus server wiki if the `Laz` parameter is used
 * /baz - launches the Lazarus server's bazaar page. 
 * /dropinvis - drops invisibility spells on all characters in your group
+* /droplev- drops levitate spells on all characters in your group
 * /shutdown - stops all E3 processing threads
 * /e3reload - reloads character settings, general settings, and advanced settings files
 * /e3reload (template)
