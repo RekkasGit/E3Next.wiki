@@ -138,6 +138,7 @@ Note you can use a "force" parameter to bypass melody ifs.
   ```
 
 # Other Commands #
+* /clickit - click the nearest door
 * /followme - have your toons follow you with afollow
   *  /followoff to stop afollow
 * /chaseme - have your toons follow you with mq2nav, min/max distance and nav stop distance set in general settings
