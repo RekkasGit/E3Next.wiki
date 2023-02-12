@@ -228,6 +228,9 @@ Note you can use a "force" parameter to bypass melody ifs.
 * /coth
   * /coth <charactername> - will summon that character to you if they're in your group and you have a LDON aug or the COTH spell/AA
   * /coth group - will cycle through all members of your group and summon them if they're more than 50 units away or not in LOS.  Does not currently implement the mage group coth ability in any capacity.
+* /e3varset key value - Sets an in memory variable that you can access via [Ifs] statements in your character ini file.
+* /e3varclear key/all - Clears an in memory variable, use "all" to empty collection
+* /e3varlist - List all in memory variables.
 
 # Generic Command Parameters #
 * The following commands support the usage of /only and /not
