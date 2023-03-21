@@ -77,24 +77,13 @@ Note you can use a "force" parameter to bypass melody ifs.
 * /rrez - Will try and rez all raid members around you.
 * /swarmpets - uses the following swarm pet spells
   * Pets
-    * Swarm of Decay
-    * Rise of Bones
-    * Graverobber's Icon
-    * Soulwhisper 
-    * Deathwhisper
-    * Wake the Dead
-    * Spirit Call
-    * Shattered Gnoll Slayer
-    * Call of Xuzl
-    * Song of Stone
-    * Tarnished Skeleton Key
-    * Celestial Hammer
-    * Graverobber's Icon
-    * Battered Smuggler's Barrel
-    * Phantasmal Opponent
-    * Projection of Piety
-    * Spirits of Nature 
-    * Nature's Guardian
+```
+    "Servant of Ro","Host of the Elements",
+         "Swarm of Decay","Rise of Bones","Graverobber's Icon","Soulwhisper","Deathwhisper",
+         "Wake the Dead","Spirit Call", "Shattered Gnoll Slayer", "Call of Xuzl","Song of Stone",
+         "Tarnished Skeleton Key","Celestial Hammer","Graverobber's Icon","Battered Smuggler's Barrel",
+         "Phantasmal Opponent","Projection of Piety","Spirits of Nature", "Nature's Guardian"
+```
 * /epicburns - uses the following anguish BP clicks and epic weapon clicks
   * Anguish BP's
     * Bladewhisper Chain Vest of Journeys
