@@ -134,8 +134,8 @@ Use the heal if the target is below the specified HealPct.
 ```
 Pet Heal=Healing of Mikkily/HealPct|65
 ```
-Delay
-=====
+### /Delay
+
 ![image](https://user-images.githubusercontent.com/4657161/228689680-7372dce7-326b-4877-b201-c6f30a08445c.png)
 
 Cures
