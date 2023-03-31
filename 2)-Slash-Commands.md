@@ -40,6 +40,9 @@ Note you can use a "force" parameter to bypass melody ifs.
 ```
 # Combat Commands #
 * /assistme - tells your characters to assist on your current target - cast spells, use abilities, etc. use /all flag for out of group.
+
+* /assistme /ignoreme - tells your characters to assist your current target, ignore your driver.
+
 * /assisttype - change assisttype to whatever is specified, until e3 is reloaded or restarted
   * examples - melee, autofire and ranged are the only valid options currently
     * /assisttype Shenbzr melee - changes Shenbzr to melee assist
