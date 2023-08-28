@@ -27,7 +27,6 @@ if on lazarus here is a more trimmed down global load that retains MOST of the m
 
 * If using frame limiter (highly recommended), disable particle effects on background characters. 
 
-![image](https://user-images.githubusercontent.com/11466855/212770992-99f3c319-cd32-4c1e-b802-d61f6f7fe674.png)
 * Frame limiter settings - Want background frame limiting enabled, low Target FPS, and want minimum simulation rate under advanced option at least 30 FPS
 
 ![image](https://user-images.githubusercontent.com/11466855/212771834-58a5a5a9-4846-4f0c-bbdb-baf6d25e5b04.png)
