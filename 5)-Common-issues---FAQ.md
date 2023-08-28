@@ -17,21 +17,20 @@ https://aka.ms/vs/17/release/vc_redist.x64.exe <br/>
 ![image](https://user-images.githubusercontent.com/4657161/209440047-af2d230e-4d92-4627-9593-67f88ed2c300.png)
 
 # Common crashing issues
-* If using frame limiter (highly recommended), disable particle effects on background characters. 
 
-![image](https://user-images.githubusercontent.com/11466855/212771546-4047a0ec-720a-4ce1-a1f3-1e3607e1e35b.png)
-* Try enabling stick figures (this is a good performance boost on background characters) 
-
-![image](https://user-images.githubusercontent.com/11466855/212770992-99f3c319-cd32-4c1e-b802-d61f6f7fe674.png)
-* Frame limiter settings - Want background frame limiting enabled, low Target FPS, and want minimum simulation rate under advanced option at least 30 FPS
-
-![image](https://user-images.githubusercontent.com/11466855/212771834-58a5a5a9-4846-4f0c-bbdb-baf6d25e5b04.png)
-
-
-* Try turning on Direct Play as a legacy Windows feature https://recordit.co/rWl4oWpiXS
 * Try minimizing the global load for models - this is about as bare bones as you can get.  Make a backup of the existing GlobalLoad.txt in your EQ\Resources directory and replace with this one
 [GlobalLoad.txt](https://github.com/RekkasGit/E3Next/files/10429636/GlobalLoad.txt)
 (this will disable a lot of models, get used to seeing human male warriors running around, if that's important to you, do this last)
 
 if on lazarus here is a more trimmed down global load that retains MOST of the models
 [NewGlobalLoads-2023-04-17.zip](https://github.com/RekkasGit/E3Next/files/12453854/NewGlobalLoads-2023-04-17.zip)
+
+* If using frame limiter (highly recommended), disable particle effects on background characters. 
+
+![image](https://user-images.githubusercontent.com/11466855/212770992-99f3c319-cd32-4c1e-b802-d61f6f7fe674.png)
+* Frame limiter settings - Want background frame limiting enabled, low Target FPS, and want minimum simulation rate under advanced option at least 30 FPS
+
+![image](https://user-images.githubusercontent.com/11466855/212771834-58a5a5a9-4846-4f0c-bbdb-baf6d25e5b04.png)
+
+* Try turning on Direct Play as a legacy Windows feature https://recordit.co/rWl4oWpiXS
+
