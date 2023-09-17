@@ -64,7 +64,7 @@ Note you can use a "force" parameter to bypass melody ifs.
      * /nowcast rockn "spell name" ${Target.ID}
      * /nowcast all "spell name"
      * /nowcast clerah "Turn Undead/Ifs|IsUndead" ${Target.ID}  //works with anything an ini can do!
-
+* /scatter - moves toons in a random direction from yours, 10 units by default. 
 * /offassiston - tells your characters to cast spells in the `Off Assist Spells` section in their character ini on all current targets (default is on)
 * /offassistoff - tells your characters to stop casting `Off Assist Spells`
 * /offassistignore - Ignore SpawnID's from having off assist debuff/dots from landing on the target. Cleared after combat.
