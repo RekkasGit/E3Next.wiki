@@ -12,6 +12,11 @@ https://aka.ms/vs/17/release/vc_redist.x64.exe <br/>
 
 
 #  My MQ2Nav isn't working
+
+* Be sure you have the nav meshes in the first place. 
+
+https://github.com/Ewiclip/lazarus_navmesh/archive/refs/heads/main.zip
+
 * Place the MQ2Nav folder in /resources/, so final result would be /resources/mq2nav
 
 ![image](https://user-images.githubusercontent.com/4657161/209440047-af2d230e-4d92-4627-9593-67f88ed2c300.png)
