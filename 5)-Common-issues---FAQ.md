@@ -29,7 +29,7 @@ https://github.com/Ewiclip/lazarus_navmesh/archive/refs/heads/main.zip
 * Minimizing the global load for models (details below) <br/>
 ============================== <br/>
 * <a href="https://ntcore.com/?page_id=371"> 4gb patch Webpage </a>
-* <a href="https://github.com/RekkasGit/E3Next/files/12749369/eqgame.zip"> Eqgame.exe already patched if you don't want to do it yourself </a>
+* <a href="https://github.com/RekkasGit/E3Next/files/12749369/eqgame.zip"> Eqgame.exe already patched if you don't want to do it yourself (RoF2 client) </a>
 
 * if on lazarus here is a more trimmed down global load that retains MOST of the models
 [NewGlobalLoads_2023-09-25.zip](https://github.com/RekkasGit/E3Next/files/12749381/NewGlobalLoads_2023-09-25.zip)
