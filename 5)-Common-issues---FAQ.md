@@ -23,11 +23,12 @@ https://github.com/Ewiclip/lazarus_navmesh/archive/refs/heads/main.zip
 
 # Common crashing issues
 
-* Most crashes are caused by the 32 bit process and out of memory errors.  (the two below will resolve most crashing issues)
-
+* Most crashes are caused by the 32 bit process and out of memory errors.  (the three below will resolve most crashing issues)
+* Use 4gb patch on the RoF2 client exe (eqgame.exe)
 * Use old models
-* Minimizing the global load for models (details below)
-
+* Minimizing the global load for models (details below) <br/>
+============================== <br/>
+* <a href="https://ntcore.com/?page_id=371"> 4gb patch Webpage </a>
 * if on lazarus here is a more trimmed down global load that retains MOST of the models
 [NewGlobalLoads-2023-04-17.zip](https://github.com/RekkasGit/E3Next/files/12453854/NewGlobalLoads-2023-04-17.zip)
 * if not or you want as bare bones as you can get.  Make a backup of the existing GlobalLoad.txt in your EQ\Resources directory and replace with this one
