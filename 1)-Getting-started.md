@@ -1,4 +1,9 @@
 # Steps for Getting started
+
+Join us on discord to ask questions and get help!
+
+https://discord.gg/QGdfYUTvRM
+
 ****Right click on images and open in a new tab to see a larger version.****
 <table>
   <tr>
