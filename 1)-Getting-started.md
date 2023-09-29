@@ -47,5 +47,4 @@
 
 <td><img src="https://github.com/RekkasGit/E3Next/assets/4657161/14757802-6f71-4309-9e24-509125e8f012"/></td></td>
   </tr>
-https://github.com/Ewiclip/lazarus_navmesh/archive/refs/heads/main.zip
 </table>
