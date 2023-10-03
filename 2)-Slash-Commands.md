@@ -227,7 +227,7 @@ Note you can use a "force" parameter to bypass melody ifs.
     * /quickburns /not|Healers /exclude|Uberhealer1
 
 # E3Chat Chat Commands #
-
+ *EQBC USERS - Double Slash(//) is no longer the proper syntax. Use Only a single slash(/) now*
 * `/e3bc Hi there!` -  broadcast "Hi There!" to all not including yourself.
      * Was EQBC: `/bc` 
 * `/e3bc /command` - broadcast command to all not including yourself, they will then intern run command.
