@@ -225,35 +225,35 @@ Note you can use a "force" parameter to bypass melody ifs.
 
 # E3Chat Chat Commands #
  *EQBC USERS - Double Slash(//) is no longer the proper syntax. Use Only a single slash(/) now*
-* `/e3bc Hi there!` -  broadcast "Hi There!" to all not including yourself.
+* /e3bc *Hi there!* -  broadcast "Hi There!" to all not including yourself.
      * Was EQBC: `/bc` 
-* `/e3bc /command` - broadcast command to all not including yourself, they will then intern run command.
+* /e3bc */command* - broadcast command to all not including yourself, they will then intern run command.
     * Was EQBC: `/bca` 
-* `/e3bct *CharacterName* Hi there` - Broadcast "Hi There" to an individual toon.
+* /e3bct *[toon] Hi there* - Broadcast "Hi There" to an individual toon.
     * Was EQBC: `/bct` 
     * Was DNET: `/dt`  
-* `/e3bct *CharacterName* /command` - Broadcast a command to an individual toon, who will then run the command.
+* /e3bct *[toon] /command* - Broadcast a command to an individual toon, who will then run the command.
     * Was EQBC: `/bct` 
     * Was DNET: `/dex`  
-* `/e3bca` - broadcast to all but yourself. (left this way for compatibility reasons)
+* /e3bca - broadcast to all but yourself. (left this way for compatibility reasons)
     * Was EQBC: `/bca` 
     * Was DNET: `/dge`  
-* `/e3bcaa` - broadcast to all including yourself.
+* /e3bcaa - broadcast to all including yourself.
     * Was EQBC: `/bcaa` 
     * Was DNET: `/dgae`  
-* `/e3bcg` - broadcast to group, excluding yourself
+* /e3bcg - broadcast to group, excluding yourself
     * Was EQBC: `/bcg` 
     * Was DNET: `/dgge`  
-* `/e3bcga` - broadcast to group, including yourself
+* /e3bcga - broadcast to group, including yourself
     * Was EQBC: `/bcga` 
     * Was DNET: `/dgga`  
-* `/e3bcgz` - broadcast to group, in zone only
+* /e3bcgz - broadcast to group, in zone only
     * Was EQBC: `/bcz` 
     * Was DNET: `/dgze`  
-* `/e3bcgza` - broadcast to group, in zone only, including yourself
+* /e3bcgza - broadcast to group, in zone only, including yourself
     * Was EQBC: `/bcza` 
     * Was DNET: `/dgza`  
-* `/e3bcza` - broadcast to all in the zone only, including yourself
+* /e3bcza - broadcast to all in the zone only, including yourself
     * Was EQBC: `/bcza` 
     * Was DNET: `/dgza`
 
