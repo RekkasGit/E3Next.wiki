@@ -28,10 +28,7 @@ all support the /all parameter, to broadcast to outside your group.
 
 NOTE this is currently a bard only command, so from your tank/other toons do 
 ```csharp
-/bct bard01 //playmelody stop
-
-or
-/dex bard01 /playmelody stop
+/e3bct bard01 //playmelody stop
 
 Note you can use a "force" parameter to bypass melody ifs. 
 
