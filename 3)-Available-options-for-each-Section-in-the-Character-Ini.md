@@ -60,6 +60,7 @@ Buffs
 - BeforeEvent
 - AfterEvent
 - Reagent
+- MinDurationBeforeRecast
 
 ## Descriptions
 
@@ -80,6 +81,10 @@ In the example below, the toon will NOT cast Zan Fi's Whistle if Infusion of Thu
 Combat Buff=Zan Fi's Whistle/CheckFor|Infusion of Thunder
 
 Main=Scent of Terris/CheckFor|Scent of Terris
+```
+In the below example you can see how to use CheckFor, for multiple checks
+```
+Combat Buff=Frantic Flames/Rekken/Gem|3/CheckFor|Frantic Flames,Furious Flames,Ferocious Flames,Fanatical Flame
 ```
 
 ### /BeforeSpell/AfterSpell 
@@ -133,6 +138,11 @@ Main=Molten Orb/CastIf|Malosinia
 Use the heal if the target is below the specified HealPct.
 ```
 Pet Heal=Healing of Mikkily/HealPct|65
+```
+### MinDurationBeforeRecast
+This will allow you to specify the amount of time(in seconds) before you want to cast a refresh of this buff.
+```
+Bot Buff=Spirit of Bih`Li/Rekken/MinDurationBeforeRecast|60
 ```
 ### /Delay
 
