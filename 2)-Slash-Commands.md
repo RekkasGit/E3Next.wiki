@@ -143,21 +143,7 @@ Note you can use a "force" parameter to bypass melody ifs.
 * /baz - launches the Lazarus server's bazaar page. 
 * /dropinvis - drops invisibility spells on all characters in your group
 * /droplev- drops levitate spells on all characters in your group
-* /shutdown - stops all E3 processing threads
-* /e3reload - reloads character settings, general settings, and advanced settings files
-* /e3reload (template)
-    You can now create templates/setups for different type of events. 
-    example: /e3reload aoe. This will create (if they don't exist) and swap to
-```
-             <character>_Lazaraus_AOE.ini
-             General Settings_AOE.ini
-             Advanced Settings_AOE.ini
-```
-* /e3settings createdefault <br/>
-    This will create a new file called "General Settings_default.ini" 
-    This will have all new options for you to copy over to your current General settings.ini
 
-* /debug - turns on logging messages to the macroquest window
 * /pizza - ??
 * /yes - tells all your characters to click yes on any open dialog window
 * /no - tells all your characters to click no on any open dialog window
@@ -223,6 +209,7 @@ Note you can use a "force" parameter to bypass melody ifs.
 * /e3varset key value - Sets an in memory variable that you can access via [Ifs] statements in your character ini file.
 * /e3varclear key/all - Clears an in memory variable, use "all" to empty collection
 * /e3varlist - List all in memory variables.
+* /e3treport - This allows you to see what timers and charges are left on items you setup to report in Characters [Report] INI Section.
 
 # Generic Command Parameters #
 * The following commands support the usage of /only and /not
@@ -272,3 +259,27 @@ Note you can use a "force" parameter to bypass melody ifs.
 * `/e3bcza` - broadcast to all in the zone only, including yourself
     * Was EQBC: `/bcza` 
     * Was DNET: `/dgza`
+
+# System Commands #
+* /mono e3 - Will start E3, and restart it if already running.
+* /e3ui - opens up the External UI Window.
+* /debug - turns on logging messages to the macroquest window
+* /shutdown - stops all E3 processing threads
+  * [**For Debug Only**] Can shutdown specific threads now; if you use these, you will have to restart E3 to get them back. 
+    * /shutdown pubserver
+    * /shutdown pubclient
+    * /shutdown shareddata
+    * /shutdown routerserver
+* /e3reload - reloads character settings, general settings, and advanced settings files
+* /e3reload (template)
+    You can now create templates/setups for different type of events. 
+    example: /e3reload aoe. This will create (if they don't exist) and swap to
+```
+             <character>_Lazaraus_AOE.ini
+             General Settings_AOE.ini
+             Advanced Settings_AOE.ini
+```
+* /e3settings createdefault <br/>
+    This will create a new file called "General Settings_default.ini" 
+    This will have all new options for you to copy over to your current General settings.ini
+
