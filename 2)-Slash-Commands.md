@@ -245,7 +245,7 @@ Note you can use a "force" parameter to bypass melody ifs.
      * Was EQBC: `/bc` 
 * `/e3bc /command` - broadcast command to all not including yourself, they will then intern run command.
     * Was EQBC: `/bca` 
-* `/e3bct CharacterName Hi there` - Broadcast "Hi There" to an individual toon.
+* `/e3bct *CharacterName* Hi there` - Broadcast "Hi There" to an individual toon.
     * Was EQBC: `/bct` 
     * Was DNET: `/dt`  
 * `/e3bct *CharacterName* /command` - Broadcast a command to an individual toon, who will then run the command.
