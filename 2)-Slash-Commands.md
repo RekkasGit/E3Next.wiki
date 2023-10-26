@@ -1,282 +1,104 @@
-### A list of helpful commands to help you on your e3 journey -
 
+# Definintions
+|Command  |Box <br> Types |Parameter <br>Support  |Description |
+|:--------|:----------------:|:---------------------:|:-----------|
+|BOX TYPE EXAMPLES| *Self* <br> *Group* <br> *Me* <br> *CHAR1* || These Box Types defines what bots/characters are effected when command is triggered: <br><br> &nbsp; - **Self**: When running this command the character running it is consider the source/target. <br> &nbsp; - **Group**: When this commmand all the characters int he group are consider source/target. Parameters cen be leverage to expand or limit. <br>  &nbsp; - **Me**: When command cannot auto detect self and you want yourself as target/source. <br>  &nbsp; - **CHAR1** When you want your command to run at or as a certian target/source.
+|PARAM EXAMPLES| |/all<br>/ignoreme<br>/not\|<br>/only\| | This allow for altercation, to box type calls.Providing Global examples of parameters for slash commands. <br><br>**Example:**<br>`/backoff /all`<br> _Overrides Group Calls_ and Tells all bots even those not in group to backoff. Good if you are running more then 6 characters(Raid).<br>`/assistme /ignoreme`<br> Tell all other characters to attack target except me(Driver)<br>`/backoff "/not\|MNK BRD"`<br> Tells all characters to back off, except Monk and Bard. <br>`/assistme /only\|PAL` <br>  Tells just the PAL to Attack target <br><br> - ***NOTE**: All multi word params must be enclosed by a double quote*|
 
+# Combat Based Commands
+|Command  |Box <br> Types |Parameter <br>Support  |Description |
+|:--------|:----------------:|:---------------------:|:-----------|
+| `/assistme` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| |Tells your characters to assist on your current target - cast spells, use abilities, etc. use /all flag for out of group|
+| `/assisttype` | *Self* <br> *CHAR1* | melee<br> autofire<br> ranged | Change `assisttype=`(in InI) to whatever is specified, until e3 is reloaded or restarted <br><br>**Example:**<br> `/assisttype Shenbzr melee` - changes Shenbzr to melee assis |
+| `/cleartargets` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\ | Tells your characters to kill all aggressive targets within 60 units<br> Two Additonal Options `noface`, `stick` <br><br>**Example:**<br>`/cleartargets noface` <br>will stop the /face fast command issued every time an assist call is made <br> `/cleartargets stick`<br> Will issue a stick command based on your Character MeleeStickPoint and MeleeDistance ini settings |
+| `/buffme` | *Self* | |  Tells your bot network to buff you. This is based on what you setup in `group buff=` in your ini's |  
+| `/buffit` | *Self* | | Tells your bot network to buff what you have targeted. This is based on what you setup in `group buff=` in your ini's |
+| `/dot`<br> `/dotson` <br> `/dotsoff` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| | Tells your characters to cast their configured dots on your target. <br><br> `/dot` is treated as toggle. <br> `/dotson`, `/dotsoff` are static set of on or off |
+| `/debuff`<br> `/debuffson` <br> `/debuffoff` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| | Tells your characters to cast their configured debuff on your target. <br><br> `/debuff` is treated as toggle. <br> `/debuffon`, `/debuffoff` are static set of on or off |
+| `/pbaeon` <br> `/pbaeoff` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| | Tells your characters to cast their configured pbae on your target. <br> <br> `/pbaeon`, `/pbaeoff` are static set of on or off |
+| `/nowcast` | *me* <br> *all* <br> *CHAR1* | | Tells yourself or character to cast a spell, possibly at a target, NOW! <br> Slash events such as `Ifs`, `AfterSpell`, `BeforeEvents` can be leverage with this command. <br>- **Note:** Make sure to put spell in double qoutes.  <br><br>`/nowcast` *CHAR1* "spell name" \$\{Target.ID\} <br><br> **Example:** <br> `/nowcast` **me** "spell name" \$\{Target.ID\} <br> You(Driver) cast the spell on Target <br> `/nowcast` **all** "spell name" \$\{Target.ID\} <br> Everyone in your bot Network cast specefied spell at target <br> `/nowcast` CHAR1 "spell name" \$\{Target.ID\} <br> Tells character to cast specified spell <br> `/nowcast` Clerah "Turn Undead\/Ifs\|IsUndead\/AfterEvent\|Cheer" \$\{Target.ID\} <br> Leverging If and AfterEvenets from ini |
+| `/queuecast` | *me* <br> *all* <br> *CHAR1* | | Tells  yourself or character to queues up a spell to be cast. They will finish what they are currently casting first. <br>`/queuecast` *CHAR1* "spell name" \$\{Target.ID\} <br><br> **Example:** <br> `/queuecast` **me** "spell name" \$\{Target.ID\} <br> You(Driver) Queue up spell to cast on Target <br> `/queuecast` **all** "spell name" \$\{Target.ID\} <br> Everyone in your bot Network to queue up specefied spell at target |
+| `/offassiston` <br> `/offassistoff` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| | Tells your characters to cast spells in the `Off Assist Spells` in thier ini on all current targets (default is on) |
+| `/offassistignore` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| |  Ignore SpawnID's from having off assist debuff/dots from landing on the target. Cleared after combat. |
+| `/rezit` | *Self* <br> *CHAR1* | |  Uses rez `Rez Spells=` in INI to rez your current target. <br><br> **Examples:** `/rezit CHAR1` Tells CHAR1 to Rez your target with it defined rez spell. |
+| `/aerez` <br> `/grez` <br> `/rrez` | *Self* | | These are all forms of Area Check Rez. Will leverage what is defined in `Rez Spells=`. These are run from the character ressurecting in order to sent the command to another character `/e3bct` command will need to be leverage. <br><br> `/aerez` - Will try and rez everyone around you. <br> `/grez` - Will try and rez all group members around you <br> `/rrez` Will try and rez all raid members around you.|
+| `/wipe` | *group* | | Temporarily turns off auto rez - turns back on automatically the next time you zone |
+| `/gathercorpse` | *Self* | | Summons all corpses within 100 units to you, and sends out a chat event for others to grant you permission to drag their corpse |
+| `/swarmpets` | *Group* | | **Uses the following swarm pet spells:** <br> *"Servant of Ro","Host of the Elements","Swarm of Decay","Rise of Bones","Graverobber's Icon","Soulwhisper","Deathwhisper","Wake the Dead","Spirit Call", "Shattered Gnoll Slayer", "Call of Xuzl","Song of Stone","Tarnished Skeleton Key","Celestial Hammer","Graverobber's Icon","Battered Smuggler's Barrel","Phantasmal Opponent","Projection of Piety","Spirits of Nature", "Nature's Guardian"* <br><br> ***Note:** At this time PARAM do not work for this command. Will only send the command to characters in group.* |
+| `/epicburns` | *Group* | | **Uses the following anguish BP clicks and epic weapon clicks:** <br> + **Anguish BP's** <br> *"Bladewhisper Chain Vest of Journeys", "Farseeker's Plate Chestguard of Harmony", "Wrathbringer's Chain Chestguard of the Vindicator", "Savagesoul Jerkin of the Wilds", "Glyphwielder's Tunic of the Summoner", "Whispering Tunic of Shadows", "Ritualchanter's Tunic of the Ancestors"* <br> + **Epic Clicks** <br> *"Prismatic Dragon Blade", "Blade of Vesagran", "Raging Taelosian Alloy Axe", "Vengeful Taelosian Blood Axe", "Staff of Living Brambles", "Staff of Everliving Brambles", "Fistwraps of Celestial Discipline", "Transcended Fistwraps of Immortality", "Redemption", "Nightbane, Sword of the Valiant", "Heartwood Blade", "Heartwood Infused Bow", "Aurora, the Heartwood Blade", "Aurora, the Heartwood Bow", "Fatestealer". "Nightshade, Blade of Entropy". "Innoruuk's Voice", "Innoruuk's Dark Blessing", "Crafted Talisman of Fates", "Blessed Spiritstaff of the Heyokah", "Staff of Prismatic Power", "Staff of Phenomenal Power", "Soulwhisper", "Deathwhisper"* |
+| `/quickburns` <br> `/longburns` <br> `/fullburns` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| | **These are all forms of burns capable:** <br> `/quickburns` - uses all burns defined in the `Quick Burns=` in your character ini <br> `/longburns` - uses all burns defined in the `Long Burns=` in your character ini <br> `/fullburns` uses all burns defined in the `Full Burns=` in your character ini <br><br> Additonal Option: `timeout=seconds` <br><br> **Example:** <br> `/quickburns timeout=60 /only|yona` <br> if you want burns to turn off after a certain time. |
 
-# NOTE #
+# Movement Based Commands
+|Command  |Box <br> Types |Parameter <br>Support  |Description |
+|:--------|:----------------:|:---------------------:|:-----------|
+| `/mtm` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| | Move to Me(MtM);Tells all Characters in your group to come to you |
+| `/scatter` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| |  Moves Characters in a random direction from yours, 10 units by default. |
+| `/clickit` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| |  Click the nearest Door/Teleport Device |
+| `/followme` <br> `/followoff` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| | Statically sets your characters to follow or stop following based on `afollow` |
+| `/chaseme` <br> `/chaseme off` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| | Statically sets your characters to chase or stop chasing based on with mq2nav(navmesh). <br> min/max distance and nav stop distance set in `general settings.ini` |
+| `/anchoron` <br> `/anchoroff` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| | With yourself targeted or NO target - will anchor to your current XYZ location, With another spawn targeted, will set anchor to that spawn ID |
+| `/evac` | *Group* | /all<br> | Tells your druid or wizard to evac (coward). Leverage `/all` if outside your group |
+| `/bark` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| | Tells all your characters to target your current target and say "phrase" to it. <br> ***WARNING**: Will not uninvis or unhide your chracter!* <br><br> **Example:** <br> `/bark hail /all` tells all your bots to hail your current(driver's) target <br> Great for flagging or chat based teleport |
+| `/dropinvis` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| | Drops invisibility spells on all characters in your group |
+| `/droplev` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| | Drops levitate spells on all characters in your group |
+| `/coth` | *Self* | | Will summon your target to you if they're in your group and you have a LDON aug or the COTH spell/AA <br><br> **Example:** <br>`/cloth group` <br>will cycle through all members of your group and summon them if they're more than 50 units away or not in LOS. Does not currently implement the mage group coth ability in any capacity |
 
-Optional params are denoted by square brackets thusly [optionalParam]
+# Class Based Commands
+|Command  |Box <br> Types |Parameter <br>Support  |Description |
+|:--------|:----------------:|:---------------------:|:-----------|
+| `/playmelody` | **BARD** | | **Example**<br> `/playmelody` *Base* <br> Plays the song that matches in your ini; define by `MelodyIf=Base`. Plays the Melody named Base. <br> `/playmelody` stop <br> Stops playing Melody <br> `/e3bct bard01 /playmelody stop` <br> Directly tells the bard in your group to stop playing any melody | 
+| `/charmon`| **ENCHANTER** | | **Example** <br> `/e3bct enchanter01 /charmon ${Target.ID}` <br>Sends e3bc to your enchanceter to charm based on your setting defined in the `[Charm]` Section of your enchancters INI. 
 
-```diff
-- NOTE:All multi word params must be enclosed by a double quote
-- Example: /assistme "/only|DRU ENC"
-```
-***
+# Inventory/Loot Based Commands
+|Command  |Box <br> Types |Parameter <br>Support  |Description |
+|:--------|:----------------:|:---------------------:|:-----------|
+| `/giveme` | *Self* <br> *CHAR1* | |  Gives a specified quantity of an item to you or another toon <br><br> **Example:** <br>`/giveme` *char1* *item* *#* *char2* <br> Tells character1 to give #(quanity) items to character2 <br>  `/giveme` *char1* *item* <br> Tells character1 to give all (stackable) items to me <br>  `/giveme` *char1 dc/diamond coin/diamond coins* <br> Tells character1 to give all dc to me <br> `/giveme` *char1 pp/plat/platinum* # <br>  Tells character1 to give # plat to me <br> `/giveme` *char1 pp/plat/platinum* <br>  Tells character1 to give all plat to me |
+| `/destroynorent` | *Self* || Destroys the item on your cursor if it is a NO RENT item |
+| `/fds SlotName` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| | links all your grouped characters' items in SlotName in group chat <br> **valid slots:** <br> *charm, leftear, head, face, rightear, neck, shoulder, arms, back, leftwrist, rightwrist, ranged, hands, mainhand, offhand, leftfinger, rightfinger, chest, legs, feet, waist, powersource, ammo, fingers, wrists, ears* |
+| `/fic` <br> `/finditem`| *Group* | /all<br>/ignoreme<br>/not\|<br>/only\|| Finds instances of ItemName on all your characters <br> `/finditem` *ItemName* <br><br> **Example:** <br> `/fic` Water <br> Askes your Group who has water and they will report back. |
+| `/getfrombank` <br> `/getfrominv` | *Self* | | Retrieves Item from your bank/inventory. Specify optional param `#`  to retreive quantity of the item<br> `/getfrombank` *ItemName [#]* <br><br> **Example:** <br> `/getfrombank`Jade 10 <br> Retrieves 10 jade from your bank |
+| `/upgrade`| *Self* | | Unequips your old item from SlotName, removes augs, puts the augs in ItemName and equips it. <br> `/upgrade` *SlotName ItemName* <br><br>    *NOTE: this is dependant on having enough Perfected Augmentation Distillers in your inventory to de-aug your old item* <br>**valid slots**: <br> *charm, leftear, head, face, rightear, neck, shoulder, arms, back, leftwrist, rightwrist, ranged, hands, mainhand, offhand, leftfinger, rightfinger, chest, legs, feet, waist, powersource, ammo* |
+| `/looton` <br> `/lootoff` | *Self* <br> *CHAR1* | | Statically turns autolooting on or off for you. Reseting E3 will default to what ever you have configurd in you ini. <br><br> **Example:** <br> `/looton` ***char1*** <br>  turns autolooting on for character <br> `/looton` *char1 force* <br> turns on autlooting for character and forces a full reset |
+| `/lootkeep` <br> `/lootsell` <br> `/lootskip` | *Self* | | idintifies how the Items on your cursor should be treated <br> `/lootkeep` - adds current item on cursor to loot settings.ini marked as Keep and auto-inventories the item <br> `/lootsell` - adds current item on cursor to loot settings.ini marked as Sell and auto-inventories the item <br> `/lootskip` - adds current item on cursor to loot settings.ini marked as Skip, leaves item on cursor |
+| `/autosell` | *Self* | | Sell items to the currently targeted vendor that are marked as sell in your loot settings. |
+| `/autostack` | *Self* | | Stacks stackable items in your bank|
 
-/assistme
-/backoff
-/followme
-/followoff
-/chaseme
+# System Based Commands
+|Command  |Box <br> Types |Parameter <br>Support  |Description |
+|:--------|:----------------:|:---------------------:|:-----------|
+| `/e3bc` | | | Broadcast message/command to all not including yourself. <br> Was EQBC: `/bc` , `/bca`  <br><br> **Example:**<br> `/e3bc Hi there!` <br> Broadcast "Hi There!" to all characters in your network <br>`/e3bc /sit` <br> Broadcast to all character in your network to Sit  |
+| `/e3bct` | | | Broadcast message/command to individual Character. <br> Was EQBC: `/bct` <br> Was DNet: `/dt` , `/dex`  <br><br> **Example:**<br> `/e3bct Clerah  Hi there!` <br> Tell Clerah "Hi There!" <br>`/e3bct Clerah /sit` <br> Tel Clerah to Sit |
+| `/e3bca` | | | Broadcast to all but yourself. (left this way for compatibility reasons) <br> Was EQBC: `/bca` <br> Was DNet: `/dge` |
+| `/e3bcaa` ||| Broadcast to all including yourself. <br> Was EQBC: `/bcaa` <br> Was DNet: `/dgaa`|
+| `/e3bcg`||| Broadcast to group, excluding yourself <br> Was EQBC: `/bcg` <br> Was DNet: `/dgge`| 
+| `/e3bcga` ||| Broadcast to group, including yourself <br> Was EQBC: `/bcga` <br> Was DNet: `/dgga`| 
+| `/e3bcgz` ||| Broadcast to group, in zone only <br> Was EQBC: `/bcz` <br> Was DNet: `/dgze` | 
+| `/e3bcgza` ||| Broadcast to group, in zone only, including yourself <br> Was EQBC: `/bcza` <br> Was DNet: `/dgza` | 
+| `/e3bcza` |||  Broadcast to all in the zone only, including yourself <br> Was EQBC: `/bcza` <br> Was DNet: `/dgza` |  
 
-all support the /all parameter, to broadcast to outside your group.
+# System Based Commands
+|Command  |Box <br> Types |Parameter <br>Support  |Description |
+|:--------|:----------------:|:---------------------:|:-----------|
+| `/shutdown` | *Self* | |  Stops all E3 processing threads <br><br>**For Debugging:** <br> &nbsp; `/shutdown` pubserver <br> &nbsp; `/shutdown` pubclient <br> &nbsp; `/shutdown` shareddata <br> &nbsp; `/shutdown` routerserver |
+| `/e3reload` | *Self* | | Reloads character settings, general settings, and advanced settings files <br> <br> **Additional Info:** <br> `/e3reload` ***(template)*** <br> You can now create templates/setups for different type of events. example: /e3reload aoe. This will create (if they don't exist) and swap to <br> *&nbsp; &nbsp; > \<character\>_ServerName_AOE.ini <br> &nbsp; &nbsp;  > General Settings_AOE.ini <br> &nbsp; &nbsp;  > Advanced Settings_AOE.ini* |
+| `/e3settings` | *Self* | | This will create a new file called `General Settings_default.ini`` This will have all new options for you to copy over to your current General settings.ini |
+| `/debug` | *Self* | | Turns on logging messages to the macroquest window | 
+| `/e3p` <br> `/e3p on` <br> `/e3p off` | *Self* | | Pause your E3. <br> `/e3p` is treated as toggle. <br> `/e3p on` , `/e3p off` are static set of on or off |   
+| `/savegroup` | *Self* | | Saves your current group configuration to the Saved Groups file <br><br> **Example:** <br> `/savegroup` *Main* <br>Saves your current group with the name Main | 
+| `/group` | *Self* | | Disbands your current group and raid, and recalls the group named GroupName <br> `/group` *GroupName* |
+| `/dropbuff` | *Self* | |  Drops BuffName on all your characters. <br> `/dropbuff` *BuffName*  |
+| `/blockbuff` | *Self* | | Adds BuffName to the blocked buff list on all your toons - NOT the same as the everquest client spell block list. |
+| `/e3varset` | | | Sets an in memory variable that you can access via [Ifs] statements in your characters ini file. <br> `/e3varset` *key value* <br><br>**Example:** <br> `/e3varset foo bar` <br> Makes a Variable called *foo* with the value of *bar* |
+| `/e3varclear` | | | Clears an in memory variable, use "all" to empty collection <br>  `/e3varclear`*key/all* <br><br>**Example:** <br> `/e3varclear foo` <br> &Would delete the varialbe *foo* that we made in the above example |
+|  `/e3varlist` | | | List all in memory variables. |
+   |`/e3cpudelay`| | | Process Loop Delay in Milliseconds(MS) this is the delay after a full E3N process loop. <br> `/e3cpudelay` *#* <br><br>**Example:** <br> `/e3cpudelay 50` <br> Control it as you wish. |
 
-# Class Specific Commands #
-## Bard ##
-* /playmelody `MelodyName` - plays the given melody
-  * example: /playmelody base - plays the melody named `base`
-  * example: /playmelody stop - stops playing any melody
-
-NOTE this is currently a bard only command, so from your tank/other toons do 
-```csharp
-/e3bct bard01 //playmelody stop
-
-Note you can use a "force" parameter to bypass melody ifs. 
-
-/playmelody travel force
-
-```
-# Combat Commands #
-* /assistme - tells your characters to assist on your current target - cast spells, use abilities, etc. use /all flag for out of group.
-
-* /assistme /ignoreme - tells your characters to assist your current target, ignore your driver.
-
-* /assisttype - change assisttype to whatever is specified, until e3 is reloaded or restarted
-  * examples - melee, autofire and ranged are the only valid options currently
-    * /assisttype Shenbzr melee - changes Shenbzr to melee assist
-    * /assisttype Shenrng autofire - changes Shenrng to autofire assist
-    * /assisttype ranged - changes assisttype to ranged for the character run from 
-* /backoff - tells all your characters to stop assisting. use /all flag for out of group.
-* /buffme - tells your bot network to buff you.
-* /buffit - tells your bot network to buff target.
-* /dot, /dotson - tells your characters to cast their configured dots on your target
-* /dotsoff - tells your characters to stop dotting
-* /debuff, /debuffson - tells your characters to cast their configured debuffs on your target
-* /debuffsoff - tells your characters to stop debuffing
-* /pbaeon - tells your characters to cast their configured PBAE spells
-* /pbaeoff - tells your characters to stop doing PBAE spells
-* /nowcast - Tells a toon to cast a spell, possibly at a target, NOW!
-  * examples
-     * /nowcast person "spell name" ${Target.ID}
-     * /nowcast me "spell name" ${Target.ID}
-     * /nowcast rockn "spell name" ${Target.ID}
-     * /nowcast all "spell name"
-     * /nowcast clerah "Turn Undead/Ifs|IsUndead" ${Target.ID}  //works with anything an ini can do!
-* /scatter - moves toons in a random direction from yours, 10 units by default. 
-* /offassiston - tells your characters to cast spells in the `Off Assist Spells` section in their character ini on all current targets (default is on)
-* /offassistoff - tells your characters to stop casting `Off Assist Spells`
-* /offassistignore - Ignore SpawnID's from having off assist debuff/dots from landing on the target. Cleared after combat.
-* /cleartargets - tells your characters to kill all aggressive targets within 60 units
-  * `/cleartargets noface` will stop the /face fast command issued every time an assist call is made
-  * `/cleartargets stick` will issue a stick command based on your Character MeleeStickPoint and MeleeDistance ini settings
-* /rezit - uses any available rez abilities/items to  rez your current target or tells
-  * examples
-     * /rezit (will try to rez your current target on the toon the command was issued from)
-     * /rezit toonname (will send a message to have the specified toon try to rez your current target)
-* /aerez - Will try and rez everyone around you.
-* /grez - Will try and rez all group members around you.
-* /rrez - Will try and rez all raid members around you.
-* /swarmpets - uses the following swarm pet spells
-  * Pets
-```
-    "Servant of Ro","Host of the Elements",
-         "Swarm of Decay","Rise of Bones","Graverobber's Icon","Soulwhisper","Deathwhisper",
-         "Wake the Dead","Spirit Call", "Shattered Gnoll Slayer", "Call of Xuzl","Song of Stone",
-         "Tarnished Skeleton Key","Celestial Hammer","Graverobber's Icon","Battered Smuggler's Barrel",
-         "Phantasmal Opponent","Projection of Piety","Spirits of Nature", "Nature's Guardian"
-```
-* /epicburns - uses the following anguish BP clicks and epic weapon clicks
-  * Anguish BP's
-    * Bladewhisper Chain Vest of Journeys
-    * Farseeker's Plate Chestguard of Harmony
-    * Wrathbringer's Chain Chestguard of the Vindicator
-    * Savagesoul Jerkin of the Wilds
-    * Glyphwielder's Tunic of the Summoner
-    * Whispering Tunic of Shadows
-    * Ritualchanter's Tunic of the Ancestors
-  * Epic Clicks
-    * Prismatic Dragon Blade
-    * Blade of Vesagran
-    * Raging Taelosian Alloy Axe
-    * Vengeful Taelosian Blood Axe
-    * Staff of Living Brambles
-    * Staff of Everliving Brambles
-    * Fistwraps of Celestial Discipline
-    * Transcended Fistwraps of Immortality
-    * Redemption
-    * Nightbane, Sword of the Valiant
-    * Heartwood Blade
-    * Heartwood Infused Bow
-    * Aurora, the Heartwood Blade
-    * Aurora, the Heartwood Bow
-    * Fatestealer
-    * Nightshade, Blade of Entropy
-    * Innoruuk's Voice
-    * Innoruuk's Dark Blessing
-    * Crafted Talisman of Fates
-    * Blessed Spiritstaff of the Heyokah
-    * Staff of Prismatic Power
-    * Staff of Phenomenal Power
-    * Soulwhisper
-    * Deathwhisper
-* /quickburns - uses all burns defined in the `Quick Burns` section in your character ini
-* /longburns - uses all burns defined in the `Long Burns` section in your character ini
-* /fullburns - uses all burns defined in the `Full Burns` section in your character ini
-* NOTE for burns only/not also work. also timeout for if you want burns to turn off after a certain time.
-   ```csharp
-    /quickburns timeout=60 /only|yona
-  ```
-
-# Other Commands #
-* /clickit - click the nearest door
-* /followme - have your toons follow you with afollow
-  *  /followoff to stop afollow
-* /chaseme - have your toons follow you with mq2nav, min/max distance and nav stop distance set in general settings
-  * /chaseme off to stop chasing
-* /anchoron 
-  * With yourself targeted or NO target - will anchor to your current XYZ location
-  * With another spawn targeted, will set anchor to that spawn ID
-  * /anchoroff - tell your group to stop anchoring 
-* /wiki [Laz] - launches this wiki page. launches the Lazarus server wiki if the `Laz` parameter is used
-* /baz - launches the Lazarus server's bazaar page. 
-* /dropinvis - drops invisibility spells on all characters in your group
-* /droplev- drops levitate spells on all characters in your group
-
-* /pizza - ??
-* /yes - tells all your characters to click yes on any open dialog window
-* /no - tells all your characters to click no on any open dialog window
-* /reportaa - flexes all your characters' aa totals to your guildmates
-* /bark "phrase" - tells all your characters to target your current target and say "phrase" to it
-  * example: /bark crushbone - tells all your characters to tell valium to port them to crushbone
-* /evac - tells your druid or wizard to evac (coward)
-* /e3p - toggles e3 execution
-  * examples
-    * /e3p - toggles e3 execution
-    * /e3p on - turns e3 on
-    * /e3p off - turns e3 off
-* /savegroup - saves your current group configuration to the `Saved Groups` file
-  * example: /savegroup Main - saves your current group with the name `Main`
-* /group GroupName - disbands your current group and raid, and recalls the group named `GroupName`
-* /queuecast - queues up a spell to be cast
-  * examples
-    * /queuecast soandso "Spell Name" ${Me.ID} - tells `soandso` to cast `Spell Name` on you
-    * /queuecast me "Spell Name" ${Target.ID} - casts `Spell Name` on your target
-    * /queuecast all "Spell Name" - tells everyone to cast `Spell Name`
-* /dropbuff BuffName - drops `BuffName` on all your characters
-* /blockbuff BuffName - adds `BuffName` to the blocked buff list on all your toons - NOT the same as the everquest client spell block list
-* /giveme - gives a specified quantity of an item to you or another toon
-  * examples
-    * /giveme toon1 item n toon2 - tells `toon1` to give `n` `item`s to toon2 
-    * /giveme toon1 item - tells `toon1` to give all (stackable) `item`s to me
-    * /giveme toon1 dc/diamond coin/diamond coins - tells `toon1` to give all dc to me
-    * /giveme toon1 pp/plat/platinum n - tells `toon1` to give `n` plat to me
-    * /giveme toon1 pp/plat/platinum - tells `toon1` to give all plat to me
-* /destroynorent - destroys the item on your cursor if it is a NO RENT item
-* /fds SlotName - links all your grouped characters' items in `SlotName` in group chat
-  * valid slots: charm, leftear, head, face, rightear, neck, shoulder, arms, back, leftwrist, rightwrist, ranged, hands, mainhand, offhand, leftfinger, rightfinger, chest, legs, feet, waist, powersource, ammo, fingers, wrists, ears
-* /fic, /finditem ItemName - finds instances of `ItemName` on all your characters
-* /getfrombank ItemName [n] - retrieves `ItemName` from your bank. specify optional param `n` to retreive `n` of the item
-* /getfrominv - the same as getfrombank, but pulls the item from your inventory
-* /upgrade SlotName ItemName - unequips your old item from `SlotName`, removes augs, puts the augs in `ItemName` and equips it
-  * valid slots: charm, leftear, head, face, rightear, neck, shoulder, arms, back, leftwrist, rightwrist, ranged, hands, mainhand, offhand, leftfinger, rightfinger, chest, legs, feet, waist, powersource, ammo
-  * NOTE: this is dependant on having enough Perfected Augmentation Distillers in your inventory to de-aug your old item
-* /looton [toon] (force)- turns autolooting on 
-  * examples
-    * /looton - turns autolooting on for you
-    * /looton toon - turns autolooting on for `toon`
-    * /looton toon force - turns on autlooting for `toon` and forces a full reset
-* /lootoff [toon] - turns autolooting off
-  * examples
-    * /lootoff - turns autolooting off for you
-    * /lootoff toon - turns autolooting off for `toon`
-* /lootkeep - adds current item on cursor to loot settings.ini marked as Keep and auto-inventories the item
-* /lootsell - adds current item on cursor to loot settings.ini marked as Sell and auto-inventories the item
-* /lootskip - adds current item on cursor to loot settings.ini marked as Skip, leaves item on cursor
-* /autosell - Sell items to the currently targeted vendor that are marked as sell in your loot settings. 
-
-* /autostack - stacks stackable items in your bank
-
-* /wipe - temporarily turns off auto rez - turns back on automatically the next time you zone
-  * only has any affect if you have auto rez turned on
-* /autorezon - turns auto rez back on
-  * only has any affect if you have auto rez turned on
-* /gathercorpses - summons all corpses within 100 units to you, and sends out a chat event for others to grant you permission to drag their corpse
-* /coth
-  * /coth <charactername> - will summon that character to you if they're in your group and you have a LDON aug or the COTH spell/AA
-  * /coth group - will cycle through all members of your group and summon them if they're more than 50 units away or not in LOS.  Does not currently implement the mage group coth ability in any capacity.
-* /e3varset key value - Sets an in memory variable that you can access via [Ifs] statements in your character ini file.
-* /e3varclear key/all - Clears an in memory variable, use "all" to empty collection
-* /e3varlist - List all in memory variables.
-* /e3treport - This allows you to see what timers and charges are left on items you setup to report in Characters [Report] INI Section.
-
-# Generic Command Parameters #
-* The following commands support the usage of /only and /not
-  * /assistme
-  * /backoff
-  * all burn commands
-  * /chaseme
-  * /followme 
-  * /cleartargets
-  * /anchoron
-  * /anchoroff
-  * Example usage:
-    * /followme /only|Soandso
-    * /assistme /not|MNK
-    * /quickburns /not|Healers /exclude|Uberhealer1
-
-# E3Chat Chat Commands #
- *EQBC USERS - Double Slash(//) is no longer the proper syntax. Use Only a single slash(/) now*
-* /e3bc *Hi there!* -  broadcast "Hi There!" to all not including yourself.
-     * Was EQBC: `/bc` 
-* /e3bc */command* - broadcast command to all not including yourself, they will then intern run command.
-    * Was EQBC: `/bca` 
-* /e3bct *[toon] Hi there* - Broadcast "Hi There" to an individual toon.
-    * Was EQBC: `/bct` 
-    * Was DNET: `/dt`  
-* /e3bct *[toon] /command* - Broadcast a command to an individual toon, who will then run the command.
-    * Was EQBC: `/bct` 
-    * Was DNET: `/dex`  
-* /e3bca - broadcast to all but yourself. (left this way for compatibility reasons)
-    * Was EQBC: `/bca` 
-    * Was DNET: `/dge`  
-* /e3bcaa - broadcast to all including yourself.
-    * Was EQBC: `/bcaa` 
-    * Was DNET: `/dgae`  
-* /e3bcg - broadcast to group, excluding yourself
-    * Was EQBC: `/bcg` 
-    * Was DNET: `/dgge`  
-* /e3bcga - broadcast to group, including yourself
-    * Was EQBC: `/bcga` 
-    * Was DNET: `/dgga`  
-* /e3bcgz - broadcast to group, in zone only
-    * Was EQBC: `/bcz` 
-    * Was DNET: `/dgze`  
-* /e3bcgza - broadcast to group, in zone only, including yourself
-    * Was EQBC: `/bcza` 
-    * Was DNET: `/dgza`  
-* /e3bcza - broadcast to all in the zone only, including yourself
-    * Was EQBC: `/bcza` 
-    * Was DNET: `/dgza`
-
-# System Commands #
-* /mono e3 - Will start E3, and restart it if already running.
-* /e3ui - opens up the External UI Window.
-* /debug - turns on logging messages to the macroquest window
-* /shutdown - stops all E3 processing threads
-  * [**For Debug Only**] Can shutdown specific threads now; if you use these, you will have to restart E3 to get them back. 
-    * /shutdown pubserver
-    * /shutdown pubclient
-    * /shutdown shareddata
-    * /shutdown routerserver
-* /e3reload - reloads character settings, general settings, and advanced settings files
-* /e3reload (template)
-    You can now create templates/setups for different type of events. 
-    example: /e3reload aoe. This will create (if they don't exist) and swap to
-```
-             <character>_Lazaraus_AOE.ini
-             General Settings_AOE.ini
-             Advanced Settings_AOE.ini
-```
-* /e3settings createdefault <br/>
-    This will create a new file called "General Settings_default.ini" 
-    This will have all new options for you to copy over to your current General settings.ini
-
+# Misc Based Commands
+|Command  |Box <br> Types |Parameter <br>Support  |Description |
+|:--------|:----------------:|:---------------------:|:-----------|
+| `/wiki` | | |  [Laz] - launches this wiki page. launches the Lazarus server wiki if the Laz parameter is used |
+| `/baz` | | |  [Laz] - launches the Lazarus server's bazaar page.|
+| `/pizza` | | | ?? |
+|  `/yes`| *Self* | | Tells all your characters to click yes on any open dialog window |
+| `/no` | *Self* | | Tells all your characters to click no on any open dialog window |
+|`/reportaa` | | | Flexes all your characters' aa totals to your guildmates |
