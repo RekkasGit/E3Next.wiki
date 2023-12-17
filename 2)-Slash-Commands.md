@@ -63,7 +63,7 @@
 | `/autosell` | *Self* | | Sell items to the currently targeted vendor that are marked as sell in your loot settings. |
 | `/autostack` | *Self* | | Stacks stackable items in your bank|
 
-# System Based Commands
+# Chat Based Commands
 |Command  |Box <br> Types |Parameter <br>Support  |Description |
 |:--------|:----------------:|:---------------------:|:-----------|
 | `/e3bc` | | | Broadcast message/command to all not including yourself. <br> Was EQBC: `/bc` , `/bca`  <br><br> **Example:**<br> `/e3bc Hi there!` <br> Broadcast "Hi There!" to all characters in your network <br>`/e3bc /sit` <br> Broadcast to all character in your network to Sit  |
