@@ -1,0 +1,43 @@
+
+#Order of Operations
+When it comes to what to cast first it is based on few things. First is which sections to prioritize first, this is defined in *Advanced Settings.ini*. Second, is some section are hardcoded with priority checks, like heals and cures. Third, is the order you place your items under that section such as Nukes/Dots/Debuff. If by chance for example sakes you were to place an instant cast zero cooldown nuke above a spell with 12s cooldown without any defined conditions(Ifs). The 12s cooldown spell will never cast. Now if you place the 12s cooldown spell above the instant, then the 12s will cast and then the instant cast will be spam until the cooldown is back up.
+
+*Visual Graphic Coming in the future.*
+
+# Misc
+|Settings(Key)  | Default |Values  |Description | Has Slash Cmd |
+|:--------|:----------------:|:---------------------:|:-----------|:-:|
+|Autofood= | Off | On/Off | Turns on eating the food and drink defined below |
+|Food= <br> Drink= | | *String* | Define what you would like to eat and drink. This can be used to keep stat food from getting consumed. <br> `Food=Misty Thicket Picnic`<br> `Drink=Fuzzlecutter Formula 5000` <br><br> *Note: Multiple Food and Drink can be defined*
+|End MedBreak in Combat(On/Off)=| Off | On/Off | When enabled you will cancel medding to assist in combat even if you are not at defined mana percentage.
+|AutoMedBreak (On/Off)=| Off | On/Off | Will sit and med when below the defind Mana percentage in your general_settings.ini |
+| Auto-Loot (On/Off)= | Off | On/Off | When enabled your character will autoloot once combat is over. Looting in combact can be enabled in general_settings.ini | Y|
+| Anchor (Char to Anchor to)= | | *String* | When one of your characters is defined, it will stick to that character. They will go out fight and loot(if on) and then return to the define anchored character.| Y|
+| Remove Torpor After Combat | On | On/Off | if you would like Torpor automatically removed once combat is over. |
+| Auto-Forage (On/Off)= | Off | On/Off | When enabled you will start foraging. You can leverage [Cursor Delete] section in this Ini to manage the junk loot |
+| Dismount On Interrupt (On/Off)= | On | On/Off | If you are on a mount and your priority requires you to inturrupt a spell for a higher priority spell(ex: Nuking -> Heal). |
+| Delay in MS After CastWindow Drops For Spell Completion= | 0 | *integer* | Will interject a delay before casting or moving again after you are done casting.<br> Sometimes lag can create an issue where you/bot see itself as done casting and then moves and then your spell gets canceled. This creates milliseconds of day to make sure cast finished. | |
+|If FD stay down (true/false)= | False | True/False |If you are Feign Death and an assist command is giving it will stand you up. |
+
+# Assist Settings
+|Settings(Key)  | Default |Values  |Description | Has Slash Cmd |
+|:--------|:----------------:|:---------------------:|:-----------|:-:|
+|Assist Type (Melee/Ranged/Off)= | Melee | Melee<br>AutoAttack<br>Ranged<br>Autofire<br>Off | Defines how your character will behave in combat. <br> <br> `Melee` - Will melee, stick, and use all configuration <br> `Autoattack` - Will melee and use configuration. No automated movement/stick <br> `Ranged` Will ranged attack, stick, and use configuration. <br> `Autofire` Will ranged attack and use configuration. No automated movement/stick.<br> `Off` - Will use no movement, stick, or facing and just use configuration. | Y |
+|Melee Stick Point=| behind | behind<br>behindonce<br>front<br>pin<br>!front | The position you want you character stand during combat.<br><br> `behind` - Will stay behind the target and readjust position<br>`behindonce` - Will move behind target and not readjust unless a new assist command is giving. <br> `Front` - Will place you in front of mob facing it. Normally used by tanks. <br>  `Pin` - Will put on you on the side of the of target. Not in front and not behind. <br> `!front` Will place you anywhere that isn't the front of the mob. 
+| Delayed Strafe Enabled (On/Off)= | On | On/Off | The amount of time your character will wait before readjusting to a moved target. | |
+| Melee Distance= | MaxMelee | MaxMelee<br>*Integer #*| The distance you wish to stand from the target when melee'ing.<br> `MaxMelee` - Will calculate based off the target the furest point to melee, betwwen 25 - 33.
+| Ranged Distance= | 100 | *Integer #*<br>Clamped | When Ranged is specified as Assist Type will keep you the defined distance away from target.<br>`Clamped` - Doesn't care about a defined distance as long as you are between 30 and 200. |
+| Auto-Assist Engage Percent= | 98 | *integer %* | *Note: This is dependent on you enabling in you general_settings.ini(Off by default)*<br> What this setting is stating that when the character of this configed Ini's target hits the specfied percentage it will automatically tell all other bots to assist. It is ***NOT*** stating that this character starts assisting at defined percentage. <br><br> My personal(Metaljacx) recommendation for those new; not to use autoassist. Leverage `/assistme` `/cleartargets`
+| Pet back off on Enrage (On/Off)= <br> Back off on Enrage (On/Off)= | Off | On/Off | When Enrage is detected, E3 will stop attacks. | |
+
+#Buffs
+|Settings(Key) |Description |
+|:--------|:-----------|
+| Instant Buff= | Any buff that is self targetable that has a cast time less then .1 second. This will make sure the buff stays up inside and outside of combat.<br><br> Great for fights where buffs get dispell to keep cheap buffs in first few slots. |
+| Self Buff= | For any spell where you can target yourself and has a castime greater then Instant Buff allows. Will only cast outside of combat |
+| Bot Buff = | This is for targeting your other characters part of your bot network. Will only cast outside of combat. <br><br> **Example:**<br> `bot buff=buffname/target` <br> `Bot Buff=Spirit of Might/Metaljacx` <br>`Bot Buff=Spirit of Might/Silverjacx` |
+| Combat Buff= | If you just want the buff during combat for you or your other characters. <br><br>**Example:** <br> `Combat Buff=Artifact of the Leopard` - If casng on myself <br> `Combat Buff=Artifact of the Leopard/Metaljacx` - If targeting another one of my characters on my bot network. |
+| Pet Buff= | This is for other characters on your bot network pets. If your class has a pet that will be defined in the [pet section]. <br><br>**Example:** <br> `Pet Buff=buffname/PetownerName` <br> `Pet Buff=Artifact of the Leopard/Copperjacx`
+| Group Buff Request=<br><br>Raid Buff Request= | This is to request a buff from someone else who is running E3 and not part of bot network. <br><br>**Example:**<br>`Group Buff Request=buffname/target` <br> `Group Buff Request=Torpor Rk. V/Tophet/Ifs\|TorporIf` <br><br> *Tip: In order to not not spam and annoy your friends. Try using an If Statement.* <br> `TorporIf=!${Bool[${Me.Song[Torpor Rk. V].ID}]} \|\| ${Me.Song[Torpor Rk. V].Duration} <=9000` |
+|Stack Buff Request= | This is where you can request the same buff from multiple characters who can provide the same buff. This is request, First IN First Out(FIFO). <br><br>**Switches**<br>`/StackRequetTargets\|` - All the characters who can cast buff. <br>`/StackRecastDelay\|` - How long to wait before asking for buff again. <br> `/StackCheckInterval\|` - How often to check if you still have buff <br> `/StackRequestItem\|` - If the buff requires an Item to be clicked  <br><br>**Example:**<br>  - `Stack Buff Request=buff name/Checkfor\|buff name/StackRequetTargets\|target1,target2,target3/StackRecastDelay\|1860/StackCheckInterval\|10` <br> - `Stack Buff Request=Discordant Alignment: Juggernaut Rk. V/CheckFor\|Discordant Alignment: Juggernaut Rk. V/StackRequestTargets\|Goldjacx,Copperjacx,Nickeljacx/StackRecastDelay\|1860/StackCheckInterval\|10`<br> - `Stack Buff Request=Divine Intervention/Checkfor\|Divine Guardian/StackRequestTargets\|Kusara,Yona,Alara/StackRecastDelay\|1860/StackCheckInterval\|10/StackRequestItem\|Fabled Staff of Forbidden Rites` |
+| Cast Aura(On/Off)= | This will automatically cast your class's highest level aura if your class has one |
