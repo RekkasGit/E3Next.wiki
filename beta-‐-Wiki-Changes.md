@@ -31,11 +31,6 @@ When it comes to what to cast first it is based on few things. First is which se
 | Pet back off on Enrage (On/Off)= <br> Back off on Enrage (On/Off)= | Off | On/Off | When Enrage is detected, E3 will stop attacks. | |
 
 # Buffs
-> **Availiable Conditionals**  
-> | Ifs | CheckFor | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | MinDurationBeforeRecast | NoInterrupt  
-> [More Info on Conditionals](https://github.com/RekkasGit/E3Next/wiki/3\)-Available-options-for-each-Section-in-the-Character-Ini)
-
-# Buffs
 > **Availiable Conditionals**
 > | Ifs | CheckFor | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | MinDurationBeforeRecast | NoInterrupt
 > [More Info on Conditionals](https://github.com/RekkasGit/E3Next/wiki/3\)-Available-options-for-each-Section-in-the-Character-Ini)
@@ -103,4 +98,6 @@ When it comes to what to cast first it is based on few things. First is which se
 |Quick Burn= | Will accept any spell or item and the concept is for "short" CD spells. Your preferace on what "short" is. | Y |
 |Long Burn= | Will accept any spell or item and the concept is for "Long" CD spells. Your preferace on what "long" is. | Y |
 |Full Burn= | The spells or items you want to use in a full send moment | Y |
-| | **Example:**<br>`Quick Burn=Thunderkick Discipline/AfterEvent\|Union`<br>`Quick Burn=Zan Fi's Whistle`<br>`Long Burn=Innerflame Discipline`<br> `Full Burn=Speed Focus Discipline/AfterEvent\|Union`<br> `Full Burn=Zan Fi's Whistle`<br> `Full Burn=Thunderkick Discipline`<br> `Full Burn=Innerflame Discipline`
+| | **Example:**<br>`Quick Burn=Thunderkick Discipline/AfterEvent\|Union`<br>`Quick Burn=Zan Fi's Whistle`<br>`Long Burn=Innerflame Discipline`<br> `Full Burn=Speed Focus Discipline/AfterEvent\|Union`<br> `Full Burn=Zan Fi's Whistle`<br> `Full Burn=Thunderkick Discipline`<br> `Full Burn=Innerflame Discipline`| |
+
+[Back to Top](#Misc)
