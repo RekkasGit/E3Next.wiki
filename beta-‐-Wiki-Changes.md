@@ -46,3 +46,44 @@ When it comes to what to cast first it is based on few things. First is which se
 | Group Buff Request=<br><br>Raid Buff Request= | This is to request a buff from someone else who is running E3 and not part of bot network. <br><br>**Example:**<br>`Group Buff Request=buffname/target` <br> `Group Buff Request=Torpor Rk. V/Tophet/Ifs\|TorporIf` <br><br> *Tip: In order to not not spam and annoy your friends. Try using an If Statement.* <br> `TorporIf=!${Bool[${Me.Song[Torpor Rk. V].ID}]} \|\| ${Me.Song[Torpor Rk. V].Duration} <=9000` |
 |Stack Buff Request= | This is where you can request the same buff from multiple characters who can provide the same buff. This is request, First IN First Out(FIFO). <br><br>**Switches**<br>`/StackRequetTargets\|` - All the characters who can cast buff. <br>`/StackRecastDelay\|` - How long to wait before asking for buff again. <br> `/StackCheckInterval\|` - How often to check if you still have buff <br> `/StackRequestItem\|` - If the buff requires an Item to be clicked  <br><br>**Example:**<br>  - Stack Buff Request=buff name/Checkfor\|buff name/StackRequetTargets\|target1,target2,target3/StackRecastDelay\|1860/StackCheckInterval\|10 <br> - Stack Buff Request=Celestial Elixir/CheckFor\|Celestial Elixir/StackRequestTargets\|Goldjacx,Copperjacx,Nickeljacx/StackRecastDelay\|1860/StackCheckInterval\|10 <br> - Stack Buff Request=Divine Intervention/Checkfor\|Divine Guardian/StackRequestTargets\|Kusara,Yona,Alara/StackRecastDelay\|1860/StackCheckInterval\|10/StackRequestItem\|Fabled Staff of Forbidden Rites |
 | Cast Aura(On/Off)= | This will automatically cast your class's highest level aura if your class has one |
+
+# Nukes/Stuns/PBAE
+> **Availiable Conditionals**
+> | Ifs | Delay | GiftOfMana | NoAggro | PctAggro | CastIf | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | NoInterrupt
+> [More Info on Conditionals](https://github.com/RekkasGit/E3Next/wiki/3\)-Available-options-for-each-Section-in-the-Character-Ini)
+
+|Settings(Key) |Description | Has Slash Cmd |
+|:--------|:-----------|:--:|
+| Main= | Name of the spell you wish to cast. <br><br>**Example:**<br> `main=Spear of Ro` |
+| PBAE= | Point Blank Area of Effect(PBAE) is turned off by default to turn on or off use `/pbaeon` and `/pbaeoff`. Otherwise it is the same as Nuke just input your poe spell <br><br>**Example:**<br> `PBAE=Spear of Ro` <br><br> *Reminder: Priority matters(FIFO) for Advanced Settings AE Order and what a spell CD is.*| Y |
+
+# Dots/Debuffs
+> **Availiable Conditionals**
+> | Ifs | MaxTries | CheckFor | CastIf | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | NoInterrupt
+> [More Info on Conditionals](https://github.com/RekkasGit/E3Next/wiki/3\)-Available-options-for-each-Section-in-the-Character-Ini)
+
+| Settings(Key) | Description | Has Slash Cmd |
+|:--------|:-----------|:--:|
+| Main=<br>Debuff on Assist= | Don't ask why they are built different. This applies to `main=` under [DoTs on Assist] and `Debuff on Assist=`. These will automatically fire off once they recieve on of the assist commands |
+| Main=<br>Debuff on Command=| This applies to `main=` under [DoTs on Command] and `Debuff on Command=`. These are turned off by default, and allow for more control if you want. To toggle on and off use `/dot` to toggle for dots and `/debuff` for debuffs. | Y |
+
+# Dispel
+| Settings(Key) | Description | Has Slash Cmd |
+|:--------|:-----------|:--:|
+| Main= | Spell or Item you wish to use to dispell your current target. The looks for any benificals spells on the target. <br><br>**Example:**<br> `Main=Abashi's Rod of Disempowerment` |
+| Ignore | Buffs on the target you wish to ignore from trying to debuff. Each bufff you wish to ignore is a new `ignore=` <br><br>**Example:**<br> `Ignore=Yaulp III` <br> `Ignore=Spirit of Wolf` |
+
+# LifeSupport
+> **Availiable Conditionals**
+> | Ifs | HealPct | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | NoInterrupt
+
+| Settings(Key) | Description | Has Slash Cmd |
+|:--------|:-----------|:--:|
+| Life Support= | This is top priority whe it comes to what to process first and it based on your characters health percentage. Use this for self heal, mitigation, imunnitity, or evasions. <br><br>**Example:**<br> `Life Support=Hymn of the Last Stand/HealPct\|30`<br> `Life Support=Shield of Notes/HealPct\|40` <br> `Life Support=Cazel's Distillate of Celestial Healing/HealPct\|80` |
+
+# Rez
+|Settings(Key)  | Default |Values  |Description | Has Slash Cmd |
+|:--------|:----------------:|:---------------------:|:-----------|:-:|
+| AutoRez= | Off | On/Off | If turn on will Rez in and out of combat | |
+| Auto Rez Spells= | | | This is the spell to be used if `AutoRez=On`<br><br>**Example:**<br> `Auto Rez Spells=Blessing of Resurrection` | |
+| Rez Spells= | | | These are the spell that will be used for the slash commands. You can use multiple rez spells for ones with longer CD. <br><br>**Example:**<br> `Rez Spells=Blessing of Resurrection` <br> `Rez Spells=Resurrection` | Y |
