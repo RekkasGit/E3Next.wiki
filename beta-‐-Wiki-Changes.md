@@ -92,3 +92,15 @@ When it comes to what to cast first it is based on few things. First is which se
 | AutoRez= | Off | On/Off | If turn on will Rez in and out of combat | |
 | Auto Rez Spells= | | | This is the spell to be used if `AutoRez=On`<br><br>**Example:**<br> `Auto Rez Spells=Blessing of Resurrection` | |
 | Rez Spells= | | | These are the spell that will be used for the slash commands. You can use multiple rez spells for ones with longer CD. <br><br>**Example:**<br> `Rez Spells=Blessing of Resurrection` <br> `Rez Spells=Resurrection` | Y |
+
+# Burn
+> **Availiable Conditionals**
+> | Ifs | MaxTries | CheckFor | CastIf | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | NoInterrupt
+> [More Info on Conditionals](https://github.com/RekkasGit/E3Next/wiki/3\)-Available-options-for-each-Section-in-the-Character-Ini)
+
+| Settings(Key) | Description | Has Slash Cmd |
+|:--------|:-----------|:--:|
+|Quick Burn= | Will accept any spell or item and the concept is for "short" CD spells. Your preferace on what "short" is. | Y |
+|Long Burn= | Will accept any spell or item and the concept is for "Long" CD spells. Your preferace on what "long" is. | Y |
+|Full Burn= | The spells or items you want to use in a full send moment | Y |
+| | **Example:**<br>`Quick Burn=Thunderkick Discipline/AfterEvent\|Union`<br>`Quick Burn=Zan Fi's Whistle`<br>`Long Burn=Innerflame Discipline`<br> `Full Burn=Speed Focus Discipline/AfterEvent\|Union`<br> `Full Burn=Zan Fi's Whistle`<br> `Full Burn=Thunderkick Discipline`<br> `Full Burn=Innerflame Discipline`
