@@ -101,3 +101,36 @@ When it comes to what to cast first it is based on few things. First is which se
 | | **Example:**<br>`Quick Burn=Thunderkick Discipline/AfterEvent\|Union`<br>`Quick Burn=Zan Fi's Whistle`<br>`Long Burn=Innerflame Discipline`<br> `Full Burn=Speed Focus Discipline/AfterEvent\|Union`<br> `Full Burn=Zan Fi's Whistle`<br> `Full Burn=Thunderkick Discipline`<br> `Full Burn=Innerflame Discipline`| |
 
 [Back to Top](#Misc)
+
+# Pets
+> **Availiable Conditionals**
+> | Ifs | CheckFor | CastIf | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | HealPct | NoInterrupt
+> [More Info on Conditionals](https://github.com/RekkasGit/E3Next/wiki/3\)-Available-options-for-each-Section-in-the-Character-Ini)
+
+|Settings(Key)  | Default |Values  |Description | Has Slash Cmd |
+|:--------|:----------------:|:---------------------:|:-----------|:-:|
+| Pet Spell= | | String | The pet spell you wish to use for summoning | |
+| Pet Heal= | | String | Spells you wish to use to heal you pet. <br><br>**Example:**<br> `Pet Heal=Healing of Mikkily/Gem\|1/HealPct\|55` |
+| Pet Buff= | | String | Buff you wish for your pet to have. You can configure multiple `Pet Buff=` <br><br>**Example:**<br> `Pet Buff=Spirit of Irionu`<br> `Pet Buff=Growl of the Beast`||
+| Pet Mend (Pct)= | | Pct | What percentage you want you character to use Mend AA. <br><br> **Example:**<br> `Pet Mend(Pct)=40` <br> This will trigger at 40% of pet's health | |
+| Pet Taunt (On/Off)= | On | On/Off | Set's whether your pet taunts or not. | |
+| Pet Auto-Shrink (On/Off)= | Off | On/Off | Will auto shrink your pet when summon or illusioned. | |
+| Pet Summon Combat (On/Off)= | Off | On/Off | If your pet dies during combat will prioritize summonging your pet based on what is defined in `Pet Spell=` | |
+| Pet Buff Combat (On/Off)= | On | On/Off | If a buff drops off during combat your bot will rebuff during combat. Good if you casting puma/leopard line spell in combat. | |
+
+[Back to Top](#Misc)
+
+# Cure
+> **Availiable Conditionals**
+> | CheckFor | MinSick | Zone | Gem
+> [More Info on Conditionals](https://github.com/RekkasGit/E3Next/wiki/3\)-Available-options-for-each-Section-in-the-Character-Ini)
+
+| Settings(Key) | Description | Has Slash Cmd |
+|:--------|:-----------|:--:|
+| AutoRadiant (On/Off)= | Default is `On`. Will leverage your Radiant Cure AA if defined | |
+| Cure= | Specify a cure to a particular debuff to a particular person *(Higher Prio(2))* <br><br>**Example:**<br> `Cure=Remove Greater Curse/Steeljacx/CheckFor\|Feeblemind/Gem\|12` <br> `Cure=Crusader's Touch/Metaljacx/CheckFor\|Ikaav's Venom` | |
+| CureAll= | Specify a cure to a particular debuff to anyone in group *(Lower Prio(3))* <br><br>**Example:**<br> `CureAll=Remove Greater Curse/CheckFor\|Relinquish Spirit/Gem\|12` <br> `CureAll=Remove Greater Curse/CheckFor\|Torment of Body/Gem\|12` | |
+| RadiantCure= | Specify a type of debuff to use radiant cure if at least this many people have it. *(Highest Prio(1))* <br><br>**Example:**<br> `RadiantCure=Fulmination/MinSick\|1/Zone\|txevu` <br> `RadiantCure=Fabled Destruction/MinSick\|1/Zone\|Unrest` | |
+| CurseCounters= <br> PoisonCounters= <br> DiseaseCounters= <br> CorruptedCounters= | Cath All *(Lowest Prio (4))* Use spell(s) to try and cure if you see this type of debuff counter on a toon in group. <br><br>**Example:**<br> `CurseCounters=Remove Greater Curse` <br> `PoisonCounters=Blood of Nadox` <br> `DiseaseCounters=Blood of Nadox` | | This is only for catch all. If you see this debuff type with counter don't try and cure. <br><br>**Example:**<br> `PoisonCountersIgnore=Aura of Destruction` | |
+
+[Back to Top](#Misc)
