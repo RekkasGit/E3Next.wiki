@@ -158,3 +158,18 @@ When it comes to what to cast first it is based on few things. First is which se
 | Pet Heal= | Heal spell/item/aa you wish to use on pets. <br><br>**Example:**<br> `XTarget=Chlorotrope/Gem\|1/HealPct\|55` | |
 
 [Back to Top](#Misc)
+
+# Bando Buff
+You will need to make 3 Bandoliers in game this leverage this ability. 
+
+| Settings(Key) | Description | Has Slash Cmd |
+|:--------|:-----------|:--:|
+| Enabled= | **Default:** On <br> Turn on and off | |
+| BuffName= | The Buff Name on yourself you wish to monitor | |
+| DebuffName= | The Debuff Name on target you wish to monitor | |
+| PrimaryWithBuff= <br> SecondaryWithBuff= <br> PrimaryWithoutBuff= <br> SecondaryWithoutBuff= | The items you wish to have in your your equipment slots, with and without buff. These weapons need to match with/without your bandolier setup  | |
+| BandoNameWithBuff= | The name of the bandolier when you have buff | |
+| BandoNameWithoutBuff= | The name of the bandolier when you don't have buff | |
+| BandoNameWithoutDeBuff= | When the mob doesn't have debuff. Should move back to `BandoNameWithBuff=` when debuff detected and you have your buff on | |
+
+[Back to Top](#Misc)
