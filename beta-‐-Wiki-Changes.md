@@ -134,3 +134,27 @@ When it comes to what to cast first it is based on few things. First is which se
 | CurseCounters= <br> PoisonCounters= <br> DiseaseCounters= <br> CorruptedCounters= | Cath All *(Lowest Prio (4))* Use spell(s) to try and cure if you see this type of debuff counter on a toon in group. <br><br>**Example:**<br> `CurseCounters=Remove Greater Curse` <br> `PoisonCounters=Blood of Nadox` <br> `DiseaseCounters=Blood of Nadox` | | This is only for catch all. If you see this debuff type with counter don't try and cure. <br><br>**Example:**<br> `PoisonCountersIgnore=Aura of Destruction` | |
 
 [Back to Top](#Misc)
+
+# Heal
+> **Availiable Tags**
+> | HealPct | Ifs | CheckFor | CastIf | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | NoInterrupt
+> [More Info on Tags](https://github.com/RekkasGit/E3Next/wiki/3\)-Available-options-for-each-Section-in-the-Character-Ini)
+
+| Settings(Key) | Description | Has Slash Cmd |
+|:--------|:-----------|:--:|
+| Who to Heal= | **Default:** Tanks/ImportantBots/XTargets/Pets/Party<br> Defines which key you would like to be heal. This allows for quick on and off without having to comment lines out. | |
+| Who to HoT= | Same as `Who to Heal=` just for `Heal Over Time Spell=` define key <br><br>**Example:**<br> `Who to HoT=Tanks` | |
+| Tank= | Define who your tank/tanks will be. The bots define here will recieve the highest priority for heals. Must be a part of your bot network. <br><br>**Example:**<br> `Tank=Metaljacx` | |
+| Tank Heal= | Heal spell/item/aa you wish to use on your tanks. Recommend you order in the order from lowest `/healPct\|10` to the highest `/HealPct\|90`. One exception you might see is for the spells like Reptile. <br><br>**Example:**<br> `Tank Heal=Artifact of the Reptile/HealPct\|100/CheckFor\|Skin of the Reptile`<br> `Tank Heal=Aged Dragon Spine Staff/HealPct\|50/NoInterrupt` <br> `Tank Heal=Mask of the Ancients/HealPct\|60/NoInterrupt` <br> `Tank Heal=Chlorotrope/Gem\|1/HealPct\|85/NoInterrupt` |
+| Important Bot= | Define which bots you would like to pay close attention too just behind the tank priority. In essance "second priority". Alot use for other healers, offtanks, or high threat classes. <br><br>**Example:**<br> `Important Bot=Orihime` <br> `Important Bot=Rukia` <br> `Important Bot=Mayuri` <br>|
+| Important Heal= | Heal spell/item/aa you wish to use on your important bots.<br><br>**Example:**<br> `Important Heal=Chlorotrope/Gem\|1/HealPct\|65` |
+| Group Heal= | This is not based on individual group members, but on the average missing health of the group. There is a minimal number required to be injured which can be control with next explain setting. <br><br>**Example:**<br> `Group Heal=Wave of Marr/Gem\|10/HealPct\|20/NoInterrupt` <br> `Group Heal=Wave of Trushar/HealPct\|40/NoInterrupt` <br> `Group Heal=Healing Wave of Prexus/HealPct\|65` <br> `Group Heal=Wave of Life/HealPct\|70` | |
+| Number Of Injured Members For Group Heal= | **Default:** 3 <br> This define how many people need to be injured before triggering average Group heal. | |
+| Party Heal= | This heals your individual party members and heals based on your configured. Wether they are part of your bot network or not `/HealPct` tag. <br><br>**Example:**<br> `Party Heal=Touch of Piety/HealPct\|60` | |
+| Heal Over Time Spell= |  The HoT spell/item/aa you wish to use for the groups defined in `Who to HoT=` <br><br>**Example:**<br> `Heal Over Time Spell=Breath of Trushar/Gem\|9/HealPct\|95` | |
+| All Heal= | Heals all bots part of you network whether bots are in your group or not. <br><br>**Example:**<br> `All Heal=Yoppa's Mending/Gem\|1/HealPct\|65` | |
+| XTarget Heal= | How to heal individuals not part of your bot network and in your group. <br><br>**Example:**<br> `XTarget=Chlorotrope/Gem\|1/HealPct\|65` | |
+| Pet Owner= | The bot in your network which pet you would like to heal. <br><br>**Example:**<br> `Pet Owner=Mayuri` | |
+| Pet Heal= | Heal spell/item/aa you wish to use on pets. <br><br>**Example:**<br> `XTarget=Chlorotrope/Gem\|1/HealPct\|55` | |
+
+[Back to Top](#Misc)
