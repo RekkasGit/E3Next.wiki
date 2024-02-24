@@ -86,6 +86,7 @@
 | `/e3p` <br> `/e3p on` <br> `/e3p off` | *Self* | | Pause your E3. <br> `/e3p` is treated as toggle. <br> `/e3p on` , `/e3p off` are static set of on or off |   
 | `/savegroup` | *Self* | | Saves your current group configuration to the Saved Groups file <br><br> **Example:** <br> `/savegroup` *Main* <br>Saves your current group with the name Main | 
 | `/group` | *Self* | | Disbands your current group and raid, and recalls the group named GroupName <br> `/group` *GroupName* |
+| `/listgroups` | *Self* | | Gives you a list of all your saved groups | 
 | `/dropbuff` | *Self* | |  Drops BuffName on all your characters. <br> `/dropbuff` *BuffName*  |
 | `/blockbuff` | *Self* | | Adds BuffName to the blocked buff list on all your toons - NOT the same as the everquest client spell block list. |
 | `/e3varset` | | | Sets an in memory variable that you can access via [Ifs] statements in your characters ini file. <br> `/e3varset` *key value* <br><br>**Example:** <br> `/e3varset foo bar` <br> Makes a Variable called *foo* with the value of *bar* |
