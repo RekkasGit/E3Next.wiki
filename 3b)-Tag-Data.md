@@ -17,7 +17,7 @@ Nukes
 =====
 - Ifs
 - Delay
-- GiftOfMana
+- GoM (Gift of Mana)
 - NoAggro
 - PctAggro
 - CastIf
