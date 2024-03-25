@@ -1,4 +1,4 @@
-Welcome to the E3Next wiki!  
+Welcome to the E3Next wiki!<br/>  
 Discord: https://discord.gg/QGdfYUTvRM <br/><br/>
 Donation: https://www.paypal.com/paypalme/RekkaSoftware <br/>
 
