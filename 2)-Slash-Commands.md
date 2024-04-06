@@ -101,6 +101,6 @@
 | `/wiki` | | |  [Laz] - launches this wiki page. launches the Lazarus server wiki if the Laz parameter is used |
 | `/baz` | | |  [Laz] - launches the Lazarus server's bazaar page.|
 | `/pizza` | | | ?? |
-|  `/yes`| *Self* | | Tells all your characters to click yes on any open dialog window |
-| `/no` | *Self* | | Tells all your characters to click no on any open dialog window |
+|  `/e3yes`| *Self* | | Tells all your characters to click yes on any open dialog window |
+| `/e3no` | *Self* | | Tells all your characters to click no on any open dialog window |
 |`/reportaa` | | | Flexes all your characters' aa totals to your guildmates |
