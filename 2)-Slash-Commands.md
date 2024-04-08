@@ -104,3 +104,4 @@
 |  `/e3yes`| *Self* | | Tells all your characters to click yes on any open dialog window |
 | `/e3no` | *Self* | | Tells all your characters to click no on any open dialog window |
 |`/reportaa` | | | Flexes all your characters' aa totals to your guildmates |
+| `/e3camp` | | | Camps out group and may also be used with filter /e3camp "/only|CLR" /all
