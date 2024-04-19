@@ -39,3 +39,6 @@ Follow these instructions after downloading the latest release of MQ + E3Next in
 
 - If you have an MQ2AutoLogin.ini but are seeing no characters/profiles, try going to `Settings` and clicking `Load Legacy Config`.
 - If you are getting popups stating no eqgame.exe can be found, go to `Settings` and click `Manage EQ Installs` and make sure the `emu` install has a valid path to your EQ folder.
+- If you try to launch EQ through autologin and nothing happens, this may also mean your EQ install path is set incorrectly. Follow same steps as above.
+- If you've been using autologin for 30 days and are suddenly being asked to enter your master password again, then you probably didn't click `Never ask again` when first setting up MQ on the master password prompt. Go to `Settings` and click `Retrieve master password`.
+![retrievemasterpw](https://github.com/RekkasGit/E3Next/assets/100880604/0fefc524-2c73-44e1-9ff9-fc3bd64e2cfe)
