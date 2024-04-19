@@ -21,13 +21,13 @@ Follow these instructions after downloading the latest release of MQ + E3Next in
 |1. Start MacroQuest.|![startmq](https://github.com/RekkasGit/E3Next/assets/100880604/891ee4f6-80c8-4dba-888a-69a4563e0585)|
 |2. The first time starting MQ, you will get a popup to set a master password for autologin. You can if you want, but if you don't want to then be sure to check the `Never ask again` box then click OK. If you just close the window, you will be nagged again in 30 days.|![setuppw](https://github.com/RekkasGit/E3Next/assets/100880604/7b7d78ee-e5e8-4400-a870-4d45a39ab0f4)|
 |3. Left click the MQ icon in the task bar to bring up the AutoLogin configuration.|![openautologin](https://github.com/RekkasGit/E3Next/assets/100880604/9be1cbfd-57fb-4781-943f-d514f5f94779)|
-|4. Expand autologin and select Settings.||
+|4. Expand autologin and select Settings.|![settingsmangaeinstalls](https://github.com/RekkasGit/E3Next/assets/100880604/cd5ee458-2b6d-438e-8495-64d1b32ad569)|
 |5. Click `Manage EQ Installs`.||
-|6. Select `emu` and click `Edit EQ Install`.||
-|7. Click `EQ Path` and then click `Choose`.||
-|8. Set the path to your EQ install directory.||
+|6. Select `emu` and click `Edit EQ Install`.|![manageeqinstall](https://github.com/RekkasGit/E3Next/assets/100880604/57a2d7df-eb10-4912-8b33-17248f29a553)|
+|7. Click `EQ Path` and then click `Choose`.|![editeqpath](https://github.com/RekkasGit/E3Next/assets/100880604/bad16dcd-be3f-4348-97c2-730b06dc9644)|
+|8. Set the path to your EQ install directory.|![choosepath](https://github.com/RekkasGit/E3Next/assets/100880604/4a0d9f56-2110-4cab-bc32-5abec4bc2200)|
 |9. Click ok/save until the menus all close.||
-|10. Right click the MQ icon in the task bar and select `Launch without Login`.||
+|10. Right click the MQ icon in the task bar and select `Launch without Login`.|![launchwithoutlogin](https://github.com/RekkasGit/E3Next/assets/100880604/57de5fa2-3d87-485b-a6ea-27c84986d486)|
 |11. Go through manually logging in one of your accounts.||
 |12. As you login, you should see that MQ2AutoLogin automatically populates with the characters from that account.||
 
