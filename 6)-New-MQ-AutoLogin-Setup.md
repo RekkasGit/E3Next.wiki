@@ -7,10 +7,10 @@ Follow these instructions after downloading the latest release of MQ + E3Next in
 |1. **Before** starting MQ, copy your MQ2AutoLogin.ini into your `macroquest/config` folder.|![autologinini](https://github.com/RekkasGit/E3Next/assets/100880604/2fb3f4e5-94dd-4427-9ab2-8bda6dde6be7)|
 |2. Start MacroQuest.|![startmq](https://github.com/RekkasGit/E3Next/assets/100880604/891ee4f6-80c8-4dba-888a-69a4563e0585)|
 |3. The first time starting MQ, you will get a popup to set a master password for autologin. You can if you want, but if you don't want to then be sure to check the `Don't ask again` box then click ok. If you just close the window, you will be nagged again in 30 days.|![setuppw](https://github.com/RekkasGit/E3Next/assets/100880604/7b7d78ee-e5e8-4400-a870-4d45a39ab0f4)|
-|4. Left click the MQ icon in the task bar to bring up the AutoLogin configuration.||
-|5. Expand autologin and select Profiles.||
+|4. Left click the MQ icon in the task bar to bring up the AutoLogin configuration.|![openautologin](https://github.com/RekkasGit/E3Next/assets/100880604/9be1cbfd-57fb-4781-943f-d514f5f94779)|
+|5. Expand autologin and select Profiles.|![profiles](https://github.com/RekkasGit/E3Next/assets/100880604/0d1a9999-edee-4d1e-9eaf-422b021795ca)|
 |6. If you see no profiles, select `Settings` from the menu on the left.||
-|7. Click on `Load Legacy Config`.||
+|7. Click on `Load Legacy Config`.|![loadlegacy](https://github.com/RekkasGit/E3Next/assets/100880604/523ad155-81a5-4535-bbe4-1f9f87a3f00a)|
 |8. If you still see no profiles, ask in Discord.||
 |9. For most normal scenarios, you should now be all set.||
 
@@ -20,7 +20,7 @@ Follow these instructions after downloading the latest release of MQ + E3Next in
 |----|-------|
 |1. Start MacroQuest.|![startmq](https://github.com/RekkasGit/E3Next/assets/100880604/891ee4f6-80c8-4dba-888a-69a4563e0585)|
 |2. The first time starting MQ, you will get a popup to set a master password for autologin. You can if you want, but if you don't want to then be sure to check the `Don't ask again` box then click ok. If you just close the window, you will be nagged again in 30 days.|![setuppw](https://github.com/RekkasGit/E3Next/assets/100880604/7b7d78ee-e5e8-4400-a870-4d45a39ab0f4)|
-|3. Left click the MQ icon in the task bar to bring up the AutoLogin configuration.||
+|3. Left click the MQ icon in the task bar to bring up the AutoLogin configuration.|![openautologin](https://github.com/RekkasGit/E3Next/assets/100880604/9be1cbfd-57fb-4781-943f-d514f5f94779)|
 |4. Expand autologin and select Settings.||
 |5. Click `Manage EQ Installs`.||
 |6. Select `emu` and click `Edit EQ Install`.||
