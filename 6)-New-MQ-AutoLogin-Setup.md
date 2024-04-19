@@ -4,26 +4,28 @@ Follow these instructions after downloading the latest release of MQ + E3Next in
 
 1. **Before** starting MQ, copy your MQ2AutoLogin.ini into your `macroquest/config` folder.
 2. Start MacroQuest.
-3. Left click the MQ icon in the task bar to bring up the AutoLogin configuration.
-4. Expand autologin and select Profiles.
-5. If you see no profiles, select `Settings` from the menu on the left.
-6. Click on `Load Legacy Config`.
-7. If you still see no profiles, ask in Discord.
-8. For most normal scenarios, you should now be all set.
+3. The first time starting MQ, you will get a popup to set a master password for autologin. You can if you want, but if you don't want to then be sure to check the `Don't ask again` box then click ok. If you just close the window, you will be nagged again in 30 days.
+4. Left click the MQ icon in the task bar to bring up the AutoLogin configuration.
+5. Expand autologin and select Profiles.
+6. If you see no profiles, select `Settings` from the menu on the left.
+7. Click on `Load Legacy Config`.
+8. If you still see no profiles, ask in Discord.
+9. For most normal scenarios, you should now be all set.
 
 ## If you are setting up MQ and MQ2AutoLogin for the first time
 
 1. Start MacroQuest.
-2. Left click the MQ icon in the task bar to bring up the AutoLogin configuration.
-3. Expand autologin and select Settings.
-4. Click `Manage EQ Installs`.
-5. Select `emu` and click `Edit EQ Install`.
-6. Click `EQ Path` and then click `Choose`.
-7. Set the path to your EQ install directory.
-8. Click ok/save until the menus all close.
-9. Right click the MQ icon in the task bar and select `Launch without Login`.
-10. Go through manually logging in one of your accounts.
-11. As you login, you should see that MQ2AutoLogin automatically populates with the characters from that account.
+2. The first time starting MQ, you will get a popup to set a master password for autologin. You can if you want, but if you don't want to then be sure to check the `Don't ask again` box then click ok. If you just close the window, you will be nagged again in 30 days.
+3. Left click the MQ icon in the task bar to bring up the AutoLogin configuration.
+4. Expand autologin and select Settings.
+5. Click `Manage EQ Installs`.
+6. Select `emu` and click `Edit EQ Install`.
+7. Click `EQ Path` and then click `Choose`.
+8. Set the path to your EQ install directory.
+9. Click ok/save until the menus all close.
+10. Right click the MQ icon in the task bar and select `Launch without Login`.
+11. Go through manually logging in one of your accounts.
+12. As you login, you should see that MQ2AutoLogin automatically populates with the characters from that account.
 
 ## Tips
 
