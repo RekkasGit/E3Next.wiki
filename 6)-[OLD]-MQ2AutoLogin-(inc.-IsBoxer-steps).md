@@ -1,4 +1,7 @@
 # Steps for setting up MQ2AutoLogin inside the MQ2 UI.
+
+> NOTE: This MQ2AutoLogin setup is outdated. Find new instructions [here](https://github.com/RekkasGit/E3Next/wiki/MQ-AutoLogin-Setup).  
+
 ****Right click on images and open in a new tab to see a larger version.****
 <table>
   <tr>
