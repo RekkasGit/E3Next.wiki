@@ -4,8 +4,8 @@ Follow these instructions after downloading the latest release of MQ + E3Next in
 
 |Step|Example|
 |----|-------|
-|1. **Before** starting MQ, copy your MQ2AutoLogin.ini into your `macroquest/config` folder.||
-|2. Start MacroQuest.||
+|1. **Before** starting MQ, copy your MQ2AutoLogin.ini into your `macroquest/config` folder.|![autologinini](https://github.com/RekkasGit/E3Next/assets/100880604/2fb3f4e5-94dd-4427-9ab2-8bda6dde6be7)|
+|2. Start MacroQuest.|![startmq](https://github.com/RekkasGit/E3Next/assets/100880604/891ee4f6-80c8-4dba-888a-69a4563e0585)|
 |3. The first time starting MQ, you will get a popup to set a master password for autologin. You can if you want, but if you don't want to then be sure to check the `Don't ask again` box then click ok. If you just close the window, you will be nagged again in 30 days.|![setuppw](https://github.com/RekkasGit/E3Next/assets/100880604/7b7d78ee-e5e8-4400-a870-4d45a39ab0f4)|
 |4. Left click the MQ icon in the task bar to bring up the AutoLogin configuration.||
 |5. Expand autologin and select Profiles.||
@@ -18,7 +18,7 @@ Follow these instructions after downloading the latest release of MQ + E3Next in
 
 |Step|Example|
 |----|-------|
-|1. Start MacroQuest.||
+|1. Start MacroQuest.|![startmq](https://github.com/RekkasGit/E3Next/assets/100880604/891ee4f6-80c8-4dba-888a-69a4563e0585)|
 |2. The first time starting MQ, you will get a popup to set a master password for autologin. You can if you want, but if you don't want to then be sure to check the `Don't ask again` box then click ok. If you just close the window, you will be nagged again in 30 days.|![setuppw](https://github.com/RekkasGit/E3Next/assets/100880604/7b7d78ee-e5e8-4400-a870-4d45a39ab0f4)|
 |3. Left click the MQ icon in the task bar to bring up the AutoLogin configuration.||
 |4. Expand autologin and select Settings.||
