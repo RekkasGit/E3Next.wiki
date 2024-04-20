@@ -30,6 +30,7 @@ Follow these instructions after downloading the latest release of MQ + E3Next in
 |10. Right click the MQ icon in the task bar and select `Launch without Login`.|![launchwithoutlogin](https://github.com/RekkasGit/E3Next/assets/100880604/57de5fa2-3d87-485b-a6ea-27c84986d486)|
 |11. Go through manually logging in one of your accounts.||
 |12. As you login, you should see that MQ2AutoLogin automatically populates with the characters from that account.||
+|13. Once you have characters, you can begin adding them into profile groups.||
 
 ## Tips
 
@@ -42,3 +43,4 @@ Follow these instructions after downloading the latest release of MQ + E3Next in
 - If you try to launch EQ through autologin and nothing happens, this may also mean your EQ install path is set incorrectly. Follow same steps as above.
 - If you've been using autologin for 30 days and are suddenly being asked to enter your master password again, then you probably didn't click `Never ask again` when first setting up MQ on the master password prompt. Go to `Settings` and click `Retrieve master password`.
 ![retrievemasterpw](https://github.com/RekkasGit/E3Next/assets/100880604/0fefc524-2c73-44e1-9ff9-fc3bd64e2cfe)
+- If you're wondering where MQ2AutoLogin.ini went, it has been replaced with an sqlite3 database which you can find in your config folder called `login.db`. It shouldn't be necessary to look at this, but if you wanted to, then you can use something like DB Browser for SQLite.
