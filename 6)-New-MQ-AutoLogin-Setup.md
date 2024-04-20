@@ -35,6 +35,7 @@ Follow these instructions after downloading the latest release of MQ + E3Next in
 ## Tips
 
 - From the MQ tray icon right click menu, you can enable or disable characters in a profile group using ctrl + left click.
+- Set hotkeys on profiles by right clicking a character in a profile group and editing their profile.
 
 ## Troubleshooting
 
