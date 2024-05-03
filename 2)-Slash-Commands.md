@@ -41,7 +41,7 @@
 | `/bark` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| | Tells all your characters to target your current target and say "phrase" to it. <br> ***WARNING**: Will not uninvis or unhide your chracter!* <br><br> **Example:** <br> `/bark hail /all` tells all your bots to hail your current(driver's) target <br> Great for flagging or chat based teleport |
 | `/dropinvis` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| | Drops invisibility spells on all characters in your group |
 | `/droplev` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| | Drops levitate spells on all characters in your group |
-| `/coth` | *Self* | | Will summon your target to you if they're in your group and you have a LDON aug or the COTH spell/AA <br><br> **Example:** <br>`/cloth group` <br>will cycle through all members of your group and summon them if they're more than 50 units away or not in LOS. Does not currently implement the mage group coth ability in any capacity |
+| `/coth` | *Self* | | Will summon your target to you if they're in your group and you have a LDON aug or the COTH spell/AA <br><br> **Example:** <br>`/coth group` <br>will cycle through all members of your group and summon them if they're more than 50 units away or not in LOS. Does not currently implement the mage group coth ability in any capacity |
 
 # Class Based Commands
 |Command  |Box <br> Types |Parameter <br>Support  |Description |
