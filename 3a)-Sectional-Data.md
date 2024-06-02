@@ -155,8 +155,8 @@ When it comes to what to cast first it is based on few things. First is which se
 | All Heal= | Heals all bots part of you network whether bots are in your group or not. <br><br>**Example:**<br> `All Heal=Yoppa's Mending/Gem\|1/HealPct\|65` | |
 | XTarget Heal= | How to heal individuals not part of your bot network and in your group. You will need to assign each player you want to heal to your xTarget Window. <br>***Heals outside your bot network.***<br><br>**Example:**<br> `XTarget=Chlorotrope/Gem\|1/HealPct\|65` | |
 | Pet Owner= | The bot in your network which pet you would like to heal. <br><br>**Example:**<br> `Pet Owner=Mayuri` | |
-| Pet Heal= | Heal spell/item/aa you wish to use on pets.<br><br> Example:**<br> `XTarget=Chlorotrope/Gem\|1/HealPct\|55` | |
-
+| Pet Heal= | Heal spell/item/aa you wish to use on pets.<br><br> Example:  <br> `XTarget=Chlorotrope/Gem\|1/HealPct\|55` | |
+| Emergency Heal= | Heal spell/item/aa that will be used immediatly (cancels other casts) when health drops below the threshold.<br><br>  Example:  <br>`Emergy Heal=Burst of Life/Uguk/HealPct\|40` | |
 [Back to Top](#Misc)
 
 # Bando Buff
