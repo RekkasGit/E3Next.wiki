@@ -120,7 +120,7 @@ Debuff on Command=Glacier Breath/MaxTries|3
 ### /NoAggro 
 Don't use the ability/spell if you are the mob's target
 ```
-Main=Destroy Undead/noAggro
+Main=Destroy Undead/NoAggro
 ```
 ### /PctAggro 
 Use this spell/ability if you are above the specified threat 
@@ -139,7 +139,7 @@ Use the heal if the target is below the specified HealPct.
 ```
 Pet Heal=Healing of Mikkily/HealPct|65
 ```
-### MinDurationBeforeRecast
+### /MinDurationBeforeRecast
 This will allow you to specify the amount of time(in seconds) before you want to cast a refresh of this buff.
 ```
 Bot Buff=Spirit of Bih`Li/Rekken/MinDurationBeforeRecast|60
