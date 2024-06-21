@@ -47,6 +47,7 @@
 |Command  |Box <br> Types |Parameter <br>Support  |Description |
 |:--------|:----------------:|:---------------------:|:-----------|
 | `/playmelody` | **BARD** | | **Example**<br> `/playmelody` *Base* <br> Plays the song that matches in your ini; define by `MelodyIf=Base`. Plays the Melody named Base. <br> `/playmelody` stop <br> Stops playing Melody <br> `/e3bct bard01 /playmelody stop` <br> Directly tells the bard in your group to stop playing any melody | 
+| `/e3bard-automez (on/off)` | **BARD** | | **Example**<br> `/e3bct bard01 /e3bard-automez on` <br> Sends e3bc to your bard to toggle Auto-Mez on. <br> `/e3bct bard01 /e3bard-automez off` <br>Sends e3bc to your bard to toggle Auto-Mez off. <br> `/e3bct bard01 /e3bard-automez` <br>Sends e3bc to your shaman to toggle Auto-Mez between on/off based on current setting. | 
 | `/charmon`| **ENCHANTER** | | **Example** <br> `/e3bct enchanter01 /charmon ${Target.ID}` <br>Sends e3bc to your enchanceter to charm based on your setting defined in the `[Charm]` Section of your enchancters INI. 
 | `/e3autocanni (on/off)`| **SHAMAN** | | **Example** <br> `/e3bct shaman01 /e3autocanni on` <br>Sends e3bc to your shaman to toggle Auto-Canni on. <br> `/e3bct shaman01 /e3autocanni off` <br>Sends e3bc to your shaman to toggle Auto-Canni off. <br> `/e3bct shaman01 /e3autocanni` <br>Sends e3bc to your shaman to toggle Auto-Canni between on/off based on current setting.
 
