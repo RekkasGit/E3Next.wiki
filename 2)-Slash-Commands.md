@@ -9,7 +9,7 @@
 |Command  |Box <br> Types |Parameter <br>Support  |Description |
 |:--------|:----------------:|:---------------------:|:-----------|
 | `/assistme` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\| |Tells your characters to assist on your current target - cast spells, use abilities, etc. use /all flag for out of group|
-| `/assisttype` | *Self* <br> *CHAR1* | melee<br> autofire<br> ranged | Change `assisttype=`(in InI) to whatever is specified, until e3 is reloaded or restarted <br><br>**Example:**<br> `/assisttype Shenbzr melee` - changes Shenbzr to melee assis |
+| `/assisttype` | *Self* <br> *CHAR1* | melee<br> autofire<br> ranged | Change `assisttype=`(in ini) to whatever is specified, until e3 is reloaded or restarted <br><br>**Example:**<br> `/assisttype Shenbzr melee` - changes Shenbzr to melee assis |
 | `/cleartargets` | *Group* | /all<br>/ignoreme<br>/not\|<br>/only\ | Tells your characters to kill all aggressive targets within 60 units<br> Two Additonal Options `noface`, `stick` <br><br>**Example:**<br>`/cleartargets noface` <br>will stop the /face fast command issued every time an assist call is made <br> `/cleartargets stick`<br> Will issue a stick command based on your Character MeleeStickPoint and MeleeDistance ini settings |
 | `/buffme` | *Self* | |  Tells your bot network to buff you. This is based on what you setup in `group buff=` in your ini's |  
 | `/buffit` | *Self* | | Tells your bot network to buff what you have targeted. This is based on what you setup in `group buff=` in your ini's |
