@@ -30,7 +30,7 @@ https://discord.gg/QGdfYUTvRM
     <td><img src="https://user-images.githubusercontent.com/4657161/205307020-d2d77c2f-c724-451c-9c8a-fb0e7ab418c7.png"/></td>
   </tr>
 <tr>
-    <td>5. Navigate and place your bot inis in the E3 Bot Inis folder. <br/><br/>NOTE!!!! Your bot inis must match the naming below. "CharacterName_ServerShortName.ini"<br/> Laz is special so its "CharacterName_Lazarus.ini" <br/><br/>DO NOT put your bot inis in the class subfolders, those are example inis only.</td>
+    <td>5. If you have existing bot inis from another e3Next install, navigate and place your bot inis in the E3 Bot Inis folder. <br/><br/>NOTE!!!! Your bot inis must match the naming below. "CharacterName_ServerShortName.ini"<br/> Laz is special so its "CharacterName_Lazarus.ini" <br/><br/>If you do not already have any bot inis, they will be created automatically later when e3Next starts.<br/><br/>DO NOT put your bot inis in the class subfolders, those are example inis only.</td>
     <td><img src="https://user-images.githubusercontent.com/4657161/205307859-b681a133-abcb-4890-9d76-d5f01f8d9a2a.png"/></td>
   </tr>
 
