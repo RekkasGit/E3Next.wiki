@@ -5,6 +5,7 @@
 # E3N Setup
 - Set the following in `General Settings.ini`
 ```
+[Discord Bot]
 Token=<your discord bot's token>
 Server ID=<your discord server ID>
 Guild Channel ID=<ID of the discord channel used for guild chat>
