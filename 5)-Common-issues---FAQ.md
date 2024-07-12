@@ -32,7 +32,7 @@ https://github.com/Ewiclip/lazarus_navmesh/archive/refs/heads/main.zip
 * <a href="https://github.com/RekkasGit/E3Next/files/12749369/eqgame.zip"> Eqgame.exe already patched if you don't want to do it yourself (RoF2 client) </a>
 
 * if on lazarus here is a more trimmed down global load that retains MOST of the models
-[NewGlobalLoads_2024-05-22_Lazarus.zip](https://github.com/RekkasGit/E3Next/files/15409177/NewGlobalLoads_2024-05-22_Lazarus.zip)
+[NewGlobalLoads_2024-07-12_Lazarus.zip](https://github.com/user-attachments/files/16188540/NewGlobalLoads_2024-07-12_Lazarus.zip)
 
 * if not or you want as bare bones as you can get.  Make a backup of the existing GlobalLoad.txt in your EQ\Resources directory and replace with this one
 [GlobalLoad.txt](https://github.com/RekkasGit/E3Next/files/10429636/GlobalLoad.txt)
