@@ -1,5 +1,12 @@
 This page is meant to be a quick reference for some common issues.
 
+# I have an AMD card and performance kinda sucks. 
+Turn off Rebar, RoF2 client does NOT like it and will tank performance. 
+This is labeled as "AMD SmartAccess Memory"
+
+![image](https://github.com/user-attachments/assets/40133b00-8457-4ecb-8b84-aa89cf03d4af)
+
+
 # MQ2Mono isn't loading in plugins. 
 Install the VC redist  and restart. You will probably just need the x86 version. <br/>
 https://aka.ms/vs/17/release/vc_redist.x86.exe <br/>
