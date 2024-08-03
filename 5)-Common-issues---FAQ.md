@@ -6,6 +6,11 @@ This is labeled as "AMD SmartAccess Memory"
 
 ![image](https://github.com/user-attachments/assets/40133b00-8457-4ecb-8b84-aa89cf03d4af)
 
+# Help everything is moving too fast!
+AMD speed bug with BASE clock speeds above 4.2ghz. <br/>
+Extract and replace your EQGraphicsDX9.dll in your EQ directory <br/>
+https://github.com/RekkasGit/E3NextAndMQNextBinary/raw/main/Utilities/speedpatched_EQGraphicsDX9.7z
+
 
 # MQ2Mono isn't loading in plugins. 
 Install the VC redist  and restart. You will probably just need the x86 version. <br/>
