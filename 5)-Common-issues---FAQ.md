@@ -47,7 +47,6 @@ https://github.com/Ewiclip/lazarus_navmesh/archive/refs/heads/main.zip
 [NewGlobalLoads_2024-08-05_Lazarus.zip](https://github.com/user-attachments/files/16503850/NewGlobalLoads_2024-08-05_Lazarus.zip)
 
 * here is my bot eqclient.ini that has a lot of the options for reduced memory.
-
 [eqclient.zip](https://github.com/user-attachments/files/16572229/eqclient.zip)
 
 * if not or you want as bare bones as you can get.  Make a backup of the existing GlobalLoad.txt in your EQ\Resources directory and replace with this one
