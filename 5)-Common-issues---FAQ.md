@@ -1,5 +1,24 @@
 This page is meant to be a quick reference for some common issues.
 
+# Common crashing issues
+
+* Most crashes are caused by the 32 bit process and out of memory errors.  (the three below will resolve most crashing issues)
+* Use 4gb patch on the RoF2 client exe (eqgame.exe)
+* Use old models
+* Minimizing the global load for models (details below) <br/>
+============================== <br/>
+* <a href="https://ntcore.com/?page_id=371"> 4gb patch Webpage </a>
+* <a href="https://github.com/RekkasGit/E3Next/files/12749369/eqgame.zip"> Eqgame.exe already patched if you don't want to do it yourself (RoF2 client) </a>
+
+* if on lazarus here is a more trimmed down global load that retains MOST of the models
+[NewGlobalLoads_2024-08-05_Lazarus.zip](https://github.com/user-attachments/files/16503850/NewGlobalLoads_2024-08-05_Lazarus.zip)
+
+* here is my bot eqclient.ini that has a lot of the options for reduced memory.
+[eqclient.zip](https://github.com/user-attachments/files/16572229/eqclient.zip)
+
+* if not or you want as bare bones as you can get.  Make a backup of the existing GlobalLoad.txt in your EQ\Resources directory and replace with this one
+[GlobalLoad.txt](https://github.com/RekkasGit/E3Next/files/10429636/GlobalLoad.txt)
+(this will disable a lot of models, get used to seeing human male warriors running around, if that's important to you, do this last)
 # I have an AMD card and performance kinda sucks. 
 Turn off Rebar, RoF2 client does NOT like it and will tank performance. 
 This is labeled as "AMD SmartAccess Memory"
@@ -33,27 +52,9 @@ https://github.com/Ewiclip/lazarus_navmesh/archive/refs/heads/main.zip
 
 ![image](https://user-images.githubusercontent.com/4657161/209440047-af2d230e-4d92-4627-9593-67f88ed2c300.png)
 
-# Common crashing issues
-
-* Most crashes are caused by the 32 bit process and out of memory errors.  (the three below will resolve most crashing issues)
-* Use 4gb patch on the RoF2 client exe (eqgame.exe)
-* Use old models
-* Minimizing the global load for models (details below) <br/>
-============================== <br/>
-* <a href="https://ntcore.com/?page_id=371"> 4gb patch Webpage </a>
-* <a href="https://github.com/RekkasGit/E3Next/files/12749369/eqgame.zip"> Eqgame.exe already patched if you don't want to do it yourself (RoF2 client) </a>
-
-* if on lazarus here is a more trimmed down global load that retains MOST of the models
-[NewGlobalLoads_2024-08-05_Lazarus.zip](https://github.com/user-attachments/files/16503850/NewGlobalLoads_2024-08-05_Lazarus.zip)
-
-* here is my bot eqclient.ini that has a lot of the options for reduced memory.
-[eqclient.zip](https://github.com/user-attachments/files/16572229/eqclient.zip)
-
-* if not or you want as bare bones as you can get.  Make a backup of the existing GlobalLoad.txt in your EQ\Resources directory and replace with this one
-[GlobalLoad.txt](https://github.com/RekkasGit/E3Next/files/10429636/GlobalLoad.txt)
-(this will disable a lot of models, get used to seeing human male warriors running around, if that's important to you, do this last)
 
 
+# Reduce CPU load
 
 * If using frame limiter (highly recommended), disable particle effects on background characters. 
 
