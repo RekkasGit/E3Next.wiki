@@ -55,7 +55,7 @@ https://discord.gg/QGdfYUTvRM
 <tr>
     <td>9. **PLEASE** read the common FAQ for settings/changes for the betterment of your experience. <br/>
 
-<td><a href="https://github.com/RekkasGit/E3Next/wiki/5)-Common-issues---FAQ)">FAQ</a></td></td>
+<td><a href="https://github.com/RekkasGit/E3Next/wiki/5)-Common-issues---FAQ">FAQ</a></td></td>
   </tr>
 
 </table>
