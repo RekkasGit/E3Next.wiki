@@ -52,7 +52,7 @@
 | `/e3autocanni (on/off)`| **SHAMAN** | | **Example** <br> `/e3bct shaman01 /e3autocanni on` <br>Sends e3bc to your shaman to toggle Auto-Canni on. <br> `/e3bct shaman01 /e3autocanni off` <br>Sends e3bc to your shaman to toggle Auto-Canni off. <br> `/e3bct shaman01 /e3autocanni` <br>Sends e3bc to your shaman to toggle Auto-Canni between on/off based on current setting.
 
 # Inventory/Loot Based Commands
-|Command  |Box <br> Types |Parameter <br>Support  |Description |
+|Command  |Box <br> Types |Parameter <br>Support |Description |
 |:--------|:----------------:|:---------------------:|:-----------|
 | `/giveme` | *Self* <br> *CHAR1* | |  Gives a specified quantity of an item to you or another toon <br><br> **Example:** <br>`/giveme` *char1* *item* *#* *char2* <br> Tells character1 to give #(quanity) items to character2 <br>  `/giveme` *char1* *item* <br> Tells character1 to give all (stackable) items to me <br>  `/giveme` *char1 dc/diamond coin/diamond coins* <br> Tells character1 to give all dc to me <br> `/giveme` *char1 pp/plat/platinum* # <br>  Tells character1 to give # plat to me <br> `/giveme` *char1 pp/plat/platinum* <br>  Tells character1 to give all plat to me |
 | `/destroynorent` | *Self* || Destroys the item on your cursor if it is a NO RENT item |
