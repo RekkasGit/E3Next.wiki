@@ -7,3 +7,6 @@ NOTE you may DC if using exchange, use the bando example to bypass that but you 
 ![image](https://user-images.githubusercontent.com/4657161/227721249-dcce9608-17db-4a5f-bbed-d137511f8f78.png)
 
 ![image](https://github.com/RekkasGit/E3Next/assets/4657161/43d02d0d-7821-4de2-8515-2ac4c0f4a2f4)
+
+updated bard setup. for a level 125 bard on live
+![image](https://github.com/user-attachments/assets/3ea52f49-398d-467f-8d91-c60466772123)
