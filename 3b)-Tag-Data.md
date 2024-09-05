@@ -125,7 +125,9 @@ Main=Destroy Undead/NoAggro
 ```
 ### /HealthMax
 if health is above this target interrupt the heal.
-
+```
+/HealthMax|90
+```
 ### /PctAggro 
 Use this spell/ability if you are above the specified threat 
 
