@@ -12,6 +12,7 @@ Heals
 - BeforeEvent
 - AfterEvent
 - Reagent
+- HealthMax
 
 Nukes
 =====
@@ -122,6 +123,9 @@ Don't use the ability/spell if you are the mob's target
 ```
 Main=Destroy Undead/NoAggro
 ```
+### /HealthMax
+if health is above this target interrupt the heal.
+
 ### /PctAggro 
 Use this spell/ability if you are above the specified threat 
 
