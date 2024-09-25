@@ -105,5 +105,4 @@
 |  `/e3yes`| *Self* | | Tells all your characters to click yes on any open dialog window |
 | `/e3no` | *Self* | | Tells all your characters to click no on any open dialog window |
 |`/reportaa` | | | Flexes all your characters' aa totals to your guildmates |
-| `/e3camp` | *Group* |"/only\|CLR" | Camps Group |  
-| `/e3camp desktop` | *Group* |"/only\|CLR" | Camps Group to Desktop |  
+| `/e3camp` | *Group* |desktop "/only\|CLR" | Camps Group |  
