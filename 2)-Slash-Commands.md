@@ -83,7 +83,7 @@
 |:--------|:----------------:|:---------------------:|:-----------|
 | `/shutdown` | *Self* | |  Stops all E3 processing threads <br><br>**For Debugging:** <br> &nbsp; `/shutdown` pubserver <br> &nbsp; `/shutdown` pubclient <br> &nbsp; `/shutdown` shareddata <br> &nbsp; `/shutdown` routerserver |
 | `/e3reload` | *Self* | | Reloads character settings, general settings, and advanced settings files <br> <br> **Additional Info:** <br> `/e3reload` ***(template)*** <br> You can now create templates/setups for different type of events. example: /e3reload aoe. This will create (if they don't exist) and swap to <br> *&nbsp; &nbsp; > \<character\>_ServerName_AOE.ini <br> &nbsp; &nbsp;  > General Settings_AOE.ini <br> &nbsp; &nbsp;  > Advanced Settings_AOE.ini* |
-| `/e3settings` | *Self* | | This will create a new file called `General Settings_default.ini`` This will have all new options for you to copy over to your current General settings.ini |
+| `/e3settings` | *Self* | createdefault | This will create a new file called `General Settings_default.ini`` This will have all new options for you to copy over to your current General settings.ini |
 | `/debug` | *Self* | | Turns on logging messages to the macroquest window | 
 | `/e3p` <br> `/e3p on` <br> `/e3p off` | *Self* | | Pause your E3. <br> `/e3p` is treated as toggle. <br> `/e3p on` , `/e3p off` are static set of on or off |   
 | `/savegroup` | *Self* | | Saves your current group configuration to the Saved Groups file <br><br> **Example:** <br> `/savegroup` *Main* <br>Saves your current group with the name Main | 
