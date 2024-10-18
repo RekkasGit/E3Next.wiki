@@ -64,6 +64,8 @@
 | `/lootkeep` <br> `/lootsell` <br> `/lootskip` | *Self* | | idintifies how the Items on your cursor should be treated <br> `/lootkeep` - adds current item on cursor to loot settings.ini marked as Keep and auto-inventories the item <br> `/lootsell` - adds current item on cursor to loot settings.ini marked as Sell and auto-inventories the item <br> `/lootskip` - adds current item on cursor to loot settings.ini marked as Skip, leaves item on cursor |
 | `/autosell` | *Self* | | Sell items to the currently targeted vendor that are marked as sell in your loot settings. |
 | `/autostack` | *Self* | | Stacks stackable items in your bank|
+| `/restock` | *Self* | | Buys food and drink|
+
 
 # Chat Based Commands
 |Command  |Box <br> Types |Parameter <br>Support  |Description |
