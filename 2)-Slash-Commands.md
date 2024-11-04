@@ -107,4 +107,6 @@
 |  `/e3yes`| *Self* | | Tells all your characters to click yes on any open dialog window |
 | `/e3no` | *Self* | | Tells all your characters to click no on any open dialog window |
 |`/reportaa` | | | Flexes all your characters' aa totals to your guildmates |
-| `/e3camp` | *Group* |desktop "/only\|CLR" | Camps Group |  
+| `/e3camp` | *Group* |desktop "/only\|CLR" | Camps Group |
+| `/e3popturnin` | | |  [Laz] - Navs to Klorg in PoK and turns in any PoT p4+ items that are marked as Trade (See /config/e3 Macro Inis/Lazarus_SymbolItems.ini) for Planar Symbols |
+| `/e3godturnin` | | |  [Laz] - Navs to Zenma in PoK and turns in any Txevu/Tacvi items that are marked as Trade (See /config/e3 Macro Inis/Lazarus_SymbolItems.ini) for Taelosian Symbols |
