@@ -31,9 +31,9 @@ When it comes to what to cast first it is based on few things. First is which se
 | Pet back off on Enrage (On/Off)= <br> Back off on Enrage (On/Off)= | Off | On/Off | When Enrage is detected, E3 will stop attacks. | |
 
 # Buffs
-> **Availiable Conditionals**
+> **Available Conditionals**
 > | Ifs | CheckFor | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | MinDurationBeforeRecast | NoInterrupt
-> [More Info on Conditionals](https://github.com/RekkasGit/E3Next/wiki/3\)-Available-options-for-each-Section-in-the-Character-Ini)
+> [[More Info on Conditionals|3b)-Tag-Data]]
 
 |Settings(Key) |Description  | Has Slash Cmd |
 |:--------|:-----------|:--:|
@@ -48,9 +48,9 @@ When it comes to what to cast first it is based on few things. First is which se
 | Cast Aura(On/Off)= | This will automatically cast your class's highest level aura if your class has one |
 
 # Nukes/Stuns/PBAE
-> **Availiable Conditionals**
+> **Available Conditionals**
 > | Ifs | Delay | GiftOfMana | NoAggro | PctAggro | CastIf | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | NoInterrupt
-> [More Info on Conditionals](https://github.com/RekkasGit/E3Next/wiki/3\)-Available-options-for-each-Section-in-the-Character-Ini)
+> [[More Info on Conditionals|3b)-Tag-Data]]
 
 |Settings(Key) |Description | Has Slash Cmd |
 |:--------|:-----------|:--:|
@@ -58,9 +58,9 @@ When it comes to what to cast first it is based on few things. First is which se
 | PBAE= | Point Blank Area of Effect(PBAE) is turned off by default to turn on or off use `/pbaeon` and `/pbaeoff`. Otherwise it is the same as Nuke just input your poe spell <br><br>**Example:**<br> `PBAE=Spear of Ro` <br><br> *Reminder: Priority matters(FIFO) for Advanced Settings AE Order and what a spell CD is.*| Y |
 
 # Dots/Debuffs
-> **Availiable Conditionals**
+> **Available Conditionals**
 > | Ifs | MaxTries | CheckFor | CastIf | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | NoInterrupt
-> [More Info on Conditionals](https://github.com/RekkasGit/E3Next/wiki/3\)-Available-options-for-each-Section-in-the-Character-Ini)
+> [[More Info on Conditionals|3b)-Tag-Data]]
 
 | Settings(Key) | Description | Has Slash Cmd |
 |:--------|:-----------|:--:|
@@ -74,7 +74,7 @@ When it comes to what to cast first it is based on few things. First is which se
 | Ignore | Buffs on the target you wish to ignore from trying to debuff. Each bufff you wish to ignore is a new `ignore=` <br><br>**Example:**<br> `Ignore=Yaulp III` <br> `Ignore=Spirit of Wolf` |
 
 # LifeSupport
-> **Availiable Conditionals**
+> **Available Conditionals**
 > | Ifs | HealPct | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | NoInterrupt
 
 | Settings(Key) | Description | Has Slash Cmd |
@@ -89,9 +89,9 @@ When it comes to what to cast first it is based on few things. First is which se
 | Rez Spells= | | | These are the spell that will be used for the slash commands. You can use multiple rez spells for ones with longer CD. <br><br>**Example:**<br> `Rez Spells=Blessing of Resurrection` <br> `Rez Spells=Resurrection` | Y |
 
 # Burn
-> **Availiable Conditionals**
+> **Available Conditionals**
 > | Ifs | MaxTries | CheckFor | CastIf | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | NoInterrupt
-> [More Info on Conditionals](https://github.com/RekkasGit/E3Next/wiki/3\)-Available-options-for-each-Section-in-the-Character-Ini)
+> [[More Info on Conditionals|3b)-Tag-Data]]
 
 | Settings(Key) | Description | Has Slash Cmd |
 |:--------|:-----------|:--:|
@@ -103,9 +103,9 @@ When it comes to what to cast first it is based on few things. First is which se
 [Back to Top](#Misc)
 
 # Pets
-> **Availiable Conditionals**
+> **Available Conditionals**
 > | Ifs | CheckFor | CastIf | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | HealPct | NoInterrupt
-> [More Info on Conditionals](https://github.com/RekkasGit/E3Next/wiki/3\)-Available-options-for-each-Section-in-the-Character-Ini)
+> [[More Info on Conditionals|3b)-Tag-Data]]
 
 |Settings(Key)  | Default |Values  |Description | Has Slash Cmd |
 |:--------|:----------------:|:---------------------:|:-----------|:-:|
@@ -121,9 +121,9 @@ When it comes to what to cast first it is based on few things. First is which se
 [Back to Top](#Misc)
 
 # Cure
-> **Availiable Conditionals**
+> **Available Conditionals**
 > | CheckFor | MinSick | Zone | Gem
-> [More Info on Conditionals](https://github.com/RekkasGit/E3Next/wiki/3\)-Available-options-for-each-Section-in-the-Character-Ini)
+> [[More Info on Conditionals|3b)-Tag-Data]]
 
 | Settings(Key) | Description | Has Slash Cmd |
 |:--------|:-----------|:--:|
@@ -136,7 +136,7 @@ When it comes to what to cast first it is based on few things. First is which se
 [Back to Top](#Misc)
 
 # Heal
-> **Availiable Tags**
+> **Available Tags**
 > | HealPct | Ifs | CheckFor | CastIf | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | NoInterrupt
 > [More Info on Tags](https://github.com/RekkasGit/E3Next/wiki/3\)-Available-options-for-each-Section-in-the-Character-Ini)
 
