@@ -180,7 +180,7 @@ Allows you to define arbitrary commands for your bot to perform. These commands 
 
 | Settings(Key) | Description | Has Slash Cmd |
 |:--------|:-----------|:--:|
-| _EventName_= | You make up your own _EventName _on the left side of the equal sign, and then on the right side you write the command that will be performed when the event is triggered. The command will be executed whenever the event is triggered by a /BeforeEvent or /AfterEvent conditional, or by a line in the \[EventLoop\] section.<br><br>Example:<br>`[Life Support]`<br>`Life Support=Divine Barrier/HealPct\|20/Gem\|7/AfterEvent\|TellGroupIUsedDivineBarrier`<br><br>`[Events]`<br>`TellGroupIUsedDivineBarrier=/g I just used Divine Barrier!` | |
+| _EventName_= | You make up your own _EventName_ on the left side of the equal sign, and then on the right side you write the command that will be performed when the event is triggered. The command will be executed whenever the event is triggered by a /BeforeEvent or /AfterEvent conditional, or by a line in the \[EventLoop\] section.<br><br>Example:<br>`[Life Support]`<br>`Life Support=Divine Barrier/HealPct\|20/Gem\|7/AfterEvent\|TellGroupIUsedDivineBarrier`<br><br>`[Events]`<br>`TellGroupIUsedDivineBarrier=/g I just used Divine Barrier!` | |
 
 [Back to Top](#Misc)
 
