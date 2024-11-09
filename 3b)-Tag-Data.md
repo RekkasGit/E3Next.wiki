@@ -13,6 +13,7 @@ Heals
 - AfterEvent
 - Reagent
 - HealthMax
+- NoInterrupt
 
 Nukes
 =====
@@ -27,6 +28,7 @@ Nukes
 - BeforeEvent
 - AfterEvent
 - Reagent
+- NoInterrupt
 
 Dots/Debuffs
 ======
@@ -39,6 +41,7 @@ Dots/Debuffs
 - BeforeEvent
 - AfterEvent
 - Reagent
+- NoInterrupt
 
 Abilities
 ======
@@ -62,6 +65,7 @@ Buffs
 - AfterEvent
 - Reagent
 - MinDurationBeforeRecast
+- NoInterrupt
 
 ## Descriptions
 
@@ -149,6 +153,11 @@ Pet Heal=Healing of Mikkily/HealPct|65
 This will allow you to specify the amount of time(in seconds) before you want to cast a refresh of this buff.
 ```
 Bot Buff=Spirit of Bih`Li/Rekken/MinDurationBeforeRecast|60
+```
+### /NoInterrupt
+This will prevent the bot from cancelling the spell mid-cast in order to perform higher priority actions.
+```
+Debuff on Assist=Turgur's Swarm/NoInterrupt
 ```
 ### /Delay
 
