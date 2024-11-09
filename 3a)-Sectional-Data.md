@@ -64,8 +64,17 @@ When it comes to what to cast first it is based on few things. First is which se
 
 | Settings(Key) | Description | Has Slash Cmd |
 |:--------|:-----------|:--:|
-| Main=<br>Debuff on Assist= | Don't ask why they are built different. This applies to `main=` under [DoTs on Assist] and `Debuff on Assist=`. These will automatically fire off once they recieve on of the assist commands |
+| Main=<br>Debuff on Assist= | Don't ask why they are built different. This applies to `main=` under [DoTs on Assist] and `Debuff on Assist=`. These will automatically fire off once they receive one of the assist commands. |
 | Main=<br>Debuff on Command=| This applies to `main=` under [DoTs on Command] and `Debuff on Command=`. These are turned off by default, and allow for more control if you want. To toggle on and off use `/dot` to toggle for dots and `/debuff` for debuffs. | Y |
+
+# Off Assist Spells
+> **Available Conditionals**
+> | Ifs | MaxTries | CheckFor | CastIf | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | NoInterrupt
+> [[More Info on Conditionals|3b)-Tag-Data]]
+
+| Settings(Key) | Description | Has Slash Cmd |
+|:--------|:-----------|:--:|
+| Debuff on Assist=| These spells will be cast on every mob in the XTargets list when the bot receives an assist command. | Y |
 
 # Dispel
 | Settings(Key) | Description | Has Slash Cmd |
@@ -176,19 +185,15 @@ You will need to make 3 Bandoliers in game this leverage this ability.
 [Back to Top](#Misc)
 
 # Events
-Allows you to define arbitrary commands for your bot to perform. These commands must be triggered by a /BeforeEvent or /AfterEvent conditional, or by a line in the \[EventLoop\] section. 
-
 | Settings(Key) | Description | Has Slash Cmd |
 |:--------|:-----------|:--:|
-| _EventName_= | You make up your own _EventName_ on the left side of the equal sign, and then on the right side you write the command that will be performed when the event is triggered. The command will be executed whenever the event is triggered by a /BeforeEvent or /AfterEvent conditional, or by a line in the \[EventLoop\] section.<br><br>Example:<br>`[Life Support]`<br>`Life Support=Divine Barrier/HealPct\|20/Gem\|7/AfterEvent\|TellGroupIUsedDivineBarrier`<br><br>`[Events]`<br>`TellGroupIUsedDivineBarrier=/g I just used Divine Barrier!` | |
+| _EventName_= | Allows you to define arbitrary commands for your bot to perform. These commands must be triggered by a /BeforeEvent or /AfterEvent conditional, or by a line in the \[EventLoop\] section. You make up your own _EventName_ on the left side of the equal sign, and then on the right side you write the command that will be performed when the event is triggered. The command will be executed whenever the event is triggered by a /BeforeEvent or /AfterEvent conditional, or by a line in the \[EventLoop\] section.<br><br>Example:<br>`[Life Support]`<br>`Life Support=Divine Barrier/HealPct\|20/Gem\|7/AfterEvent\|TellGroupIUsedDivineBarrier`<br><br>`[Events]`<br>`TellGroupIUsedDivineBarrier=/g I just used Divine Barrier!` | |
 
 [Back to Top](#Misc)
 
 # EventLoop
-Allows you to define conditions that will trigger lines from the \[Events\] section to execute. Lines in the \[EventLoop\] section are evaluated about once every second, and whenever one of the lines evaluates to True, its associated event is executed.
-
 | Settings(Key) | Description | Has Slash Cmd |
 |:--------|:-----------|:--:|
-| _EventName_= | On the left side of the equal sign you put the name of an event that's defined in your \[Events\] section, and on the right side you put the condition that you want to trigger the event and execute its command.<br><br>Example:<br>`[Events]`<br>`DropInvisCombat=/makemevisible`<br><br>`[EventLoop]`<br>`DropInvisCombat=(${Me.CombatState.Equal[Combat]} && ${Me.Invis})` | |
+| _EventName_= | Allows you to define conditions that will trigger lines from the \[Events\] section to execute. Lines in the \[EventLoop\] section are evaluated about once every second, and whenever one of the lines evaluates to True, its associated event is executed. On the left side of the equal sign you put the name of an event that's defined in your \[Events\] section, and on the right side you put the condition that you want to trigger the event and execute its command.<br><br>Example:<br>`[Events]`<br>`DropInvisCombat=/makemevisible`<br><br>`[EventLoop]`<br>`DropInvisCombat=(${Me.CombatState.Equal[Combat]} && ${Me.Invis})` | |
 
 [Back to Top](#Misc)
