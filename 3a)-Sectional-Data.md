@@ -30,6 +30,15 @@ When it comes to what to cast first it is based on few things. First is which se
 | Auto-Assist Engage Percent= | 98 | *integer %* | *Note: This is dependent on you enabling in you general_settings.ini(Off by default)*<br> What this setting is stating that when the character of this configed Ini's target hits the specfied percentage it will automatically tell all other bots to assist. It is ***NOT*** stating that this character starts assisting at defined percentage. <br><br> My personal(Metaljacx) recommendation for those new; not to use autoassist. Leverage `/assistme` `/cleartargets`
 | Pet back off on Enrage (On/Off)= <br> Back off on Enrage (On/Off)= | Off | On/Off | When Enrage is detected, E3 will stop attacks. | |
 
+# Melee Abilities
+> **Available Conditionals**
+> | Ifs | PctAggro | MinEnd
+> [[More Info on Conditionals|3b)-Tag-Data]]
+
+|Settings(Key) |Description  | Has Slash Cmd |
+|:--------|:-----------|:--:|
+| Ability= | The name of a melee ability, skill, or discipline |
+
 # Buffs
 > **Available Conditionals**
 > | Ifs | CheckFor | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | MinDurationBeforeRecast | NoInterrupt
