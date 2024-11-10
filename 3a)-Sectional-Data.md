@@ -32,7 +32,7 @@ When it comes to what to cast first it is based on few things. First is which se
 
 # Melee Abilities
 > **Available Conditionals**
-> | Ifs | PctAggro | MinEnd
+> | Ifs | CastIf | CheckFor | MinEnd | PctAggro | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent
 > [[More Info on Conditionals|3b)-Tag-Data]]
 
 |Settings(Key) |Description  | Has Slash Cmd |
