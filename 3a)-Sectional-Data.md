@@ -41,7 +41,7 @@ When it comes to what to cast first it is based on few things. First is which se
 
 # Buffs
 > **Available Conditionals**
-> | Ifs | CheckFor | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | MinDurationBeforeRecast | NoInterrupt
+> | Ifs | CheckFor | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | MinDurationBeforeRecast | MinEnd | NoInterrupt
 > [[More Info on Conditionals|3b)-Tag-Data]]
 
 |Settings(Key) |Description  | Has Slash Cmd |
