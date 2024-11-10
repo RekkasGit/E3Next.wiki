@@ -43,12 +43,13 @@ Dots/Debuffs
 - Reagent
 - NoInterrupt
 
-Abilities
+Melee Abilities
 ======
 - Ifs
 - CastIf
 - CheckFor
 - PctAggro
+- MinEnd
 - BeforeSpell
 - AfterSpell
 - BeforeEvent
@@ -65,6 +66,7 @@ Buffs
 - AfterEvent
 - Reagent
 - MinDurationBeforeRecast
+- MinEnd
 - NoInterrupt
 
 ## Descriptions
@@ -138,6 +140,13 @@ Use this spell/ability if you are above the specified threat
 In the example below, use Baffling Strike (Berzerker threat drop) only if you get above 80% relative threat
 ```
 Ability=Baffling Strike/PctAggro|80
+```
+### /MinEnd
+Use this spell/ability if you have at least the specified endurance percentage remaining
+
+In the example below, use Cry Havoc only if at least 10% of your endurance is still remaining
+```
+Self Buff=Cry Havoc/MinEnd|10
 ```
 ### /CastIf 
 Only use the spell/ability if the specified buff is found on the target
