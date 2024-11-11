@@ -156,7 +156,7 @@ When it comes to what to cast first it is based on few things. First is which se
 # Heal
 > **Available Tags**
 > | HealPct | Ifs | CheckFor | CastIf | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | NoInterrupt
-> [More Info on Tags](https://github.com/RekkasGit/E3Next/wiki/3\)-Available-options-for-each-Section-in-the-Character-Ini)
+> [[More Info on Conditionals|3b)-Tag-Data]]
 
 | Settings(Key) | Description | Has Slash Cmd |
 |:--------|:-----------|:--:|
