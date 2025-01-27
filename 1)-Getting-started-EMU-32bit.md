@@ -53,9 +53,10 @@ https://discord.gg/QGdfYUTvRM
 <td><img src="https://github.com/RekkasGit/E3Next/assets/4657161/14757802-6f71-4309-9e24-509125e8f012"/></td></td>
   </tr>
 <tr>
-    <td>9. **PLEASE** read the common FAQ for settings/changes for the betterment of your experience. <br/>
+    <td>9. Youtube video of example setup on Project Lazarus <br/>
 
-<td><a href="https://github.com/RekkasGit/E3Next/wiki/5)-Common-issues---FAQ">FAQ</a></td></td>
+<td><a href="https://www.youtube.com/watch?v=pJSnYsnrb54">Video</a></td></td>
   </tr>
 
+  </tr>
 </table>
