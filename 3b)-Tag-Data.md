@@ -93,6 +93,12 @@ In the below example you can see how to use CheckFor, for multiple checks
 ```
 Combat Buff=Frantic Flames/Rekken/Gem|3/CheckFor|Frantic Flames,Furious Flames,Ferocious Flames,Fanatical Flame
 ```
+```
+/CheckFor in the 'heals' section checks your current targets buffs. And casts if it doesn't exist.
+/CheckFor in the 'burns' section checks your buffs. And casts if it doesn't exist.
+/CheckFor in the 'nukes' section checks your targets buff . And cast if it DOES exist. 
+/Checkfor in the 'buff' section checks your targets buff. And casts if it doesn't exist. 
+```
 
 ### /BeforeSpell/AfterSpell 
 Cast the specified spell before/after the listed spell
