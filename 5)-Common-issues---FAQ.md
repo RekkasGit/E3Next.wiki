@@ -11,7 +11,7 @@ This page is meant to be a quick reference for some common issues.
 * <a href="https://github.com/RekkasGit/E3Next/files/12749369/eqgame.zip"> Eqgame.exe already patched if you don't want to do it yourself (RoF2 client) </a>
 
 * if on lazarus here is a more trimmed down global load that retains MOST of the models
-[NewGlobalLoads_2024-09-06_Lazarus.zip](https://github.com/user-attachments/files/19061658/NewGlobalLoads_2024-09-06_Lazarus.zip)
+[NewGlobalLoads_2025-04-18_Lazarus.zip](https://github.com/user-attachments/files/21359558/NewGlobalLoads_2025-04-18_Lazarus.zip)
 
 * here is my bot eqclient.ini that has a lot of the options for reduced memory.
 [eqclient.zip](https://github.com/user-attachments/files/16572229/eqclient.zip)
