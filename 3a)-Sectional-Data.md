@@ -78,7 +78,7 @@ When it comes to what to cast first it is based on few things. First is which se
 
 # Off Assist Spells
 > **Available Conditionals**
-> | Ifs | MaxTries | CheckFor | CastIf | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | NoInterrupt
+> | Ifs | MaxTries | CheckFor | CastIf | BeforeSpell | AfterSpell | BeforeEvent | AfterEvent | Reagent | NoInterrupt | MinDurationBeforeRecast
 > [[More Info on Conditionals|3b)-Tag-Data]]
 
 | Settings(Key) | Description | Has Slash Cmd |
