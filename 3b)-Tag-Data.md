@@ -80,6 +80,15 @@ Self Buff=Ancient: Allure of Extinction/Ifs|NotInSafeZone
 NotInSafeZone=!${Select[${Zone.ShortName},poknowledge,nexus,guildhall,freeporttemple]}
 ```
 
+Multiple Ifs are allowed against a single item, but ensure the Ifs statement is surrounded with parens
+```
+Self Buff=SomeBuff/Ifs|IfValue1,IfValue2
+
+[Ifs]
+IfValue1=(Custom Code)
+IfValue1=(Custom Code)
+```
+
 ### /CheckFor 
 ```
 /CheckFor in the 'heals' section checks your current targets buffs. And casts if it doesn't exist.
