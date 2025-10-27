@@ -3,6 +3,7 @@ This page is meant to be a quick reference for some common issues.
 # Common crashing issues
 
 * Most crashes are caused by the 32 bit process and out of memory errors.  (the three below will resolve most crashing issues)
+* Some crashes are from remapping keys to include "<", don't do that. 
 * Use 4gb patch on the RoF2 client exe (eqgame.exe)
 * Use old models
 * Minimizing the global load for models (details below) <br/>
@@ -29,6 +30,10 @@ This is labeled as "AMD SmartAccess Memory"
 AMD speed bug with BASE clock speeds above 4.2ghz. <br/>
 Extract and replace your EQGraphicsDX9.dll in your EQ directory <br/>
 https://github.com/RekkasGit/E3NextAndMQNextBinary/raw/main/Utilities/speedpatched_EQGraphicsDX9.7z
+
+# Help I remapped my keys and now I'm crashing.
+<img width="1334" height="324" alt="image" src="https://github.com/user-attachments/assets/d5d713b1-037d-4af0-8bc5-af11fc0a1ce0" />
+<img width="1282" height="327" alt="image" src="https://github.com/user-attachments/assets/fdf80b2f-2575-4e2b-88fc-cc1ca245fd33" />
 
 
 # MQ2Mono isn't loading in plugins. 
