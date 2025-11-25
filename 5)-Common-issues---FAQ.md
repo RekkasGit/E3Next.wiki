@@ -17,6 +17,10 @@ This page is meant to be a quick reference for some common issues.
 * here is my bot eqclient.ini that has a lot of the options for reduced memory.
 [eqclient.zip](https://github.com/user-attachments/files/16572229/eqclient.zip)
 
+* here is my options file for RoF2, this can reduce commit ram usage. Its a binary file that contains the RoF2's display settings.
+[eqOptions1.zip](https://github.com/user-attachments/files/23752512/eqOptions1.zip)
+
+
 * if not or you want as bare bones as you can get.  Make a backup of the existing GlobalLoad.txt in your EQ\Resources directory and replace with this one
 [GlobalLoad.txt](https://github.com/RekkasGit/E3Next/files/10429636/GlobalLoad.txt)
 (this will disable a lot of models, get used to seeing human male warriors running around, if that's important to you, do this last)
