@@ -69,7 +69,7 @@ https://github.com/Ewiclip/lazarus_navmesh/archive/refs/heads/main.zip
 
 * Frame limiter settings - Want background frame limiting enabled, low Target FPS, and want minimum simulation rate under advanced option at least 30 FPS
 
-![image](https://user-images.githubusercontent.com/11466855/212771834-58a5a5a9-4846-4f0c-bbdb-baf6d25e5b04.png)
+<img width="851" height="633" alt="image" src="https://github.com/user-attachments/assets/9bca5747-b34a-4c66-a7d5-3f0b92a103de" />
 
 * Try turning on Direct Play as a legacy Windows feature https://recordit.co/rWl4oWpiXS
 
