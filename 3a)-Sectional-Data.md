@@ -8,7 +8,7 @@ When it comes to what to cast first it is based on few things. First is which se
 |Settings(Key)  | Default |Values  |Description | Has Slash Cmd |
 |:--------|:----------------:|:---------------------:|:-----------|:-:|
 |Autofood= | Off | On/Off | Turns on eating the food and drink defined below |
-|Food= <br> Drink= | | *String* | Define what you would like to eat and drink. This can be used to keep stat food from getting consumed. <br> `Food=Misty Thicket Picnic`<br> `Drink=Fuzzlecutter Formula 5000` <br><br> *Note: Multiple Food and Drink can be defined*
+|Food= <br> Drink= | | *String* | Define what you would like to eat and drink. This can be used to keep stat food from getting consumed. <br> `Food=Misty Thicket Picnic`<br> `Drink=Fuzzlecutter Formula 5000` <br><br>
 |End MedBreak in Combat(On/Off)=| Off | On/Off | When enabled you will cancel medding to assist in combat even if you are not at defined mana percentage.
 |AutoMedBreak (On/Off)=| Off | On/Off | Will sit and med when below the defind Mana percentage in your general_settings.ini |
 | Auto-Loot (On/Off)= | Off | On/Off | When enabled your character will autoloot once combat is over. Looting in combact can be enabled in general_settings.ini | Y|
