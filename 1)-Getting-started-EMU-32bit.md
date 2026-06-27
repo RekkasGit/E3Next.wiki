@@ -43,8 +43,8 @@ https://discord.gg/QGdfYUTvRM
     <td><img src="https://user-images.githubusercontent.com/4657161/205361369-b5a69f3a-40ac-4718-b84a-fd7855d551a9.png"/></td>
   </tr>
 <tr>
-    <td>8.Its a good idea to to an update on your first startup to make sure you are on the latest.<br/> To do this open up the E3UI via <br/>/e3ui<br/> and then click CheckUpdates. <br/> After update issue <br/>/shutdown<br/>/mono e3.</td>
-    <td><img src="https://user-images.githubusercontent.com/4657161/205362192-9f92ea3d-b81d-46db-a1bf-77f943c8f7a9.png"/></td>
+    <td>8.Its a good idea to to an update on your first startup to make sure you are on the latest.<br/> To do this find the E3Next Tray Icon and then click CheckUpdates. If there is an update do the same again and instead click Update. If you don't see the tray icon, you can click it yourself to start it. This will create a _Working.exe version (necessary for update stuff)</td>
+<td><img src="https://github.com/user-attachments/assets/f3dbbc2b-2210-4c5f-a6e7-18167907f002"/><img src="https://github.com/user-attachments/assets/88b5c660-838a-402a-b16e-4f33a7dbff1a" /></td>
   </tr>
 <tr>
     <td>9. If you wish for MQ2Nav and nice auto pathing download this and extract to the resources\mq2nav folder. <br/>
